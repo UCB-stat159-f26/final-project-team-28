@@ -1,11 +1,6 @@
-"""Reusable functions shared by the collision, stop, and calls-for-service notebooks.
-"""
+"""Reusable functions shared by the collision, stop, and calls-for-service notebooks."""
 
 import numpy as np
-
-
-def hello():
-    return "Hello"
 
 
 def to_grid(lat, lon, size=0.005):
