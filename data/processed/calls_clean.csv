@@ -1061,7 +1061,7 @@ incident,datetime,year,month,hour,weekday,part_of_day,season,call_type,group,dan
 2026-00040195,2026-09-10 17:00:05,2026,2026-09-01,17,Thursday,evening,fall,CFS 1124 - Abandoned Vehicle,parking,False,Telephone,Level 4,Cold Report,2600 MCGEE AVE,False,False,94703.0
 2026-00040197,2026-09-10 12:45:12,2026,2026-09-01,12,Thursday,midday,fall,CFS 20002 - Hit & Run Prop.,hit and run,True,Telephone,Level 3,Cold Report,2000 OREGON ST,False,False,94703.0
 2026-00039992,2026-09-09 12:31:48,2026,2026-09-01,12,Wednesday,midday,fall,CFS 1182 - Non Injury,collision,True,Telephone,Level 4,Cold Report,2500 RUSSELL ST,False,False,94705.0
-2026-00040314,2026-09-11 11:43:51,2026,2026-09-01,11,Friday,midday,fall,CFS PRKVIO - Parking Violation,parking,False,Telephone,Level 4,In Progress,3000 SAN PABLO AV,False,False,94702.0
+2026-00040314,2026-09-11 11:43:51,2026,2026-09-01,11,Friday,midday,fall,CFS PRKVIO - Parking Violation,parking,False,Telephone,Level 4,In Progress,3000 SAN PABLO AVE,False,False,94702.0
 2026-00040366,2026-09-11 15:40:55,2026,2026-09-01,15,Friday,midday,fall,CFS 23103 - Reckless Vehicle,dangerous driving,True,911 Call,Level 2,In Progress,CEDAR ST & MILVIA ST,True,False,94709.0
 2026-00091328,2026-09-11 15:29:54,2026,2026-09-01,15,Friday,midday,fall,CFS 20002 - Hit & Run Prop.,hit and run,True,OnLine,Level ,Cold Report,2700 COLLEGE AVE,False,False,94705.0
 2026-00040205,2026-09-10 16:23:38,2026,2026-09-01,16,Thursday,evening,fall,CFS 23103 - Reckless Vehicle,dangerous driving,True,Telephone,Level 2,In Progress,BANCROFT WAY & SHATTUCK AVE,True,False,94704.0
@@ -2971,7 +2971,7 @@ incident,datetime,year,month,hour,weekday,part_of_day,season,call_type,group,dan
 2026-00015242,2026-04-05 03:29:09,2026,2026-04-01,3,Sunday,night,spring,CFS 23103 - Reckless Vehicle,dangerous driving,True,911 Call,Level 2,In Progress,ADELINE ST & ALCATRAZ AVE,True,False,94703.0
 2026-00015237,2026-04-05 02:06:04,2026,2026-04-01,2,Sunday,night,spring,CFS 1182 - Non Injury,collision,True,911 Call,Level 3,In Progress,BANCROFT WAY & TELEGRAPH AVE,True,False,94704.0
 2026-00015129,2026-04-04 14:35:14,2026,2026-04-01,14,Saturday,midday,spring,CFS 1124 - Abandoned Vehicle,parking,False,Telephone,Level 4,Cold Report,1300 BONITA AVE,False,False,94709.0
-2026-00015121,2026-04-04 11:34:11,2026,2026-04-01,11,Saturday,midday,spring,CFS 20002 - Hit & Run Prop.,hit and run,True,Telephone,Level 3,Cold Report,3000 SAN PABLO AV,False,False,94702.0
+2026-00015121,2026-04-04 11:34:11,2026,2026-04-01,11,Saturday,midday,spring,CFS 20002 - Hit & Run Prop.,hit and run,True,Telephone,Level 3,Cold Report,3000 SAN PABLO AVE,False,False,94702.0
 2026-00015082,2026-04-04 02:14:53,2026,2026-04-01,2,Saturday,night,spring,CFS PRKVIO - Parking Violation,parking,False,Telephone,Level 4,In Progress,2500 DURANT AVE,False,False,94704.0
 2026-00015399,2026-04-06 10:22:05,2026,2026-04-01,10,Monday,midday,spring,CFS TRFHAZ - Traffic Hazard,traffic hazard,True,Telephone,Level 3,In Progress,KITTREDGE ST & SHATTUCK AVE,True,False,94704.0
 2026-00015382,2026-04-06 07:58:42,2026,2026-04-01,7,Monday,morning,spring,CFS 1181 - Minor Injuries,collision,True,911 Call,Level 1,In Progress,7TH ST & ASHBY AVE,True,False,94710.0
