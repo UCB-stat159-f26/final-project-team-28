@@ -1,0 +1,5 @@
+group,change per year (%),95% low,95% high,season p-value,dispersion
+collision,5.317,3.515,7.15,0.0,1.309
+hit and run,4.463,2.055,6.927,0.109,1.955
+dangerous driving,-0.623,-2.987,1.799,0.01,1.532
+traffic hazard,-5.209,-7.658,-2.696,0.001,1.487
