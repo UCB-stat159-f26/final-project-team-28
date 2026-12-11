@@ -193,3 +193,32 @@ def worst_outcome(result):
     if text.strip() == "no action":
         return "no action"
     return "other"
+
+
+def time_of_day(hour):
+    """Bin an hour (0-23) into a part of the day.
+
+    Bins: night 0-5, morning 6-9, midday 10-15, evening 16-19,
+    late evening 20-23. Morning and evening roughly match commute hours.
+
+    Parameters
+    ----------
+    hour : int
+        Hour of the day, 0 to 23.
+
+    Returns
+    -------
+    str
+        Name of the bin.
+    """
+    if hour < 0 or hour > 23:
+        raise ValueError(f"hour should be 0-23, got {hour}")
+    if hour < 6:
+        return "night"
+    if hour < 10:
+        return "morning"
+    if hour < 16:
+        return "midday"
+    if hour < 20:
+        return "evening"
+    return "late evening"
