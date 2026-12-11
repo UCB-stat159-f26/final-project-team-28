@@ -109,3 +109,48 @@ def violation_code(text):
     if not section[:1].isdigit():
         return None
     return parts[0] + " " + section
+
+
+# hand-made from the most common codes in the data, everything else is "other"
+VIOLATION_GROUPS = {
+    "red light": ["VC 21453"],
+    "stop sign": ["VC 22450", "VC 21461", "VC 21457"],
+    "phone": ["VC 23123", "VC 23123.5"],
+    "speed": ["VC 22350", "VC 22349", "VC 22352", "VC 22356"],
+    "fail to yield to ped": ["VC 21950", "VC 21951", "VC 21952", "VC 21954"],
+    "turn / lane": ["VC 22107", "VC 22101", "VC 22100", "VC 21658",
+                    "VC 21651", "VC 21460", "VC 21801", "VC 22106",
+                    "VC 21657", "VC 21800", "VC 21802", "VC 22102"],
+    "license / registration": ["VC 4000", "VC 5200", "VC 5201", "VC 5202", "VC 5204",
+                               "VC 12500", "VC 14601", "VC 14601.1",
+                               "VC 14601.2", "VC 16028", "VC 12951"],
+}
+
+
+def violation_group(code):
+    """Put a vehicle code section into a broader violation group.
+
+    Uses the VIOLATION_GROUPS lookup. Vehicle code sections 24000-28999
+    are all about equipment (lights, plates lamps, tint, seatbelts...),
+    so those go to "equipment" without being listed one by one.
+
+    Parameters
+    ----------
+    code : str or None
+        A code from ``violation_code``, e.g. ``"VC 21453"``.
+
+    Returns
+    -------
+    str
+        One of the keys of VIOLATION_GROUPS, "equipment", "other", or
+        "unknown" if code is missing.
+    """
+    if code is None or code != code:
+        return "unknown"
+    for group, codes in VIOLATION_GROUPS.items():
+        if code in codes:
+            return group
+    law, section = code.split(" ")
+    if law == "VC" and 24000 <= float(section) < 29000:
+        return "equipment"
+    return "other"
