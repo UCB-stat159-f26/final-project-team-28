@@ -5,12 +5,14 @@ import pytest
 from traffic_tools.calls import (
     call_code,
     caller_type,
+    clean_street,
     load_calls,
     place_name,
     season,
     street_names,
     traffic_group,
 )
+from traffic_tools.utils import mercator_to_latlon
 
 
 def test_call_code():
@@ -54,6 +56,37 @@ def test_caller_type():
     assert caller_type("Alarm") == "other"
     assert caller_type(None) == "other"
     assert caller_type(np.nan) == "other"
+
+
+def test_clean_street():
+    # the collision file's spelling becomes the calls file's spelling
+    assert clean_street("Adeline Street") == "ADELINE ST"
+    assert clean_street("San Pablo Avenue") == "SAN PABLO AVE"
+    assert clean_street("Allston Wy") == "ALLSTON WAY"
+    assert clean_street("MLK Jr Way") == "MARTIN LUTHER KING JR WAY"
+    # names from the calls file do not change
+    assert clean_street("UNIVERSITY AVE") == "UNIVERSITY AVE"
+    assert clean_street("THE ALAMEDA") == "THE ALAMEDA"
+    assert clean_street("MARTIN LUTHER KING JR WAY") == "MARTIN LUTHER KING JR WAY"
+
+
+def test_place_name_same_for_both_files():
+    assert place_name("Berkeley Wy & MLK Jr Way") == place_name("BERKELEY WAY  &  MARTIN LUTHER KING JR WAY")
+    assert place_name("Adeline Street & Harmon Street") == "ADELINE ST & HARMON ST"
+
+
+def test_mercator_to_latlon():
+    # (0, 0) is where the equator meets the prime meridian
+    lat, lon = mercator_to_latlon(0, 0)
+    assert lat == pytest.approx(0)
+    assert lon == pytest.approx(0)
+    # a point of the collision file, Adeline St & Harmon St in south Berkeley
+    lat, lon = mercator_to_latlon(-13611162.156479, 4558214.009118)
+    assert lat == pytest.approx(37.848, abs=0.002)
+    assert lon == pytest.approx(-122.271, abs=0.002)
+    # arrays work too
+    lat, lon = mercator_to_latlon(np.array([0.0, 20037508.342789244]), np.array([0.0, 0.0]))
+    assert list(np.round(lon, 6)) == [0.0, 180.0]
 
 
 def test_street_names_block():

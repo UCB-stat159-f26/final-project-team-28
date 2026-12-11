@@ -107,11 +107,40 @@ def caller_type(source):
     return "other"
 
 
+# the collision file writes street types in full ("Adeline Street"), the calls file abbreviates them
+STREET_TYPES = {
+    "STREET": "ST", "AVENUE": "AVE", "AV": "AVE", "WY": "WAY", "BOULEVARD": "BLVD", "ROAD": "RD",
+    "DRIVE": "DR", "PLACE": "PL", "COURT": "CT", "LANE": "LN", "TERRACE": "TER", "TERR": "TER",
+    "HIGHWAY": "HWY", "SQUARE": "SQ",
+}
+
+
+def clean_street(name):
+    """Write a street name the way the calls file does: upper case with a short street type.
+
+    "Adeline Street" -> "ADELINE ST", "Allston Wy" -> "ALLSTON WAY",
+    "MLK Jr Way" -> "MARTIN LUTHER KING JR WAY". Names from the calls file come back unchanged.
+
+    Args:
+        name (str): a street name, or a block address like "2500 Durant Avenue"
+    Returns:
+        str: the cleaned name
+    """
+    words = name.upper().replace(".", "").split()
+    if words and words[-1] in STREET_TYPES:
+        words[-1] = STREET_TYPES[words[-1]]
+    name = " ".join(words)
+    if name.startswith("MLK") or name.startswith("MARTIN LUTHER KING"):
+        return "MARTIN LUTHER KING JR WAY"
+    return name
+
+
 def street_names(address):
     """Street names in a block address.
 
     "2500 DURANT AVE" -> ["DURANT AVE"], and an intersection like
     "UNIVERSITY AVE  &  ACTON ST" -> ["ACTON ST", "UNIVERSITY AVE"] (sorted).
+    Names go through clean_street, so the collision file's locations give the same names.
 
     Args:
         address (str): raw Block_Address value
@@ -120,7 +149,7 @@ def street_names(address):
     """
     if not isinstance(address, str) or not address.strip():
         return []
-    parts = [" ".join(p.split()) for p in address.split("&")]
+    parts = [clean_street(p) for p in address.split("&")]
     parts = [p for p in parts if p]
     if len(parts) > 1:
         return sorted(set(parts))
@@ -132,7 +161,7 @@ def place_name(address):
     """One label per place, so the same intersection written both ways is counted together.
 
     "UNIVERSITY AVE  &  ACTON ST" and "ACTON ST & UNIVERSITY AVE" -> "ACTON ST & UNIVERSITY AVE".
-    Block addresses only get their spaces cleaned up.
+    Block addresses only get their spaces and street type cleaned up.
 
     Args:
         address (str): raw Block_Address value
@@ -143,7 +172,7 @@ def place_name(address):
         return None
     if "&" in address:
         return " & ".join(street_names(address))
-    return " ".join(address.split())
+    return clean_street(address)
 
 
 def season(month):
