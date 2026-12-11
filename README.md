@@ -1,5 +1,7 @@
 # Does traffic enforcement in Berkeley match traffic danger?
 
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-team-28/main)
+
 STAT 159/259 final project, Team 28.
 Website: https://ucb-stat159-f26.github.io/final-project-team-28/
 
