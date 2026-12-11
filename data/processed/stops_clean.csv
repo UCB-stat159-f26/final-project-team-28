@@ -38,8 +38,8 @@ ripa,BPD000021107,2020-10-04 23:30:00,2020,2020-10-01,23,Sunday,late evening,Veh
 ripa,BPD000021108,2020-10-04 23:44:00,2020,2020-10-01,23,Sunday,late evening,Vehicle,10,37.869,-122.3,37.865,-122.3,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
 ripa,BPD000021125,2020-10-05 00:29:00,2020,2020-10-01,0,Monday,night,Vehicle,10,37.866,-122.253,37.865,-122.255,Equipment violation,VC 5200,license / registration,Warning (verbal or written),warning
 ripa,BPD000021109,2020-10-05 00:31:00,2020,2020-10-01,0,Monday,night,Vehicle,5,37.866,-122.318,37.865,-122.32,Equipment violation,VC 4000,license / registration,Warning (verbal or written),warning
-ripa,BPD000021118,2020-10-05 00:50:00,2020,2020-10-01,0,Monday,night,Vehicle,65,37.868,-122.295,37.865,-122.295,Equipment violation,,unknown,In-field cite and release,cite and release
 ripa,BPD000021110,2020-10-05 00:50:00,2020,2020-10-01,0,Monday,night,Vehicle,5,37.865,-122.31,37.865,-122.31,Equipment violation,VC 23222,other,Warning (verbal or written),warning
+ripa,BPD000021118,2020-10-05 00:50:00,2020,2020-10-01,0,Monday,night,Vehicle,65,37.868,-122.295,37.865,-122.295,Equipment violation,,unknown,In-field cite and release,cite and release
 ripa,BPD000021113,2020-10-05 01:16:00,2020,2020-10-01,1,Monday,night,Vehicle,20,37.869,-122.293,37.865,-122.295,Non-moving violation including registration,VC 5204,license / registration,Warning (verbal or written),warning
 ripa,BPD000021119,2020-10-05 01:52:00,2020,2020-10-01,1,Monday,night,Vehicle,25,37.86,-122.316,37.86,-122.32,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
 ripa,BPD000021121,2020-10-05 02:40:00,2020,2020-10-01,2,Monday,night,Vehicle,5,37.894,-122.268,37.89,-122.27,Moving violation,VC 21651,turn / lane,Warning (verbal or written),warning
@@ -221,8 +221,8 @@ ripa,BPD000021537,2020-10-23 21:18:00,2020,2020-10-01,21,Friday,late evening,Veh
 ripa,BPD000021554,2020-10-23 22:11:00,2020,2020-10-01,22,Friday,late evening,Vehicle,5,37.851,-122.291,37.85,-122.295,Moving violation,VC 24400,equipment,Warning (verbal or written),warning
 ripa,BPD000021545,2020-10-23 22:40:00,2020,2020-10-01,22,Friday,late evening,Vehicle,12,37.851,-122.292,37.85,-122.295,Moving violation,VC 23103,other,Warning (verbal or written),warning
 ripa,BPD000021540,2020-10-23 22:45:00,2020,2020-10-01,22,Friday,late evening,Vehicle,10,37.853,-122.279,37.85,-122.28,Equipment violation,,unknown,No action,no action
-ripa,BPD000021542,2020-10-23 23:01:00,2020,2020-10-01,23,Friday,late evening,Vehicle,15,37.869,-122.295,37.865,-122.295,Equipment violation,,unknown,No action,no action
 ripa,BPD000021541,2020-10-23 23:01:00,2020,2020-10-01,23,Friday,late evening,Vehicle,10,37.865,-122.269,37.865,-122.27,Equipment violation,VC 24400,equipment,Warning (verbal or written),warning
+ripa,BPD000021542,2020-10-23 23:01:00,2020,2020-10-01,23,Friday,late evening,Vehicle,15,37.869,-122.295,37.865,-122.295,Equipment violation,,unknown,No action,no action
 ripa,BPD000021544,2020-10-23 23:04:00,2020,2020-10-01,23,Friday,late evening,Vehicle,10,37.848,-122.278,37.845,-122.28,Equipment violation,VC 26708,equipment,Warning (verbal or written),warning
 ripa,BPD000021543,2020-10-23 23:32:00,2020,2020-10-01,23,Friday,late evening,Vehicle,10,37.875,-122.294,37.875,-122.295,Equipment violation,VC 5204,license / registration,Warning (verbal or written),warning
 ripa,BPD000021548,2020-10-23 23:37:00,2020,2020-10-01,23,Friday,late evening,Vehicle,5,37.873,-122.271,37.87,-122.275,Equipment violation,,unknown,No action,no action
@@ -368,8 +368,8 @@ ripa,BPD000021874,2020-11-07 23:40:00,2020,2020-11-01,23,Saturday,late evening,V
 ripa,BPD000021877,2020-11-08 00:02:00,2020,2020-11-01,0,Sunday,night,Vehicle,45,37.856,-122.26,37.855,-122.26,Equipment violation,VC 24400,equipment,Warning (verbal or written),warning
 ripa,BPD000021879,2020-11-08 00:14:00,2020,2020-11-01,0,Sunday,night,Vehicle,2,37.861,-122.29,37.86,-122.29,Equipment violation,VC 26708,equipment,Warning (verbal or written),warning
 ripa,BPD000021876,2020-11-08 01:44:00,2020,2020-11-01,1,Sunday,night,Vehicle,3,37.866,-122.297,37.865,-122.3,Moving violation,,unknown,No action,no action
-ripa,BPD000021889,2020-11-08 18:54:00,2020,2020-11-01,18,Sunday,evening,Vehicle,6,37.873,-122.271,37.87,-122.275,Moving violation,,unknown,No action,no action
 ripa,BPD000021888,2020-11-08 18:54:00,2020,2020-11-01,18,Sunday,evening,Pedestrian,5,37.872,-122.28,37.87,-122.28,Equipment violation,VC 24250,equipment,Warning (verbal or written),warning
+ripa,BPD000021889,2020-11-08 18:54:00,2020,2020-11-01,18,Sunday,evening,Vehicle,6,37.873,-122.271,37.87,-122.275,Moving violation,,unknown,No action,no action
 ripa,BPD000021890,2020-11-08 19:38:00,2020,2020-11-01,19,Sunday,evening,Vehicle,20,37.866,-122.27,37.865,-122.27,Moving violation,VC 21657,turn / lane,Citation for infraction,citation
 ripa,BPD000021891,2020-11-08 20:22:00,2020,2020-11-01,20,Sunday,late evening,Vehicle,3,37.868,-122.273,37.865,-122.275,Moving violation,VC 21453,red light,Warning (verbal or written),warning
 ripa,BPD000021895,2020-11-09 00:55:00,2020,2020-11-01,0,Monday,night,Vehicle,10,37.87,-122.288,37.87,-122.29,Equipment violation,VC 4000,license / registration,Warning (verbal or written),warning
@@ -522,8 +522,8 @@ ripa,BPD000022215,2020-11-24 13:36:00,2020,2020-11-01,13,Tuesday,midday,Vehicle,
 ripa,BPD000022216,2020-11-24 14:08:00,2020,2020-11-01,14,Tuesday,midday,Vehicle,7,37.85,-122.291,37.85,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000022219,2020-11-24 19:24:00,2020,2020-11-01,19,Tuesday,evening,Vehicle,6,37.862,-122.256,37.86,-122.26,Moving violation,VC 22101,turn / lane,Warning (verbal or written),warning
 ripa,BPD000022220,2020-11-24 19:56:00,2020,2020-11-01,19,Tuesday,evening,Vehicle,6,37.864,-122.258,37.86,-122.26,Moving violation,VC 24250,equipment,Warning (verbal or written),warning
-ripa,BPD000022222,2020-11-24 22:17:00,2020,2020-11-01,22,Tuesday,late evening,Vehicle,15,37.869,-122.293,37.865,-122.295,Moving violation,VC 5200,license / registration,Warning (verbal or written),warning
 ripa,BPD000022223,2020-11-24 22:17:00,2020,2020-11-01,22,Tuesday,late evening,Vehicle,15,37.869,-122.293,37.865,-122.295,Moving violation,,unknown,No action,no action
+ripa,BPD000022222,2020-11-24 22:17:00,2020,2020-11-01,22,Tuesday,late evening,Vehicle,15,37.869,-122.293,37.865,-122.295,Moving violation,VC 5200,license / registration,Warning (verbal or written),warning
 ripa,BPD000022230,2020-11-24 22:22:00,2020,2020-11-01,22,Tuesday,late evening,Vehicle,180,37.847,-122.272,37.845,-122.275,Moving violation,,unknown,Custodial arrest without warrant,arrest
 ripa,BPD000022226,2020-11-25 01:44:00,2020,2020-11-01,1,Wednesday,night,Vehicle,10,37.869,-122.273,37.865,-122.275,Moving violation,VC 21453,red light,Warning (verbal or written),warning
 ripa,BPD000022227,2020-11-25 02:47:00,2020,2020-11-01,2,Wednesday,night,Vehicle,15,37.869,-122.292,37.865,-122.295,Moving violation,VC 21457,stop sign,Warning (verbal or written),warning
@@ -903,8 +903,8 @@ ripa,BPD000022894,2020-12-29 01:43:00,2020,2020-12-01,1,Tuesday,night,Vehicle,2,
 ripa,BPD000022896,2020-12-29 02:32:00,2020,2020-12-01,2,Tuesday,night,Vehicle,5,37.87,-122.273,37.87,-122.275,Equipment violation,VC 24400,equipment,Citation for infraction,citation
 ripa,BPD000022898,2020-12-29 03:10:00,2020,2020-12-01,3,Tuesday,night,Vehicle,4,37.859,-122.289,37.855,-122.29,Moving violation,VC 22350,speed,Citation for infraction,citation
 ripa,BPD000022901,2020-12-29 05:01:00,2020,2020-12-01,5,Tuesday,night,Vehicle,20,37.854,-122.271,37.85,-122.275,Equipment violation,,unknown,Custodial arrest without warrant,arrest
-ripa,BPD000000033,2020-12-29 06:15:00,2020,2020-12-01,6,Tuesday,morning,Vehicle,30,37.873,-122.273,37.87,-122.275,Moving violation,,unknown,No action,no action
 ripa,BPD000000032,2020-12-29 06:15:00,2020,2020-12-01,6,Tuesday,morning,Vehicle,30,37.873,-122.273,37.87,-122.275,Moving violation,,unknown,No action,no action
+ripa,BPD000000033,2020-12-29 06:15:00,2020,2020-12-01,6,Tuesday,morning,Vehicle,30,37.873,-122.273,37.87,-122.275,Moving violation,,unknown,No action,no action
 ripa,BPD000022905,2020-12-29 10:28:00,2020,2020-12-01,10,Tuesday,midday,Vehicle,6,37.869,-122.273,37.865,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000000034,2020-12-29 16:20:00,2020,2020-12-01,16,Tuesday,evening,Vehicle,5,37.871,-122.28,37.87,-122.28,Moving violation,VC 21461,stop sign,Warning (verbal or written),warning
 ripa,BPD000022911,2020-12-30 02:21:00,2020,2020-12-01,2,Wednesday,night,Vehicle,15,37.862,-122.289,37.86,-122.29,Moving violation,VC 14601.1,license / registration,Warning (verbal or written),warning
@@ -1236,8 +1236,8 @@ ripa,BPD000000513,2021-02-24 09:50:00,2021,2021-02-01,9,Wednesday,morning,Vehicl
 ripa,BPD000000517,2021-02-24 16:29:00,2021,2021-02-01,16,Wednesday,evening,Vehicle,11,37.861,-122.272,37.86,-122.275,Moving violation,VC 21453,red light,Citation for infraction,citation
 ripa,BPD000000521,2021-02-24 23:51:00,2021,2021-02-01,23,Wednesday,late evening,Vehicle,10,37.87,-122.284,37.87,-122.285,Equipment violation,VC 24400,equipment,Warning (verbal or written),warning
 ripa,BPD000023231,2021-02-25 00:11:00,2021,2021-02-01,0,Thursday,night,Vehicle,10,37.853,-122.279,37.85,-122.28,Equipment violation,VC 24400,equipment,Warning (verbal or written),warning
-ripa,BPD000000524,2021-02-25 01:02:00,2021,2021-02-01,1,Thursday,night,Vehicle,15,37.871,-122.275,37.87,-122.275,Equipment violation,VC 4000,license / registration,Citation for infraction,citation
 ripa,BPD000000523,2021-02-25 01:02:00,2021,2021-02-01,1,Thursday,night,Vehicle,3,37.875,-122.271,37.875,-122.275,Moving violation,VC 22350,speed,Warning (verbal or written),warning
+ripa,BPD000000524,2021-02-25 01:02:00,2021,2021-02-01,1,Thursday,night,Vehicle,15,37.871,-122.275,37.87,-122.275,Equipment violation,VC 4000,license / registration,Citation for infraction,citation
 ripa,BPD000000527,2021-02-25 02:42:00,2021,2021-02-01,2,Thursday,night,Vehicle,5,37.862,-122.267,37.86,-122.27,Moving violation,,unknown,No action,no action
 ripa,BPD000000529,2021-02-25 03:55:00,2021,2021-02-01,3,Thursday,night,Vehicle,2,37.864,-122.267,37.86,-122.27,Equipment violation,VC 5200,license / registration,Warning (verbal or written),warning
 ripa,BPD000000531,2021-02-25 06:54:00,2021,2021-02-01,6,Thursday,morning,Vehicle,9,37.858,-122.253,37.855,-122.255,Moving violation,VC 22450,stop sign,Citation for infraction,citation
@@ -1370,8 +1370,8 @@ ripa,BPD000000739,2021-03-04 04:32:00,2021,2021-03-01,4,Thursday,night,Vehicle,5
 ripa,BPD000000740,2021-03-04 09:48:00,2021,2021-03-01,9,Thursday,morning,Vehicle,20,37.851,-122.292,37.85,-122.295,Moving violation,VC 14601.1,license / registration,Citation for infraction,citation
 ripa,BPD000000743,2021-03-04 12:28:00,2021,2021-03-01,12,Thursday,midday,Vehicle,15,37.865,-122.275,37.865,-122.275,Moving violation,VC 21453,red light,Citation for infraction,citation
 ripa,BPD000000744,2021-03-04 12:55:00,2021,2021-03-01,12,Thursday,midday,Vehicle,8,37.858,-122.245,37.855,-122.245,Moving violation,VC 22350,speed,Citation for infraction,citation
-ripa,BPD000000747,2021-03-04 13:11:00,2021,2021-03-01,13,Thursday,midday,Vehicle,15,37.869,-122.274,37.865,-122.275,Moving violation,VC 22450,stop sign,Citation for infraction| Noncriminal transport or caretaking transport (including transport by officer| ambulance or other agency),citation
 ripa,BPD000000745,2021-03-04 13:11:00,2021,2021-03-01,13,Thursday,midday,Vehicle,7,37.858,-122.246,37.855,-122.25,Moving violation,VC 22350,speed,Citation for infraction,citation
+ripa,BPD000000747,2021-03-04 13:11:00,2021,2021-03-01,13,Thursday,midday,Vehicle,15,37.869,-122.274,37.865,-122.275,Moving violation,VC 22450,stop sign,Citation for infraction| Noncriminal transport or caretaking transport (including transport by officer| ambulance or other agency),citation
 ripa,BPD000000746,2021-03-04 13:13:00,2021,2021-03-01,13,Thursday,midday,Vehicle,6,37.858,-122.246,37.855,-122.25,Moving violation,VC 22350,speed,Citation for infraction,citation
 ripa,BPD000000748,2021-03-04 13:33:00,2021,2021-03-01,13,Thursday,midday,Vehicle,5,37.858,-122.246,37.855,-122.25,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000000755,2021-03-04 13:37:00,2021,2021-03-01,13,Thursday,midday,Vehicle,5,37.851,-122.292,37.85,-122.295,Moving violation,VC 23123,phone,Warning (verbal or written),warning
@@ -1407,8 +1407,8 @@ ripa,BPD000000861,2021-03-05 17:08:00,2021,2021-03-01,17,Friday,evening,Vehicle,
 ripa,BPD000000792,2021-03-05 18:01:00,2021,2021-03-01,18,Friday,evening,Vehicle,120,37.868,-122.298,37.865,-122.3,Equipment violation,,unknown,Custodial arrest without warrant,arrest
 ripa,BPD000000856,2021-03-05 18:21:00,2021,2021-03-01,18,Friday,evening,Pedestrian,25,37.855,-122.293,37.855,-122.295,Moving violation,VC 21955,other,Citation for infraction,citation
 ripa,BPD000000791,2021-03-05 20:03:00,2021,2021-03-01,20,Friday,late evening,Vehicle,15,37.865,-122.31,37.865,-122.31,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
-ripa,BPD000000795,2021-03-05 21:13:00,2021,2021-03-01,21,Friday,late evening,Vehicle,9,37.852,-122.286,37.85,-122.29,Equipment violation,VC 12500,license / registration,Citation for infraction,citation
 ripa,BPD000000793,2021-03-05 21:13:00,2021,2021-03-01,21,Friday,late evening,Vehicle,9,37.852,-122.286,37.85,-122.29,Equipment violation,VC 12500,license / registration,Citation for infraction,citation
+ripa,BPD000000795,2021-03-05 21:13:00,2021,2021-03-01,21,Friday,late evening,Vehicle,9,37.852,-122.286,37.85,-122.29,Equipment violation,VC 12500,license / registration,Citation for infraction,citation
 ripa,BPD000000794,2021-03-05 21:28:00,2021,2021-03-01,21,Friday,late evening,Vehicle,10,37.86,-122.274,37.86,-122.275,Equipment violation,VC 14601.1,license / registration,Citation for infraction,citation
 ripa,BPD000000796,2021-03-05 22:09:00,2021,2021-03-01,22,Friday,late evening,Vehicle,3,37.878,-122.308,37.875,-122.31,Moving violation,VC 22350,speed,Warning (verbal or written),warning
 ripa,BPD000000797,2021-03-05 22:18:00,2021,2021-03-01,22,Friday,late evening,Vehicle,4,37.877,-122.309,37.875,-122.31,Equipment violation,VC 4000,license / registration,Warning (verbal or written),warning
@@ -1647,8 +1647,8 @@ ripa,BPD000001176,2021-03-22 22:15:00,2021,2021-03-01,22,Monday,late evening,Veh
 ripa,BPD000001152,2021-03-22 23:35:00,2021,2021-03-01,23,Monday,late evening,Vehicle,20,37.87,-122.281,37.87,-122.285,Equipment violation,VC 5200,license / registration,Warning (verbal or written),warning
 ripa,BPD000001178,2021-03-23 01:37:00,2021,2021-03-01,1,Tuesday,night,Vehicle,5,37.871,-122.279,37.87,-122.28,Moving violation,,unknown,No action,no action
 ripa,BPD000001179,2021-03-23 12:07:00,2021,2021-03-01,12,Tuesday,midday,Vehicle,9,37.876,-122.289,37.875,-122.29,Moving violation,VC 21461,stop sign,Citation for infraction,citation
-ripa,BPD000001180,2021-03-23 12:24:00,2021,2021-03-01,12,Tuesday,midday,Vehicle,7,37.85,-122.291,37.85,-122.295,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000001181,2021-03-23 12:24:00,2021,2021-03-01,12,Tuesday,midday,Vehicle,7,37.876,-122.289,37.875,-122.29,Moving violation,VC 16028,license / registration,Citation for infraction,citation
+ripa,BPD000001180,2021-03-23 12:24:00,2021,2021-03-01,12,Tuesday,midday,Vehicle,7,37.85,-122.291,37.85,-122.295,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000001183,2021-03-23 16:25:00,2021,2021-03-01,16,Tuesday,evening,Vehicle,15,37.868,-122.298,37.865,-122.3,Moving violation,VC 23123,phone,Warning (verbal or written),warning
 ripa,BPD000001184,2021-03-23 16:35:00,2021,2021-03-01,16,Tuesday,evening,Vehicle,11,37.87,-122.296,37.87,-122.3,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000001185,2021-03-23 16:50:00,2021,2021-03-01,16,Tuesday,evening,Vehicle,11,37.869,-122.29,37.865,-122.29,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
@@ -2011,8 +2011,8 @@ ripa,BPD000023693,2021-05-01 23:29:00,2021,2021-05-01,23,Saturday,late evening,V
 ripa,BPD000023696,2021-05-01 23:35:00,2021,2021-05-01,23,Saturday,late evening,Vehicle,25,37.871,-122.275,37.87,-122.275,Non-moving violation including registration,VC 16028,license / registration,Citation for infraction| In-field cite and release,cite and release
 ripa,BPD000023694,2021-05-02 00:13:00,2021,2021-05-01,0,Sunday,night,Vehicle,5,37.852,-122.296,37.85,-122.3,Non-moving violation including registration,ZZ 65000,other,Warning (verbal or written),warning
 ripa,BPD000023697,2021-05-02 03:50:00,2021,2021-05-01,3,Sunday,night,Vehicle,30,37.876,-122.277,37.875,-122.28,Moving violation,,unknown,Custodial arrest without warrant,arrest
-ripa,BPD000023700,2021-05-02 18:10:00,2021,2021-05-01,18,Sunday,evening,Vehicle,10,37.876,-122.271,37.875,-122.275,Moving violation,VC 22504,other,Warning (verbal or written),warning
 ripa,BPD000023701,2021-05-02 18:10:00,2021,2021-05-01,18,Sunday,evening,Vehicle,10,37.876,-122.271,37.875,-122.275,Moving violation,,unknown,No action,no action
+ripa,BPD000023700,2021-05-02 18:10:00,2021,2021-05-01,18,Sunday,evening,Vehicle,10,37.876,-122.271,37.875,-122.275,Moving violation,VC 22504,other,Warning (verbal or written),warning
 ripa,BPD000023702,2021-05-02 19:40:00,2021,2021-05-01,19,Sunday,evening,Vehicle,20,37.868,-122.297,37.865,-122.3,Moving violation,VC 23222,other,Warning (verbal or written),warning
 ripa,BPD000023703,2021-05-02 20:04:00,2021,2021-05-01,20,Sunday,late evening,Vehicle,5,37.865,-122.29,37.865,-122.29,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
 ripa,BPD000023705,2021-05-02 22:51:00,2021,2021-05-01,22,Sunday,late evening,Pedestrian,15,37.85,-122.296,37.85,-122.3,Non-moving violation including registration,ZZ 65000,other,Warning (verbal or written),warning
@@ -2227,8 +2227,8 @@ ripa,BPD000024089,2021-06-03 09:54:00,2021,2021-06-01,9,Thursday,morning,Vehicle
 ripa,BPD000024090,2021-06-03 10:00:00,2021,2021-06-01,10,Thursday,midday,Vehicle,9,37.877,-122.28,37.875,-122.28,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000024091,2021-06-03 10:17:00,2021,2021-06-01,10,Thursday,midday,Vehicle,9,37.876,-122.289,37.875,-122.29,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000024093,2021-06-03 10:30:00,2021,2021-06-01,10,Thursday,midday,Vehicle,7,37.876,-122.292,37.875,-122.295,Moving violation,VC 23123,phone,Citation for infraction,citation
-ripa,BPD000024094,2021-06-03 11:12:00,2021,2021-06-01,11,Thursday,midday,Vehicle,20,37.868,-122.282,37.865,-122.285,Moving violation,VC 21453,red light,Citation for infraction,citation
 ripa,BPD000024092,2021-06-03 11:12:00,2021,2021-06-01,11,Thursday,midday,Vehicle,10,37.876,-122.285,37.875,-122.285,Moving violation,VC 21461,stop sign,Citation for infraction,citation
+ripa,BPD000024094,2021-06-03 11:12:00,2021,2021-06-01,11,Thursday,midday,Vehicle,20,37.868,-122.282,37.865,-122.285,Moving violation,VC 21453,red light,Citation for infraction,citation
 ripa,BPD000024095,2021-06-03 13:16:00,2021,2021-06-01,13,Thursday,midday,Vehicle,10,37.882,-122.247,37.88,-122.25,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000024096,2021-06-03 13:30:00,2021,2021-06-01,13,Thursday,midday,Vehicle,8,37.868,-122.298,37.865,-122.3,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000024097,2021-06-03 13:32:00,2021,2021-06-01,13,Thursday,midday,Vehicle,8,37.868,-122.298,37.865,-122.3,Moving violation,VC 23123,phone,Citation for infraction,citation
@@ -2262,8 +2262,8 @@ ripa,BPD000024146,2021-06-09 13:02:00,2021,2021-06-01,13,Wednesday,midday,Vehicl
 ripa,BPD000024147,2021-06-09 13:23:00,2021,2021-06-01,13,Wednesday,midday,Vehicle,10,37.857,-122.293,37.855,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000024452,2021-06-09 21:15:00,2021,2021-06-01,21,Wednesday,late evening,Vehicle,15,37.87,-122.287,37.87,-122.29,Moving violation,VC 11109,other,Warning (verbal or written),warning
 ripa,BPD000024155,2021-06-10 07:56:00,2021,2021-06-01,7,Thursday,morning,Vehicle,5,37.858,-122.28,37.855,-122.28,Moving violation,VC 22350,speed,Warning (verbal or written),warning
-ripa,BPD000024156,2021-06-10 08:24:00,2021,2021-06-01,8,Thursday,morning,Vehicle,15,37.874,-122.299,37.87,-122.3,Moving violation,VC 21462,other,Warning (verbal or written),warning
 ripa,BPD000024183,2021-06-10 08:24:00,2021,2021-06-01,8,Thursday,morning,Vehicle,20,37.874,-122.297,37.87,-122.3,Moving violation,VC 5204,license / registration,Citation for infraction,citation
+ripa,BPD000024156,2021-06-10 08:24:00,2021,2021-06-01,8,Thursday,morning,Vehicle,15,37.874,-122.299,37.87,-122.3,Moving violation,VC 21462,other,Warning (verbal or written),warning
 ripa,BPD000024157,2021-06-10 08:34:00,2021,2021-06-01,8,Thursday,morning,Vehicle,20,37.876,-122.288,37.875,-122.29,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000024158,2021-06-10 08:39:00,2021,2021-06-01,8,Thursday,morning,Vehicle,8,37.876,-122.289,37.875,-122.29,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000024159,2021-06-10 08:50:00,2021,2021-06-01,8,Thursday,morning,Vehicle,10,37.876,-122.288,37.875,-122.29,Moving violation,VC 27315,equipment,Citation for infraction,citation
@@ -2397,8 +2397,8 @@ ripa,BPD000024377,2021-06-24 08:26:00,2021,2021-06-01,8,Thursday,morning,Vehicle
 ripa,BPD000024378,2021-06-24 08:29:00,2021,2021-06-01,8,Thursday,morning,Vehicle,10,37.857,-122.268,37.855,-122.27,Moving violation,VC 21453,red light,Citation for infraction,citation
 ripa,BPD000024379,2021-06-24 08:39:00,2021,2021-06-01,8,Thursday,morning,Vehicle,9,37.878,-122.285,37.875,-122.285,Moving violation,VC 23123.5,phone,Warning (verbal or written),warning
 ripa,BPD000024380,2021-06-24 08:42:00,2021,2021-06-01,8,Thursday,morning,Vehicle,10,37.876,-122.285,37.875,-122.285,Moving violation,VC 23123,phone,Warning (verbal or written),warning
-ripa,BPD000024382,2021-06-24 08:56:00,2021,2021-06-01,8,Thursday,morning,Vehicle,15,37.876,-122.285,37.875,-122.285,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000024381,2021-06-24 08:56:00,2021,2021-06-01,8,Thursday,morning,Vehicle,10,37.876,-122.283,37.875,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
+ripa,BPD000024382,2021-06-24 08:56:00,2021,2021-06-01,8,Thursday,morning,Vehicle,15,37.876,-122.285,37.875,-122.285,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000024383,2021-06-24 09:08:00,2021,2021-06-01,9,Thursday,morning,Vehicle,10,37.867,-122.267,37.865,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000024384,2021-06-24 09:21:00,2021,2021-06-01,9,Thursday,morning,Vehicle,12,37.876,-122.283,37.875,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000024385,2021-06-24 09:22:00,2021,2021-06-01,9,Thursday,morning,Vehicle,10,37.866,-122.27,37.865,-122.27,Moving violation,VC 23123,phone,Citation for infraction,citation
@@ -2464,15 +2464,15 @@ ripa,BPD000024477,2021-06-30 08:19:00,2021,2021-06-01,8,Wednesday,morning,Vehicl
 ripa,BPD000024479,2021-06-30 08:20:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,8,37.875,-122.282,37.875,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000024478,2021-06-30 08:25:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,15,37.877,-122.283,37.875,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000024480,2021-06-30 08:32:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,12,37.873,-122.282,37.87,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
-ripa,BPD000024482,2021-06-30 08:35:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,10,37.873,-122.282,37.87,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000024481,2021-06-30 08:35:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,9,37.878,-122.283,37.875,-122.285,Moving violation,VC 21951,fail to yield to ped,Citation for infraction,citation
+ripa,BPD000024482,2021-06-30 08:35:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,10,37.873,-122.282,37.87,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000024501,2021-06-30 08:40:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,5,37.878,-122.283,37.875,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000024502,2021-06-30 08:41:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,5,37.876,-122.282,37.875,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000024484,2021-06-30 08:43:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,8,37.873,-122.283,37.87,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000024483,2021-06-30 08:43:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,15,37.871,-122.282,37.87,-122.285,Moving violation,VC 21950,fail to yield to ped,Warning (verbal or written),warning
-ripa,BPD000024487,2021-06-30 08:56:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,15,37.876,-122.282,37.875,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
-ripa,BPD000024486,2021-06-30 08:56:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,12,37.875,-122.283,37.875,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000024485,2021-06-30 08:56:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,10,37.879,-122.283,37.875,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+ripa,BPD000024486,2021-06-30 08:56:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,12,37.875,-122.283,37.875,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+ripa,BPD000024487,2021-06-30 08:56:00,2021,2021-06-01,8,Wednesday,morning,Vehicle,15,37.876,-122.282,37.875,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000024488,2021-06-30 09:11:00,2021,2021-06-01,9,Wednesday,morning,Vehicle,12,37.877,-122.283,37.875,-122.285,Moving violation,VC 14601.1,license / registration,Citation for infraction,citation
 ripa,BPD000024489,2021-06-30 09:19:00,2021,2021-06-01,9,Wednesday,morning,Vehicle,12,37.877,-122.283,37.875,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000024490,2021-06-30 09:24:00,2021,2021-06-01,9,Wednesday,morning,Vehicle,15,37.878,-122.283,37.875,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
@@ -2566,8 +2566,8 @@ ripa,BPD000024680,2021-07-14 12:32:00,2021,2021-07-01,12,Wednesday,midday,Vehicl
 ripa,BPD000024681,2021-07-14 12:44:00,2021,2021-07-01,12,Wednesday,midday,Vehicle,5,37.874,-122.269,37.87,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000024682,2021-07-14 12:59:00,2021,2021-07-01,12,Wednesday,midday,Vehicle,7,37.864,-122.265,37.86,-122.265,Moving violation,VC 22107,turn / lane,Citation for infraction,citation
 ripa,BPD000024683,2021-07-14 13:13:00,2021,2021-07-01,13,Wednesday,midday,Vehicle,6,37.866,-122.269,37.865,-122.27,Moving violation,VC 23123,phone,Warning (verbal or written),warning
-ripa,BPD000024687,2021-07-14 13:29:00,2021,2021-07-01,13,Wednesday,midday,Vehicle,8,37.872,-122.27,37.87,-122.27,Moving violation,VC 21461.5,other,Citation for infraction,citation
 ripa,BPD000024686,2021-07-14 13:29:00,2021,2021-07-01,13,Wednesday,midday,Vehicle,15,37.873,-122.268,37.87,-122.27,Moving violation,VC 23123,phone,Citation for infraction,citation
+ripa,BPD000024687,2021-07-14 13:29:00,2021,2021-07-01,13,Wednesday,midday,Vehicle,8,37.872,-122.27,37.87,-122.27,Moving violation,VC 21461.5,other,Citation for infraction,citation
 ripa,BPD000024690,2021-07-14 13:44:00,2021,2021-07-01,13,Wednesday,midday,Vehicle,9,37.871,-122.273,37.87,-122.275,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000024691,2021-07-14 14:00:00,2021,2021-07-01,14,Wednesday,midday,Vehicle,10,37.871,-122.275,37.87,-122.275,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000024692,2021-07-14 14:12:00,2021,2021-07-01,14,Wednesday,midday,Pedestrian,4,37.881,-122.269,37.88,-122.27,Moving violation,VC 21955,other,Warning (verbal or written),warning
@@ -2625,8 +2625,8 @@ ripa,BPD000024803,2021-07-28 03:59:00,2021,2021-07-01,3,Wednesday,night,Vehicle,
 ripa,BPD000024806,2021-07-28 13:34:00,2021,2021-07-01,13,Wednesday,midday,Pedestrian,5,37.864,-122.267,37.86,-122.27,Moving violation,VC 21955,other,Warning (verbal or written),warning
 ripa,BPD000024807,2021-07-28 21:06:00,2021,2021-07-01,21,Wednesday,late evening,Vehicle,5,37.866,-122.255,37.865,-122.255,Moving violation,VC 22350,speed,Warning (verbal or written),warning
 ripa,BPD000024811,2021-07-29 10:02:00,2021,2021-07-01,10,Thursday,midday,Vehicle,8,37.855,-122.266,37.855,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
-ripa,BPD000024812,2021-07-29 10:11:00,2021,2021-07-01,10,Thursday,midday,Vehicle,8,37.855,-122.264,37.855,-122.265,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000024813,2021-07-29 10:11:00,2021,2021-07-01,10,Thursday,midday,Vehicle,10,37.855,-122.266,37.855,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
+ripa,BPD000024812,2021-07-29 10:11:00,2021,2021-07-01,10,Thursday,midday,Vehicle,8,37.855,-122.264,37.855,-122.265,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000024814,2021-07-29 11:22:00,2021,2021-07-01,11,Thursday,midday,Vehicle,4,37.856,-122.268,37.855,-122.27,Moving violation,VC 21804,other,Warning (verbal or written),warning
 ripa,BPD000024815,2021-07-29 12:46:00,2021,2021-07-01,12,Thursday,midday,Vehicle,8,37.85,-122.291,37.85,-122.295,Moving violation,VC 21802,turn / lane,Citation for infraction,citation
 ripa,BPD000024819,2021-07-29 17:26:00,2021,2021-07-01,17,Thursday,evening,Vehicle,20,37.874,-122.305,37.87,-122.305,Equipment violation,VC 14601.1,license / registration,Warning (verbal or written)| Custodial arrest pursuant to outstanding warrant,arrest
@@ -2709,8 +2709,8 @@ ripa,BPD000025002,2021-08-17 04:02:00,2021,2021-08-01,4,Tuesday,night,Vehicle,5,
 ripa,BPD000025003,2021-08-17 08:38:00,2021,2021-08-01,8,Tuesday,morning,Vehicle,8,37.862,-122.254,37.86,-122.255,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000025012,2021-08-18 06:05:00,2021,2021-08-01,6,Wednesday,morning,Vehicle,15,37.855,-122.238,37.855,-122.24,Moving violation,,unknown,Custodial arrest pursuant to outstanding warrant,arrest
 ripa,BPD000025015,2021-08-18 15:02:00,2021,2021-08-01,15,Wednesday,midday,Vehicle,6,37.856,-122.271,37.855,-122.275,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
-ripa,BPD000025018,2021-08-18 15:07:00,2021,2021-08-01,15,Wednesday,midday,Vehicle,8,37.846,-122.275,37.845,-122.275,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000025017,2021-08-18 15:07:00,2021,2021-08-01,15,Wednesday,midday,Vehicle,8,37.846,-122.275,37.845,-122.275,Moving violation,VC 21461,stop sign,Citation for infraction,citation
+ripa,BPD000025018,2021-08-18 15:07:00,2021,2021-08-01,15,Wednesday,midday,Vehicle,8,37.846,-122.275,37.845,-122.275,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000025016,2021-08-18 15:42:00,2021,2021-08-01,15,Wednesday,midday,Vehicle,12,37.846,-122.275,37.845,-122.275,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 ripa,BPD000025025,2021-08-19 08:44:00,2021,2021-08-01,8,Thursday,morning,Vehicle,8,37.853,-122.27,37.85,-122.27,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000025027,2021-08-19 09:08:00,2021,2021-08-01,9,Thursday,morning,Vehicle,8,37.854,-122.27,37.85,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
@@ -2841,8 +2841,8 @@ ripa,BPD000025251,2021-09-04 17:58:00,2021,2021-09-01,17,Saturday,evening,Vehicl
 ripa,BPD000025252,2021-09-04 18:07:00,2021,2021-09-01,18,Saturday,evening,Vehicle,3,37.866,-122.253,37.865,-122.255,Moving violation,VC 21658,turn / lane,Warning (verbal or written),warning
 ripa,BPD000025254,2021-09-04 18:13:00,2021,2021-09-01,18,Saturday,evening,Vehicle,3,37.868,-122.251,37.865,-122.255,Moving violation,VC 22107,turn / lane,Warning (verbal or written),warning
 ripa,BPD000025255,2021-09-04 19:12:00,2021,2021-09-01,19,Saturday,evening,Vehicle,7,37.87,-122.282,37.87,-122.285,Moving violation,VC 23123,phone,Citation for infraction,citation
-ripa,BPD000025258,2021-09-04 19:44:00,2021,2021-09-01,19,Saturday,evening,Vehicle,35,37.867,-122.282,37.865,-122.285,Moving violation,,unknown,Custodial arrest without warrant,arrest
 ripa,BPD000025257,2021-09-04 19:44:00,2021,2021-09-01,19,Saturday,evening,Vehicle,60,37.87,-122.273,37.87,-122.275,Moving violation,,unknown,Custodial arrest without warrant,arrest
+ripa,BPD000025258,2021-09-04 19:44:00,2021,2021-09-01,19,Saturday,evening,Vehicle,35,37.867,-122.282,37.865,-122.285,Moving violation,,unknown,Custodial arrest without warrant,arrest
 ripa,BPD000025256,2021-09-04 20:11:00,2021,2021-09-01,20,Saturday,late evening,Bicycle,5,37.873,-122.304,37.87,-122.305,Equipment violation,,unknown,No action,no action
 ripa,BPD000025261,2021-09-04 23:17:00,2021,2021-09-01,23,Saturday,late evening,Pedestrian,40,37.852,-122.252,37.85,-122.255,Moving violation,,unknown,Custodial arrest without warrant,arrest
 ripa,BPD000025264,2021-09-05 12:59:00,2021,2021-09-01,12,Sunday,midday,Vehicle,10,37.866,-122.262,37.865,-122.265,Moving violation,VC 27315,equipment,Citation for infraction,citation
@@ -2859,8 +2859,8 @@ ripa,BPD000025291,2021-09-08 08:02:00,2021,2021-09-01,8,Wednesday,morning,Vehicl
 ripa,BPD000025290,2021-09-08 08:06:00,2021,2021-09-01,8,Wednesday,morning,Vehicle,10,37.878,-122.274,37.875,-122.275,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000025292,2021-09-08 08:08:00,2021,2021-09-01,8,Wednesday,morning,Vehicle,8,37.878,-122.272,37.875,-122.275,Moving violation,VC 21462,other,Citation for infraction,citation
 ripa,BPD000025374,2021-09-08 08:11:00,2021,2021-09-01,8,Wednesday,morning,Vehicle,15,37.878,-122.273,37.875,-122.275,Moving violation,VC 38301,other,Citation for infraction,citation
-ripa,BPD000025293,2021-09-08 08:27:00,2021,2021-09-01,8,Wednesday,morning,Vehicle,10,37.88,-122.269,37.88,-122.27,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000025294,2021-09-08 08:27:00,2021,2021-09-01,8,Wednesday,morning,Vehicle,15,37.877,-122.281,37.875,-122.285,Moving violation,VC 21461,stop sign,Warning (verbal or written),warning
+ripa,BPD000025293,2021-09-08 08:27:00,2021,2021-09-01,8,Wednesday,morning,Vehicle,10,37.88,-122.269,37.88,-122.27,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000025295,2021-09-08 08:31:00,2021,2021-09-01,8,Wednesday,morning,Vehicle,10,37.878,-122.27,37.875,-122.27,Moving violation,VC 21461,stop sign,Warning (verbal or written),warning
 ripa,BPD000025296,2021-09-08 08:33:00,2021,2021-09-01,8,Wednesday,morning,Vehicle,10,37.878,-122.271,37.875,-122.275,Moving violation,VC 21461,stop sign,Warning (verbal or written),warning
 ripa,BPD000025297,2021-09-08 08:55:00,2021,2021-09-01,8,Wednesday,morning,Vehicle,10,37.877,-122.277,37.875,-122.28,Moving violation,VC 4000,license / registration,Citation for infraction,citation
@@ -3044,8 +3044,8 @@ ripa,BPD000025554,2021-09-23 20:10:00,2021,2021-09-01,20,Thursday,late evening,V
 ripa,BPD000025556,2021-09-23 20:20:00,2021,2021-09-01,20,Thursday,late evening,Vehicle,4,37.862,-122.282,37.86,-122.285,Moving violation,VC 22107,turn / lane,Warning (verbal or written),warning
 ripa,BPD000025555,2021-09-23 20:22:00,2021,2021-09-01,20,Thursday,late evening,Vehicle,10,37.854,-122.287,37.85,-122.29,Moving violation,VC 24250,equipment,Citation for infraction,citation
 ripa,BPD000025543,2021-09-23 20:25:00,2021,2021-09-01,20,Thursday,late evening,Vehicle,60,37.876,-122.288,37.875,-122.29,Equipment violation,,unknown,In-field cite and release,cite and release
-ripa,BPD000025559,2021-09-23 20:36:00,2021,2021-09-01,20,Thursday,late evening,Vehicle,3,37.867,-122.267,37.865,-122.27,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
 ripa,BPD000025557,2021-09-23 20:36:00,2021,2021-09-01,20,Thursday,late evening,Vehicle,3,37.867,-122.267,37.865,-122.27,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
+ripa,BPD000025559,2021-09-23 20:36:00,2021,2021-09-01,20,Thursday,late evening,Vehicle,3,37.867,-122.267,37.865,-122.27,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
 ripa,BPD000025558,2021-09-23 20:58:00,2021,2021-09-01,20,Thursday,late evening,Vehicle,10,37.87,-122.283,37.87,-122.285,Moving violation,VC 24250,equipment,Citation for infraction,citation
 ripa,BPD000025560,2021-09-23 21:52:00,2021,2021-09-01,21,Thursday,late evening,Vehicle,6,37.857,-122.252,37.855,-122.255,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000025561,2021-09-23 22:06:00,2021,2021-09-01,22,Thursday,late evening,Vehicle,7,37.862,-122.254,37.86,-122.255,Moving violation,VC 22450,stop sign,Citation for infraction,citation
@@ -3583,8 +3583,8 @@ ripa,BPD000026640,2021-12-10 20:16:00,2021,2021-12-01,20,Friday,late evening,Veh
 ripa,BPD000026641,2021-12-10 20:38:00,2021,2021-12-01,20,Friday,late evening,Vehicle,10,37.868,-122.268,37.865,-122.27,Moving violation,VC 22107,turn / lane,Warning (verbal or written),warning
 ripa,BPD000026645,2021-12-10 22:17:00,2021,2021-12-01,22,Friday,late evening,Vehicle,60,37.854,-122.283,37.85,-122.285,Moving violation,,unknown,Custodial arrest pursuant to outstanding warrant,arrest
 ripa,BPD000026643,2021-12-10 23:17:00,2021,2021-12-01,23,Friday,late evening,Vehicle,5,37.881,-122.297,37.88,-122.3,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
-ripa,BPD000026719,2021-12-11 00:44:00,2021,2021-12-01,0,Saturday,night,Vehicle,8,37.863,-122.254,37.86,-122.255,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000026646,2021-12-11 00:44:00,2021,2021-12-01,0,Saturday,night,Vehicle,8,37.863,-122.254,37.86,-122.255,Moving violation,VC 22450,stop sign,Citation for infraction,citation
+ripa,BPD000026719,2021-12-11 00:44:00,2021,2021-12-01,0,Saturday,night,Vehicle,8,37.863,-122.254,37.86,-122.255,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000026648,2021-12-11 00:56:00,2021,2021-12-01,0,Saturday,night,Vehicle,8,37.864,-122.261,37.86,-122.265,Moving violation,VC 21462,other,Warning (verbal or written),warning
 ripa,BPD000026650,2021-12-11 12:59:00,2021,2021-12-01,12,Saturday,midday,Vehicle,1,37.863,-122.274,37.86,-122.275,Moving violation,VC 23103,other,Warning (verbal or written),warning
 ripa,BPD000026652,2021-12-11 19:10:00,2021,2021-12-01,19,Saturday,evening,Vehicle,7,37.869,-122.255,37.865,-122.255,Moving violation,VC 21453,red light,Citation for infraction,citation
@@ -4172,8 +4172,8 @@ ripa,BPD000027759,2022-03-01 12:11:00,2022,2022-03-01,12,Tuesday,midday,Vehicle,
 ripa,BPD000027760,2022-03-01 12:54:00,2022,2022-03-01,12,Tuesday,midday,Vehicle,6,37.898,-122.262,37.895,-122.265,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000027761,2022-03-01 13:26:00,2022,2022-03-01,13,Tuesday,midday,Vehicle,4,37.895,-122.265,37.895,-122.265,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
 ripa,BPD000027762,2022-03-01 13:46:00,2022,2022-03-01,13,Tuesday,midday,Bicycle,4,37.863,-122.27,37.86,-122.27,Moving violation,VC 22450,stop sign,Citation for infraction,citation
-ripa,BPD000027765,2022-03-01 13:51:00,2022,2022-03-01,13,Tuesday,midday,Vehicle,15,37.868,-122.259,37.865,-122.26,Moving violation,,unknown,No action,no action
 ripa,BPD000027764,2022-03-01 13:51:00,2022,2022-03-01,13,Tuesday,midday,Vehicle,15,37.868,-122.259,37.865,-122.26,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+ripa,BPD000027765,2022-03-01 13:51:00,2022,2022-03-01,13,Tuesday,midday,Vehicle,15,37.868,-122.259,37.865,-122.26,Moving violation,,unknown,No action,no action
 ripa,BPD000027766,2022-03-01 14:07:00,2022,2022-03-01,14,Tuesday,midday,Vehicle,18,37.846,-122.273,37.845,-122.275,Equipment violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000027763,2022-03-01 14:13:00,2022,2022-03-01,14,Tuesday,midday,Bicycle,4,37.87,-122.258,37.87,-122.26,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000027768,2022-03-01 16:28:00,2022,2022-03-01,16,Tuesday,evening,Vehicle,7,37.87,-122.284,37.87,-122.285,Moving violation,VC 23123,phone,Warning (verbal or written),warning
@@ -4524,8 +4524,8 @@ ripa,BPD000028337,2022-04-03 22:30:00,2022,2022-04-01,22,Sunday,late evening,Veh
 ripa,BPD000028325,2022-04-03 23:20:00,2022,2022-04-01,23,Sunday,late evening,Vehicle,5,37.872,-122.271,37.87,-122.275,Moving violation,VC 22100,turn / lane,Warning (verbal or written),warning
 ripa,BPD000028340,2022-04-04 01:57:00,2022,2022-04-01,1,Monday,night,Vehicle,5,37.868,-122.255,37.865,-122.255,Moving violation,VC 21453,red light,Warning (verbal or written),warning
 ripa,BPD000028345,2022-04-04 10:05:00,2022,2022-04-01,10,Monday,midday,Vehicle,6,37.877,-122.282,37.875,-122.285,Moving violation,VC 23123,phone,Citation for infraction,citation
-ripa,BPD000028355,2022-04-04 11:52:00,2022,2022-04-01,11,Monday,midday,Vehicle,5,37.851,-122.291,37.85,-122.295,Moving violation,,unknown,No action,no action
 ripa,BPD000028354,2022-04-04 11:52:00,2022,2022-04-01,11,Monday,midday,Vehicle,5,37.851,-122.291,37.85,-122.295,Moving violation,,unknown,No action,no action
+ripa,BPD000028355,2022-04-04 11:52:00,2022,2022-04-01,11,Monday,midday,Vehicle,5,37.851,-122.291,37.85,-122.295,Moving violation,,unknown,No action,no action
 ripa,BPD000028347,2022-04-04 15:05:00,2022,2022-04-01,15,Monday,midday,Vehicle,13,37.866,-122.267,37.865,-122.27,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000028348,2022-04-04 18:25:00,2022,2022-04-01,18,Monday,evening,Vehicle,10,37.867,-122.285,37.865,-122.285,Non-moving violation including registration,VC 16028,license / registration,Citation for infraction,citation
 ripa,BPD000028349,2022-04-04 20:55:00,2022,2022-04-01,20,Monday,late evening,Vehicle,16,37.868,-122.258,37.865,-122.26,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
@@ -5272,8 +5272,8 @@ ripa,BPD000029745,2022-07-19 11:24:00,2022,2022-07-01,11,Tuesday,midday,Vehicle,
 ripa,BPD000029747,2022-07-19 12:11:00,2022,2022-07-01,12,Tuesday,midday,Vehicle,20,37.865,-122.272,37.865,-122.275,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 ripa,BPD000029748,2022-07-19 12:13:00,2022,2022-07-01,12,Tuesday,midday,Vehicle,7,37.87,-122.274,37.87,-122.275,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000029752,2022-07-19 13:25:00,2022,2022-07-01,13,Tuesday,midday,Vehicle,8,37.862,-122.272,37.86,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
-ripa,BPD000029750,2022-07-19 13:27:00,2022,2022-07-01,13,Tuesday,midday,Vehicle,5,37.861,-122.272,37.86,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000029749,2022-07-19 13:27:00,2022,2022-07-01,13,Tuesday,midday,Vehicle,7,37.86,-122.272,37.86,-122.275,Moving violation,VC 21951,fail to yield to ped,Citation for infraction,citation
+ripa,BPD000029750,2022-07-19 13:27:00,2022,2022-07-01,13,Tuesday,midday,Vehicle,5,37.861,-122.272,37.86,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000029753,2022-07-19 13:28:00,2022,2022-07-01,13,Tuesday,midday,Vehicle,15,37.861,-122.272,37.86,-122.275,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 ripa,BPD000029751,2022-07-19 13:37:00,2022,2022-07-01,13,Tuesday,midday,Vehicle,7,37.856,-122.272,37.855,-122.275,Moving violation,VC 21950,fail to yield to ped,Warning (verbal or written),warning
 ripa,BPD000029761,2022-07-19 13:37:00,2022,2022-07-01,13,Tuesday,midday,Vehicle,5,37.861,-122.273,37.86,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
@@ -5286,8 +5286,8 @@ ripa,BPD000029760,2022-07-19 14:18:00,2022,2022-07-01,14,Tuesday,midday,Vehicle,
 ripa,BPD000029759,2022-07-19 14:27:00,2022,2022-07-01,14,Tuesday,midday,Vehicle,7,37.86,-122.272,37.86,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000029764,2022-07-19 14:45:00,2022,2022-07-01,14,Tuesday,midday,Vehicle,9,37.867,-122.272,37.865,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000029766,2022-07-19 14:47:00,2022,2022-07-01,14,Tuesday,midday,Vehicle,20,37.861,-122.273,37.86,-122.275,Moving violation,VC 12500,license / registration,Citation for infraction,citation
-ripa,BPD000029767,2022-07-19 14:57:00,2022,2022-07-01,14,Tuesday,midday,Vehicle,7,37.861,-122.272,37.86,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000029768,2022-07-19 14:57:00,2022,2022-07-01,14,Tuesday,midday,Vehicle,5,37.859,-122.272,37.855,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+ripa,BPD000029767,2022-07-19 14:57:00,2022,2022-07-01,14,Tuesday,midday,Vehicle,7,37.861,-122.272,37.86,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000029770,2022-07-19 17:30:00,2022,2022-07-01,17,Tuesday,evening,Vehicle,10,37.866,-122.286,37.865,-122.29,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000029773,2022-07-19 21:30:00,2022,2022-07-01,21,Tuesday,late evening,Vehicle,4,37.878,-122.271,37.875,-122.275,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
 ripa,BPD000029779,2022-07-19 22:10:00,2022,2022-07-01,22,Tuesday,late evening,Vehicle,120,37.868,-122.297,37.865,-122.3,Moving violation,,unknown,Custodial arrest without warrant,arrest
@@ -5331,8 +5331,8 @@ ripa,BPD000029826,2022-07-24 04:00:00,2022,2022-07-01,4,Sunday,night,Vehicle,4,3
 ripa,BPD000029827,2022-07-24 04:38:00,2022,2022-07-01,4,Sunday,night,Vehicle,20,37.856,-122.26,37.855,-122.26,Moving violation,,unknown,Custodial arrest pursuant to outstanding warrant,arrest
 ripa,BPD000029828,2022-07-24 17:09:00,2022,2022-07-01,17,Sunday,evening,Vehicle,9,37.851,-122.286,37.85,-122.29,Moving violation,VC 22350,speed,Warning (verbal or written),warning
 ripa,BPD000029832,2022-07-24 22:17:00,2022,2022-07-01,22,Sunday,late evening,Vehicle,5,37.872,-122.299,37.87,-122.3,Equipment violation,VC 5200,license / registration,Warning (verbal or written),warning
-ripa,BPD000029835,2022-07-24 22:59:00,2022,2022-07-01,22,Sunday,late evening,Vehicle,60,37.87,-122.273,37.87,-122.275,Equipment violation,,unknown,In-field cite and release,cite and release
 ripa,BPD000029834,2022-07-24 22:59:00,2022,2022-07-01,22,Sunday,late evening,Vehicle,60,37.879,-122.302,37.875,-122.305,Equipment violation,,unknown,Custodial arrest without warrant,arrest
+ripa,BPD000029835,2022-07-24 22:59:00,2022,2022-07-01,22,Sunday,late evening,Vehicle,60,37.87,-122.273,37.87,-122.275,Equipment violation,,unknown,In-field cite and release,cite and release
 ripa,BPD000029842,2022-07-26 09:19:00,2022,2022-07-01,9,Tuesday,morning,Vehicle,8,37.869,-122.293,37.865,-122.295,Moving violation,VC 21658,turn / lane,Citation for infraction,citation
 ripa,BPD000029843,2022-07-26 11:40:00,2022,2022-07-01,11,Tuesday,midday,Vehicle,8,37.866,-122.306,37.865,-122.31,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000029848,2022-07-27 00:56:00,2022,2022-07-01,0,Wednesday,night,Vehicle,5,37.858,-122.251,37.855,-122.255,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
@@ -5626,8 +5626,8 @@ ripa,BPD000030307,2022-08-26 11:57:00,2022,2022-08-01,11,Friday,midday,Vehicle,5
 ripa,BPD000030309,2022-08-26 12:00:00,2022,2022-08-01,12,Friday,midday,Vehicle,6,37.87,-122.288,37.87,-122.29,Non-moving violation including registration,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000030317,2022-08-26 12:10:00,2022,2022-08-01,12,Friday,midday,Vehicle,10,37.854,-122.27,37.85,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000030310,2022-08-26 12:13:00,2022,2022-08-01,12,Friday,midday,Vehicle,5,37.871,-122.276,37.87,-122.28,Moving violation,VC 27315,equipment,Citation for infraction,citation
-ripa,BPD000030312,2022-08-26 12:29:00,2022,2022-08-01,12,Friday,midday,Vehicle,10,37.869,-122.292,37.865,-122.295,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000030311,2022-08-26 12:29:00,2022,2022-08-01,12,Friday,midday,Vehicle,5,37.87,-122.292,37.87,-122.295,Moving violation,VC 27315,equipment,Citation for infraction,citation
+ripa,BPD000030312,2022-08-26 12:29:00,2022,2022-08-01,12,Friday,midday,Vehicle,10,37.869,-122.292,37.865,-122.295,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000030313,2022-08-26 12:32:00,2022,2022-08-01,12,Friday,midday,Vehicle,8,37.87,-122.292,37.87,-122.295,Non-moving violation including registration,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000030315,2022-08-26 12:47:00,2022,2022-08-01,12,Friday,midday,Vehicle,5,37.869,-122.293,37.865,-122.295,Non-moving violation including registration,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000030314,2022-08-26 12:51:00,2022,2022-08-01,12,Friday,midday,Vehicle,10,37.87,-122.291,37.87,-122.295,Moving violation,VC 23123,phone,Citation for infraction,citation
@@ -5703,8 +5703,8 @@ ripa,BPD000030433,2022-09-03 21:56:00,2022,2022-09-01,21,Saturday,late evening,V
 ripa,BPD000030434,2022-09-03 22:34:00,2022,2022-09-01,22,Saturday,late evening,Vehicle,5,37.864,-122.25,37.86,-122.25,Equipment violation,VC 24250,equipment,Warning (verbal or written),warning
 ripa,BPD000030436,2022-09-04 00:34:00,2022,2022-09-01,0,Sunday,night,Vehicle,35,37.871,-122.268,37.87,-122.27,Moving violation,VC 21453,red light,Warning (verbal or written),warning
 ripa,BPD000030441,2022-09-04 18:07:00,2022,2022-09-01,18,Sunday,evening,Vehicle,15,37.879,-122.269,37.875,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
-ripa,BPD000030442,2022-09-04 19:20:00,2022,2022-09-01,19,Sunday,evening,Vehicle,4,37.859,-122.259,37.855,-122.26,Equipment violation,,unknown,No action,no action
 ripa,BPD000030445,2022-09-04 19:20:00,2022,2022-09-01,19,Sunday,evening,Vehicle,5,37.874,-122.29,37.87,-122.29,Non-moving violation including registration,VC 23123,phone,Warning (verbal or written),warning
+ripa,BPD000030442,2022-09-04 19:20:00,2022,2022-09-01,19,Sunday,evening,Vehicle,4,37.859,-122.259,37.855,-122.26,Equipment violation,,unknown,No action,no action
 ripa,BPD000030443,2022-09-04 19:39:00,2022,2022-09-01,19,Sunday,evening,Vehicle,9,37.854,-122.269,37.85,-122.27,Moving violation,VC 22101,turn / lane,Warning (verbal or written),warning
 ripa,BPD000030446,2022-09-04 19:55:00,2022,2022-09-01,19,Sunday,evening,Vehicle,10,37.867,-122.261,37.865,-122.265,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 ripa,BPD000030444,2022-09-04 20:07:00,2022,2022-09-01,20,Sunday,late evening,Vehicle,10,37.856,-122.269,37.855,-122.27,Moving violation,VC 21453,red light,Citation for infraction,citation
@@ -5921,9 +5921,9 @@ ripa,BPD000030769,2022-09-22 10:09:00,2022,2022-09-01,10,Thursday,midday,Vehicle
 ripa,BPD000030770,2022-09-22 10:11:00,2022,2022-09-01,10,Thursday,midday,Vehicle,10,37.888,-122.272,37.885,-122.275,Moving violation,VC 21806,other,Citation for infraction,citation
 ripa,BPD000030771,2022-09-22 10:12:00,2022,2022-09-01,10,Thursday,midday,Vehicle,8,37.891,-122.282,37.89,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000030773,2022-09-22 10:13:00,2022,2022-09-01,10,Thursday,midday,Vehicle,8,37.891,-122.277,37.89,-122.28,Moving violation,VC 22450,stop sign,Citation for infraction,citation
-ripa,BPD000030776,2022-09-22 10:30:00,2022,2022-09-01,10,Thursday,midday,Vehicle,10,37.891,-122.276,37.89,-122.28,Non-moving violation including registration,VC 23123,phone,Citation for infraction,citation
-ripa,BPD000030774,2022-09-22 10:30:00,2022,2022-09-01,10,Thursday,midday,Vehicle,5,37.891,-122.275,37.89,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000030775,2022-09-22 10:30:00,2022,2022-09-01,10,Thursday,midday,Vehicle,8,37.891,-122.281,37.89,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
+ripa,BPD000030774,2022-09-22 10:30:00,2022,2022-09-01,10,Thursday,midday,Vehicle,5,37.891,-122.275,37.89,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+ripa,BPD000030776,2022-09-22 10:30:00,2022,2022-09-01,10,Thursday,midday,Vehicle,10,37.891,-122.276,37.89,-122.28,Non-moving violation including registration,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000030777,2022-09-22 10:42:00,2022,2022-09-01,10,Thursday,midday,Vehicle,9,37.891,-122.278,37.89,-122.28,Moving violation,VC 22107,turn / lane,Citation for infraction,citation
 ripa,BPD000030778,2022-09-22 10:58:00,2022,2022-09-01,10,Thursday,midday,Vehicle,5,37.865,-122.291,37.865,-122.295,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000030779,2022-09-22 11:19:00,2022,2022-09-01,11,Thursday,midday,Vehicle,5,37.87,-122.292,37.87,-122.295,Moving violation,VC 27315,equipment,Citation for infraction,citation
@@ -6885,8 +6885,8 @@ ripa,BPD000032532,2023-02-17 22:12:00,2023,2023-02-01,22,Friday,late evening,Veh
 ripa,BPD000032534,2023-02-18 01:00:00,2023,2023-02-01,1,Saturday,night,Pedestrian,5,37.869,-122.271,37.865,-122.275,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
 ripa,BPD000032535,2023-02-18 01:05:00,2023,2023-02-01,1,Saturday,night,Vehicle,10,37.867,-122.304,37.865,-122.305,Moving violation,VC 22500,other,Warning (verbal or written),warning
 ripa,BPD000032537,2023-02-18 01:23:00,2023,2023-02-01,1,Saturday,night,Vehicle,20,37.855,-122.28,37.855,-122.28,Moving violation,VC 16028,license / registration,Citation for infraction,citation
-ripa,BPD000032536,2023-02-18 01:30:00,2023,2023-02-01,1,Saturday,night,Vehicle,10,37.856,-122.28,37.855,-122.28,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 ripa,BPD000032539,2023-02-18 01:30:00,2023,2023-02-01,1,Saturday,night,Vehicle,15,37.87,-122.318,37.87,-122.32,Equipment violation,VC 5204,license / registration,Warning (verbal or written),warning
+ripa,BPD000032536,2023-02-18 01:30:00,2023,2023-02-01,1,Saturday,night,Vehicle,10,37.856,-122.28,37.855,-122.28,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 ripa,BPD000032538,2023-02-18 01:58:00,2023,2023-02-01,1,Saturday,night,Vehicle,4,37.852,-122.283,37.85,-122.285,Moving violation,VC 22107,turn / lane,Warning (verbal or written),warning
 ripa,BPD000032540,2023-02-18 02:05:00,2023,2023-02-01,2,Saturday,night,Vehicle,5,37.86,-122.253,37.86,-122.255,Moving violation,VC 21453,red light,Warning (verbal or written),warning
 ripa,BPD000032541,2023-02-18 02:13:00,2023,2023-02-01,2,Saturday,night,Vehicle,4,37.87,-122.27,37.87,-122.27,Moving violation,VC 21453,red light,Warning (verbal or written),warning
@@ -7278,16 +7278,16 @@ ripa,BPD000033198,2023-04-03 08:56:00,2023,2023-04-01,8,Monday,morning,Vehicle,5
 ripa,BPD000033196,2023-04-03 08:58:00,2023,2023-04-01,8,Monday,morning,Vehicle,8,37.861,-122.267,37.86,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000033195,2023-04-03 09:00:00,2023,2023-04-01,9,Monday,morning,Vehicle,10,37.867,-122.267,37.865,-122.27,Moving violation,VC 23123.5,phone,Warning (verbal or written)| Citation for infraction,citation
 ripa,BPD000033197,2023-04-03 09:12:00,2023,2023-04-01,9,Monday,morning,Vehicle,10,37.87,-122.282,37.87,-122.285,Moving violation,VC 23123,phone,Citation for infraction,citation
-ripa,BPD000033199,2023-04-03 09:20:00,2023,2023-04-01,9,Monday,morning,Vehicle,5,37.87,-122.281,37.87,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000033200,2023-04-03 09:20:00,2023,2023-04-01,9,Monday,morning,Vehicle,8,37.871,-122.275,37.87,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
+ripa,BPD000033199,2023-04-03 09:20:00,2023,2023-04-01,9,Monday,morning,Vehicle,5,37.87,-122.281,37.87,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000033204,2023-04-03 09:31:00,2023,2023-04-01,9,Monday,morning,Vehicle,10,37.868,-122.298,37.865,-122.3,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000033203,2023-04-03 09:32:00,2023,2023-04-01,9,Monday,morning,Vehicle,8,37.87,-122.281,37.87,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000033201,2023-04-03 09:36:00,2023,2023-04-01,9,Monday,morning,Vehicle,8,37.872,-122.269,37.87,-122.27,Moving violation,VC 22102,turn / lane,Citation for infraction,citation
 ripa,BPD000033202,2023-04-03 09:40:00,2023,2023-04-01,9,Monday,morning,Vehicle,5,37.871,-122.275,37.87,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000033205,2023-04-03 09:42:00,2023,2023-04-01,9,Monday,morning,Vehicle,8,37.872,-122.275,37.87,-122.275,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000033209,2023-04-03 09:57:00,2023,2023-04-01,9,Monday,morning,Vehicle,15,37.864,-122.314,37.86,-122.315,Moving violation,VC 12500,license / registration,Citation for infraction,citation
-ripa,BPD000033207,2023-04-03 10:04:00,2023,2023-04-01,10,Monday,midday,Vehicle,5,37.852,-122.291,37.85,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000033206,2023-04-03 10:04:00,2023,2023-04-01,10,Monday,midday,Vehicle,10,37.871,-122.272,37.87,-122.275,Moving violation,VC 21461,stop sign,Citation for infraction,citation
+ripa,BPD000033207,2023-04-03 10:04:00,2023,2023-04-01,10,Monday,midday,Vehicle,5,37.852,-122.291,37.85,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000033208,2023-04-03 10:19:00,2023,2023-04-01,10,Monday,midday,Vehicle,10,37.872,-122.273,37.87,-122.275,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000033210,2023-04-03 10:30:00,2023,2023-04-01,10,Monday,midday,Vehicle,8,37.872,-122.273,37.87,-122.275,Moving violation,VC 21453,red light,Citation for infraction,citation
 ripa,BPD000033212,2023-04-03 10:48:00,2023,2023-04-01,10,Monday,midday,Vehicle,8,37.872,-122.271,37.87,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
@@ -7401,8 +7401,8 @@ ripa,BPD000033343,2023-04-10 01:11:00,2023,2023-04-01,1,Monday,night,Vehicle,6,3
 ripa,BPD000033344,2023-04-10 01:47:00,2023,2023-04-01,1,Monday,night,Vehicle,5,37.865,-122.256,37.865,-122.26,Moving violation,VC 21651,turn / lane,Warning (verbal or written),warning
 ripa,BPD000033346,2023-04-10 07:28:00,2023,2023-04-01,7,Monday,morning,Vehicle,5,37.87,-122.281,37.87,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000033347,2023-04-10 07:38:00,2023,2023-04-01,7,Monday,morning,Vehicle,5,37.867,-122.273,37.865,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
-ripa,BPD000033352,2023-04-10 07:43:00,2023,2023-04-01,7,Monday,morning,Vehicle,8,37.869,-122.266,37.865,-122.27,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000033348,2023-04-10 07:43:00,2023,2023-04-01,7,Monday,morning,Vehicle,5,37.855,-122.279,37.855,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
+ripa,BPD000033352,2023-04-10 07:43:00,2023,2023-04-01,7,Monday,morning,Vehicle,8,37.869,-122.266,37.865,-122.27,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000033349,2023-04-10 07:47:00,2023,2023-04-01,7,Monday,morning,Vehicle,10,37.869,-122.268,37.865,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000033351,2023-04-10 07:48:00,2023,2023-04-01,7,Monday,morning,Vehicle,5,37.862,-122.272,37.86,-122.275,Moving violation,VC 21453,red light,Citation for infraction,citation
 ripa,BPD000033350,2023-04-10 07:48:00,2023,2023-04-01,7,Monday,morning,Vehicle,8,37.872,-122.27,37.87,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
@@ -7416,8 +7416,8 @@ ripa,BPD000033358,2023-04-10 08:25:00,2023,2023-04-01,8,Monday,morning,Vehicle,8
 ripa,BPD000033360,2023-04-10 08:30:00,2023,2023-04-01,8,Monday,morning,Vehicle,5,37.87,-122.282,37.87,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000033362,2023-04-10 08:53:00,2023,2023-04-01,8,Monday,morning,Bicycle,8,37.868,-122.266,37.865,-122.27,Moving violation,VC 21453,red light,Citation for infraction,citation
 ripa,BPD000033361,2023-04-10 08:58:00,2023,2023-04-01,8,Monday,morning,Vehicle,5,37.872,-122.272,37.87,-122.275,Moving violation,VC 23123,phone,Citation for infraction,citation
-ripa,BPD000033363,2023-04-10 09:09:00,2023,2023-04-01,9,Monday,morning,Vehicle,5,37.872,-122.269,37.87,-122.27,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000033364,2023-04-10 09:09:00,2023,2023-04-01,9,Monday,morning,Vehicle,10,37.871,-122.282,37.87,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
+ripa,BPD000033363,2023-04-10 09:09:00,2023,2023-04-01,9,Monday,morning,Vehicle,5,37.872,-122.269,37.87,-122.27,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000033367,2023-04-10 09:13:00,2023,2023-04-01,9,Monday,morning,Vehicle,8,37.869,-122.287,37.865,-122.29,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000033365,2023-04-10 09:22:00,2023,2023-04-01,9,Monday,morning,Vehicle,5,37.87,-122.284,37.87,-122.285,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000033366,2023-04-10 09:30:00,2023,2023-04-01,9,Monday,morning,Vehicle,10,37.875,-122.294,37.875,-122.295,Equipment violation,,unknown,No action,no action
@@ -7533,8 +7533,8 @@ ripa,BPD000034545,2023-04-20 13:22:00,2023,2023-04-01,13,Thursday,midday,Vehicle
 ripa,BPD000034547,2023-04-20 13:25:00,2023,2023-04-01,13,Thursday,midday,Vehicle,8,37.867,-122.304,37.865,-122.305,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000034546,2023-04-20 13:30:00,2023,2023-04-01,13,Thursday,midday,Vehicle,2,37.854,-122.277,37.85,-122.28,Moving violation,VC 21453,red light,Warning (verbal or written),warning
 ripa,BPD000034568,2023-04-20 13:32:00,2023,2023-04-01,13,Thursday,midday,Vehicle,5,37.852,-122.291,37.85,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
-ripa,BPD000034551,2023-04-20 13:41:00,2023,2023-04-01,13,Thursday,midday,Vehicle,8,37.868,-122.296,37.865,-122.3,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000034548,2023-04-20 13:41:00,2023,2023-04-01,13,Thursday,midday,Vehicle,15,37.868,-122.299,37.865,-122.3,Moving violation,VC 21461,stop sign,Citation for infraction,citation
+ripa,BPD000034551,2023-04-20 13:41:00,2023,2023-04-01,13,Thursday,midday,Vehicle,8,37.868,-122.296,37.865,-122.3,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000034569,2023-04-20 13:51:00,2023,2023-04-01,13,Thursday,midday,Vehicle,5,37.865,-122.277,37.865,-122.28,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000034552,2023-04-20 14:18:00,2023,2023-04-01,14,Thursday,midday,Vehicle,10,37.869,-122.291,37.865,-122.295,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000034553,2023-04-20 14:19:00,2023,2023-04-01,14,Thursday,midday,Vehicle,8,37.87,-122.287,37.87,-122.29,Moving violation,VC 23123.5,phone,Citation for infraction,citation
@@ -7921,14 +7921,14 @@ ripa,BPD000035154,2023-05-25 13:07:00,2023,2023-05-01,13,Thursday,midday,Bicycle
 ripa,BPD000035155,2023-05-25 13:09:00,2023,2023-05-01,13,Thursday,midday,Vehicle,15,37.855,-122.239,37.855,-122.24,Moving violation,VC 4000,license / registration,Citation for infraction,citation
 ripa,BPD000035160,2023-05-25 13:15:00,2023,2023-05-01,13,Thursday,midday,Vehicle,9,37.868,-122.268,37.865,-122.27,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000035174,2023-05-25 13:19:00,2023,2023-05-01,13,Thursday,midday,Vehicle,8,37.873,-122.299,37.87,-122.3,Moving violation,VC 23123.5,phone,Citation for infraction,citation
-ripa,BPD000035157,2023-05-25 13:20:00,2023,2023-05-01,13,Thursday,midday,Vehicle,5,37.872,-122.273,37.87,-122.275,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000035156,2023-05-25 13:20:00,2023,2023-05-01,13,Thursday,midday,Vehicle,8,37.858,-122.245,37.855,-122.245,Moving violation,VC 23123,phone,Citation for infraction,citation
+ripa,BPD000035157,2023-05-25 13:20:00,2023,2023-05-01,13,Thursday,midday,Vehicle,5,37.872,-122.273,37.87,-122.275,Moving violation,VC 27315,equipment,Citation for infraction,citation
 ripa,BPD000035161,2023-05-25 13:48:00,2023,2023-05-01,13,Thursday,midday,Vehicle,10,37.869,-122.291,37.865,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000035162,2023-05-25 13:59:00,2023,2023-05-01,13,Thursday,midday,Vehicle,9,37.87,-122.274,37.87,-122.275,Moving violation,VC 22107,turn / lane,Citation for infraction,citation
 ripa,BPD000035164,2023-05-25 14:07:00,2023,2023-05-01,14,Thursday,midday,Vehicle,6,37.869,-122.269,37.865,-122.27,Equipment violation,VC 5200,license / registration,Warning (verbal or written),warning
 ripa,BPD000035163,2023-05-25 14:09:00,2023,2023-05-01,14,Thursday,midday,Vehicle,10,37.869,-122.292,37.865,-122.295,Moving violation,VC 27315,equipment,Citation for infraction,citation
-ripa,BPD000035165,2023-05-25 14:20:00,2023,2023-05-01,14,Thursday,midday,Bicycle,3,37.872,-122.273,37.87,-122.275,Moving violation,VC 21650,other,Warning (verbal or written),warning
 ripa,BPD000035167,2023-05-25 14:20:00,2023,2023-05-01,14,Thursday,midday,Vehicle,9,37.873,-122.268,37.87,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
+ripa,BPD000035165,2023-05-25 14:20:00,2023,2023-05-01,14,Thursday,midday,Bicycle,3,37.872,-122.273,37.87,-122.275,Moving violation,VC 21650,other,Warning (verbal or written),warning
 ripa,BPD000035166,2023-05-25 14:24:00,2023,2023-05-01,14,Thursday,midday,Vehicle,10,37.868,-122.298,37.865,-122.3,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000035168,2023-05-25 14:41:00,2023,2023-05-01,14,Thursday,midday,Vehicle,5,37.873,-122.283,37.87,-122.285,Moving violation,VC 22454,other,Citation for infraction,citation
 ripa,BPD000035170,2023-05-25 14:45:00,2023,2023-05-01,14,Thursday,midday,Vehicle,8,37.865,-122.306,37.865,-122.31,Moving violation,VC 23123.5,phone,Citation for infraction,citation
@@ -8366,9 +8366,9 @@ ripa,BPD000035808,2023-07-06 17:29:00,2023,2023-07-01,17,Thursday,evening,Vehicl
 ripa,BPD000035816,2023-07-06 17:30:00,2023,2023-07-01,17,Thursday,evening,Vehicle,10,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000035818,2023-07-06 17:35:00,2023,2023-07-01,17,Thursday,evening,Vehicle,10,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000035819,2023-07-06 17:40:00,2023,2023-07-01,17,Thursday,evening,Vehicle,10,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
-ripa,BPD000035823,2023-07-06 17:45:00,2023,2023-07-01,17,Thursday,evening,Vehicle,15,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000035821,2023-07-06 17:45:00,2023,2023-07-01,17,Thursday,evening,Vehicle,10,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000035825,2023-07-06 17:45:00,2023,2023-07-01,17,Thursday,evening,Vehicle,20,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
+ripa,BPD000035823,2023-07-06 17:45:00,2023,2023-07-01,17,Thursday,evening,Vehicle,15,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000035809,2023-07-06 17:47:00,2023,2023-07-01,17,Thursday,evening,Vehicle,5,37.89,-122.272,37.89,-122.275,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000035810,2023-07-06 18:25:00,2023,2023-07-01,18,Thursday,evening,Vehicle,2,37.873,-122.27,37.87,-122.27,Moving violation,VC 22101,turn / lane,Warning (verbal or written),warning
 ripa,BPD000035812,2023-07-06 18:31:00,2023,2023-07-01,18,Thursday,evening,Vehicle,10,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
@@ -8406,8 +8406,8 @@ ripa,BPD000035866,2023-07-08 12:01:00,2023,2023-07-01,12,Saturday,midday,Vehicle
 ripa,BPD000035867,2023-07-08 12:12:00,2023,2023-07-01,12,Saturday,midday,Vehicle,10,37.872,-122.269,37.87,-122.27,Moving violation,VC 22100,turn / lane,Citation for infraction,citation
 ripa,BPD000035869,2023-07-08 12:30:00,2023,2023-07-01,12,Saturday,midday,Vehicle,15,37.866,-122.306,37.865,-122.31,Moving violation,VC 14601.1,license / registration,Citation for infraction,citation
 ripa,BPD000035870,2023-07-08 12:41:00,2023,2023-07-01,12,Saturday,midday,Vehicle,5,37.873,-122.268,37.87,-122.27,Moving violation,VC 21461,stop sign,Warning (verbal or written),warning
-ripa,BPD000035871,2023-07-08 13:07:00,2023,2023-07-01,13,Saturday,midday,Vehicle,8,37.872,-122.268,37.87,-122.27,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000035872,2023-07-08 13:07:00,2023,2023-07-01,13,Saturday,midday,Vehicle,8,37.872,-122.27,37.87,-122.27,Moving violation,VC 21461,stop sign,Citation for infraction,citation
+ripa,BPD000035871,2023-07-08 13:07:00,2023,2023-07-01,13,Saturday,midday,Vehicle,8,37.872,-122.268,37.87,-122.27,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000035880,2023-07-08 13:19:00,2023,2023-07-01,13,Saturday,midday,Vehicle,7,37.866,-122.306,37.865,-122.31,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000035873,2023-07-08 13:30:00,2023,2023-07-01,13,Saturday,midday,Vehicle,5,37.872,-122.269,37.87,-122.27,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000035874,2023-07-08 13:41:00,2023,2023-07-01,13,Saturday,midday,Vehicle,6,37.872,-122.269,37.87,-122.27,Moving violation,VC 22102,turn / lane,Citation for infraction,citation
@@ -8501,9 +8501,9 @@ ripa,BPD000036002,2023-07-11 17:25:00,2023,2023-07-01,17,Tuesday,evening,Vehicle
 ripa,BPD000035992,2023-07-11 17:26:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,3,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000035993,2023-07-11 17:27:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,4,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000036003,2023-07-11 17:27:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,8,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
-ripa,BPD000035996,2023-07-11 17:28:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,3,37.894,-122.283,37.89,-122.285,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000036004,2023-07-11 17:28:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,8,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000035998,2023-07-11 17:28:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,3,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
+ripa,BPD000035996,2023-07-11 17:28:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,3,37.894,-122.283,37.89,-122.285,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000036066,2023-07-11 17:29:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,10,37.895,-122.279,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000036005,2023-07-11 17:30:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,8,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000036007,2023-07-11 17:33:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,8,37.895,-122.28,37.895,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
@@ -8523,11 +8523,11 @@ ripa,BPD000035980,2023-07-11 18:31:00,2023,2023-07-01,18,Tuesday,evening,Vehicle
 ripa,BPD000035981,2023-07-11 18:33:00,2023,2023-07-01,18,Tuesday,evening,Vehicle,10,37.869,-122.27,37.865,-122.27,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000036063,2023-07-11 18:36:00,2023,2023-07-01,18,Tuesday,evening,Bicycle,2,37.874,-122.292,37.87,-122.295,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
 ripa,BPD000035982,2023-07-11 18:40:00,2023,2023-07-01,18,Tuesday,evening,Vehicle,10,37.874,-122.271,37.87,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
-ripa,BPD000035990,2023-07-11 18:50:00,2023,2023-07-01,18,Tuesday,evening,Vehicle,15,37.868,-122.298,37.865,-122.3,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000035985,2023-07-11 18:50:00,2023,2023-07-01,18,Tuesday,evening,Vehicle,10,37.872,-122.269,37.87,-122.27,Moving violation,VC 27315,equipment,Citation for infraction,citation
+ripa,BPD000035990,2023-07-11 18:50:00,2023,2023-07-01,18,Tuesday,evening,Vehicle,15,37.868,-122.298,37.865,-122.3,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000035988,2023-07-11 18:55:00,2023,2023-07-01,18,Tuesday,evening,Vehicle,15,37.868,-122.299,37.865,-122.3,Moving violation,VC 23123.5,phone,Citation for infraction,citation
-ripa,BPD000036064,2023-07-11 18:56:00,2023,2023-07-01,18,Tuesday,evening,Vehicle,10,37.868,-122.298,37.865,-122.3,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000035983,2023-07-11 18:56:00,2023,2023-07-01,18,Tuesday,evening,Vehicle,8,37.874,-122.292,37.87,-122.295,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
+ripa,BPD000036064,2023-07-11 18:56:00,2023,2023-07-01,18,Tuesday,evening,Vehicle,10,37.868,-122.298,37.865,-122.3,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000035987,2023-07-11 19:14:00,2023,2023-07-01,19,Tuesday,evening,Vehicle,5,37.889,-122.271,37.885,-122.275,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000036065,2023-07-11 19:36:00,2023,2023-07-01,19,Tuesday,evening,Vehicle,10,37.866,-122.307,37.865,-122.31,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000035994,2023-07-11 19:45:00,2023,2023-07-01,19,Tuesday,evening,Vehicle,10,37.865,-122.271,37.865,-122.275,Moving violation,VC 23123,phone,Warning (verbal or written),warning
@@ -8582,8 +8582,8 @@ ripa,BPD000036090,2023-07-15 09:30:00,2023,2023-07-01,9,Saturday,morning,Bicycle
 ripa,BPD000036091,2023-07-15 09:30:00,2023,2023-07-01,9,Saturday,morning,Vehicle,7,37.872,-122.269,37.87,-122.27,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 ripa,BPD000036094,2023-07-15 10:04:00,2023,2023-07-01,10,Saturday,midday,Vehicle,5,37.865,-122.293,37.865,-122.295,Moving violation,VC 22450,stop sign,Warning (verbal or written),warning
 ripa,BPD000036096,2023-07-15 10:14:00,2023,2023-07-01,10,Saturday,midday,Vehicle,8,37.866,-122.294,37.865,-122.295,Moving violation,VC 22450,stop sign,Citation for infraction,citation
-ripa,BPD000036095,2023-07-15 10:20:00,2023,2023-07-01,10,Saturday,midday,Vehicle,3,37.872,-122.268,37.87,-122.27,Moving violation,VC 21461,stop sign,Warning (verbal or written),warning
 ripa,BPD000036347,2023-07-15 10:20:00,2023,2023-07-01,10,Saturday,midday,Vehicle,16,37.865,-122.289,37.865,-122.29,Equipment violation,VC 21658,turn / lane,Warning (verbal or written),warning
+ripa,BPD000036095,2023-07-15 10:20:00,2023,2023-07-01,10,Saturday,midday,Vehicle,3,37.872,-122.268,37.87,-122.27,Moving violation,VC 21461,stop sign,Warning (verbal or written),warning
 ripa,BPD000036097,2023-07-15 10:46:00,2023,2023-07-01,10,Saturday,midday,Bicycle,8,37.864,-122.293,37.86,-122.295,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000036098,2023-07-15 10:58:00,2023,2023-07-01,10,Saturday,midday,Vehicle,9,37.854,-122.292,37.85,-122.295,Non-moving violation including registration,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000036099,2023-07-15 11:05:00,2023,2023-07-01,11,Saturday,midday,Bicycle,10,37.864,-122.293,37.86,-122.295,Moving violation,VC 22450,stop sign,Citation for infraction,citation
@@ -8711,8 +8711,8 @@ ripa,BPD000036270,2023-07-25 16:29:00,2023,2023-07-01,16,Tuesday,evening,Vehicle
 ripa,BPD000036293,2023-07-25 16:40:00,2023,2023-07-01,16,Tuesday,evening,Vehicle,8,37.878,-122.306,37.875,-122.31,Moving violation,VC 21460,turn / lane,Citation for infraction,citation
 ripa,BPD000036271,2023-07-25 16:40:00,2023,2023-07-01,16,Tuesday,evening,Vehicle,8,37.878,-122.306,37.875,-122.31,Moving violation,VC 21460,turn / lane,Citation for infraction,citation
 ripa,BPD000036294,2023-07-25 17:31:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,8,37.875,-122.294,37.875,-122.295,Moving violation,VC 27315,equipment,Citation for infraction,citation
-ripa,BPD000036295,2023-07-25 17:45:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,8,37.876,-122.294,37.875,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000036273,2023-07-25 17:45:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,8,37.869,-122.293,37.865,-122.295,Moving violation,VC 23123,phone,Citation for infraction,citation
+ripa,BPD000036295,2023-07-25 17:45:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,8,37.876,-122.294,37.875,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 ripa,BPD000036296,2023-07-25 17:58:00,2023,2023-07-01,17,Tuesday,evening,Vehicle,8,37.87,-122.292,37.87,-122.295,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 ripa,BPD000036274,2023-07-25 18:18:00,2023,2023-07-01,18,Tuesday,evening,Vehicle,8,37.869,-122.298,37.865,-122.3,Moving violation,VC 23123,phone,Citation for infraction,citation
 ripa,BPD000036297,2023-07-25 18:20:00,2023,2023-07-01,18,Tuesday,evening,Vehicle,8,37.87,-122.28,37.87,-122.28,Moving violation,VC 23123.5,phone,Citation for infraction,citation
@@ -8950,8 +8950,8 @@ ripa,BPD000036683,2023-08-22 13:01:00,2023,2023-08-01,13,Tuesday,midday,Vehicle,
 ripa,BPD000036686,2023-08-22 21:18:00,2023,2023-08-01,21,Tuesday,late evening,Vehicle,5,37.864,-122.264,37.86,-122.265,Moving violation,VC 21453,red light,Warning (verbal or written),warning
 ripa,BPD000036687,2023-08-23 02:10:00,2023,2023-08-01,2,Wednesday,night,Vehicle,10,37.854,-122.277,37.85,-122.28,Moving violation,VC 22107,turn / lane,Warning (verbal or written),warning
 ripa,BPD000036688,2023-08-23 02:21:00,2023,2023-08-01,2,Wednesday,night,Vehicle,10,37.876,-122.305,37.875,-122.305,Equipment violation,,unknown,No action,no action
-ripa,BPD000036691,2023-08-23 14:56:00,2023,2023-08-01,14,Wednesday,midday,Vehicle,5,37.87,-122.293,37.87,-122.295,Equipment violation,VC 24600,equipment,Warning (verbal or written),warning
 ripa,BPD000036690,2023-08-23 14:56:00,2023,2023-08-01,14,Wednesday,midday,Vehicle,5,37.87,-122.293,37.87,-122.295,Non-moving violation including registration,VC 4000,license / registration,Warning (verbal or written),warning
+ripa,BPD000036691,2023-08-23 14:56:00,2023,2023-08-01,14,Wednesday,midday,Vehicle,5,37.87,-122.293,37.87,-122.295,Equipment violation,VC 24600,equipment,Warning (verbal or written),warning
 ripa,BPD000036703,2023-08-23 15:00:00,2023,2023-08-01,15,Wednesday,midday,Vehicle,10,37.871,-122.29,37.87,-122.29,Moving violation,VC 22101,turn / lane,Warning (verbal or written),warning
 ripa,BPD000036695,2023-08-24 07:04:00,2023,2023-08-01,7,Thursday,morning,Vehicle,8,37.868,-122.298,37.865,-122.3,Moving violation,VC 16028,license / registration,Citation for infraction,citation
 ripa,BPD000036696,2023-08-24 08:10:00,2023,2023-08-01,8,Thursday,morning,Vehicle,10,37.861,-122.251,37.86,-122.255,Moving violation,VC 23123.5,phone,Citation for infraction,citation
@@ -9073,8 +9073,8 @@ ripa,BPD000036883,2023-09-04 08:35:00,2023,2023-09-01,8,Monday,morning,Vehicle,8
 ripa,BPD000036881,2023-09-04 08:42:00,2023,2023-09-01,8,Monday,morning,Vehicle,8,37.87,-122.282,37.87,-122.285,Moving violation,VC 21950,fail to yield to ped,Warning (verbal or written)| Citation for infraction,citation
 ripa,BPD000036882,2023-09-04 08:50:00,2023,2023-09-01,8,Monday,morning,Vehicle,8,37.871,-122.281,37.87,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000036885,2023-09-04 09:09:00,2023,2023-09-01,9,Monday,morning,Vehicle,8,37.87,-122.283,37.87,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
-ripa,BPD000036886,2023-09-04 09:10:00,2023,2023-09-01,9,Monday,morning,Vehicle,10,37.871,-122.28,37.87,-122.28,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000036887,2023-09-04 09:10:00,2023,2023-09-01,9,Monday,morning,Vehicle,12,37.87,-122.284,37.87,-122.285,Moving violation,VC 12500,license / registration,Citation for infraction,citation
+ripa,BPD000036886,2023-09-04 09:10:00,2023,2023-09-01,9,Monday,morning,Vehicle,10,37.871,-122.28,37.87,-122.28,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000036888,2023-09-04 09:31:00,2023,2023-09-01,9,Monday,morning,Vehicle,10,37.871,-122.28,37.87,-122.28,Moving violation,VC 21950,fail to yield to ped,Warning (verbal or written),warning
 ripa,BPD000036889,2023-09-04 09:32:00,2023,2023-09-01,9,Monday,morning,Vehicle,8,37.871,-122.281,37.87,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 ripa,BPD000036890,2023-09-04 09:35:00,2023,2023-09-01,9,Monday,morning,Vehicle,8,37.87,-122.28,37.87,-122.28,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
@@ -9852,8 +9852,8 @@ ripa,BPD000038053,2023-12-18 01:25:00,2023,2023-12-01,1,Monday,night,Vehicle,12,
 ripa,BPD000038055,2023-12-18 02:59:00,2023,2023-12-01,2,Monday,night,Vehicle,15,37.872,-122.273,37.87,-122.275,Moving violation,VC 21453,red light,Warning (verbal or written),warning
 ripa,BPD000038062,2023-12-18 11:40:00,2023,2023-12-01,11,Monday,midday,Vehicle,8,37.857,-122.268,37.855,-122.27,Moving violation,VC 21453,red light,Citation for infraction,citation
 ripa,BPD000038063,2023-12-18 12:12:00,2023,2023-12-01,12,Monday,midday,Vehicle,5,37.867,-122.265,37.865,-122.265,Moving violation,VC 21453,red light,Warning (verbal or written),warning
-ripa,BPD000038068,2023-12-18 15:11:00,2023,2023-12-01,15,Monday,midday,Vehicle,10,37.888,-122.276,37.885,-122.28,Equipment violation,VC 5204,license / registration,Warning (verbal or written),warning
 ripa,BPD000038067,2023-12-18 15:11:00,2023,2023-12-01,15,Monday,midday,Vehicle,10,37.888,-122.276,37.885,-122.28,Equipment violation,VC 5204,license / registration,Warning (verbal or written),warning
+ripa,BPD000038068,2023-12-18 15:11:00,2023,2023-12-01,15,Monday,midday,Vehicle,10,37.888,-122.276,37.885,-122.28,Equipment violation,VC 5204,license / registration,Warning (verbal or written),warning
 ripa,BPD000038069,2023-12-18 15:20:00,2023,2023-12-01,15,Monday,midday,Vehicle,20,37.883,-122.275,37.88,-122.275,Equipment violation,VC 4000,license / registration,Warning (verbal or written),warning
 ripa,BPD000038072,2023-12-19 03:08:00,2023,2023-12-01,3,Tuesday,night,Vehicle,15,37.868,-122.293,37.865,-122.295,Equipment violation,VC 38170,other,Warning (verbal or written),warning
 ripa,BPD000038073,2023-12-19 06:50:00,2023,2023-12-01,6,Tuesday,morning,Vehicle,7,37.869,-122.293,37.865,-122.295,Moving violation,VC 21453,red light,Citation for infraction,citation
@@ -10164,8 +10164,8 @@ new,B00000000382,2024-02-06 13:47:00,2024,2024-02-01,13,Tuesday,midday,Vehicle,5
 new,B00000000391,2024-02-06 13:55:00,2024,2024-02-01,13,Tuesday,midday,Vehicle,8,37.853,-122.271,37.85,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000000383,2024-02-06 13:57:00,2024,2024-02-01,13,Tuesday,midday,Vehicle,8,37.856,-122.275,37.855,-122.275,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 new,B00000000384,2024-02-06 14:07:00,2024,2024-02-01,14,Tuesday,midday,Vehicle,5,37.873,-122.27,37.87,-122.27,Moving violation,VC 27315,equipment,Citation for infraction,citation
-new,B00000000385,2024-02-06 14:29:00,2024,2024-02-01,14,Tuesday,midday,Vehicle,8,37.867,-122.266,37.865,-122.27,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000000386,2024-02-06 14:29:00,2024,2024-02-01,14,Tuesday,midday,Vehicle,5,37.866,-122.306,37.865,-122.31,Moving violation,VC 21461,stop sign,Citation for infraction,citation
+new,B00000000385,2024-02-06 14:29:00,2024,2024-02-01,14,Tuesday,midday,Vehicle,8,37.867,-122.266,37.865,-122.27,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000000387,2024-02-06 14:47:00,2024,2024-02-01,14,Tuesday,midday,Vehicle,8,37.869,-122.252,37.865,-122.255,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 new,B00000000388,2024-02-06 15:16:00,2024,2024-02-01,15,Tuesday,midday,Vehicle,8,37.872,-122.282,37.87,-122.285,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000000389,2024-02-06 15:39:00,2024,2024-02-01,15,Tuesday,midday,Vehicle,8,37.871,-122.293,37.87,-122.295,Moving violation,VC 23123,phone,Citation for infraction,citation
@@ -10208,8 +10208,8 @@ new,B00000000438,2024-02-12 23:57:00,2024,2024-02-01,23,Monday,late evening,Vehi
 new,B00000000453,2024-02-13 03:04:00,2024,2024-02-01,3,Tuesday,night,Vehicle,5,37.86,-122.262,37.86,-122.265,Equipment violation,VC 24600,equipment,Verbal warning,warning
 new,B00000000458,2024-02-13 10:31:00,2024,2024-02-01,10,Tuesday,midday,Vehicle,5,37.873,-122.282,37.87,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000000459,2024-02-13 10:44:00,2024,2024-02-01,10,Tuesday,midday,Vehicle,8,37.852,-122.288,37.85,-122.29,Moving violation,VC 23123,phone,Verbal warning,warning
-new,B00000000460,2024-02-13 10:50:00,2024,2024-02-01,10,Tuesday,midday,Vehicle,8,37.859,-122.272,37.855,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000000461,2024-02-13 10:50:00,2024,2024-02-01,10,Tuesday,midday,Vehicle,5,37.87,-122.283,37.87,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
+new,B00000000460,2024-02-13 10:50:00,2024,2024-02-01,10,Tuesday,midday,Vehicle,8,37.859,-122.272,37.855,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000000466,2024-02-13 10:51:00,2024,2024-02-01,10,Tuesday,midday,Vehicle,8,37.855,-122.263,37.855,-122.265,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000000462,2024-02-13 11:09:00,2024,2024-02-01,11,Tuesday,midday,Vehicle,5,37.871,-122.275,37.87,-122.275,Moving violation,VC 23123.5,phone,Verbal warning,warning
 new,B00000000476,2024-02-13 11:15:00,2024,2024-02-01,11,Tuesday,midday,Vehicle,8,37.85,-122.291,37.85,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
@@ -10299,8 +10299,8 @@ new,B00000000625,2024-02-25 21:19:00,2024,2024-02-01,21,Sunday,late evening,Vehi
 new,B00000000624,2024-02-25 21:30:00,2024,2024-02-01,21,Sunday,late evening,Vehicle,47,37.863,-122.29,37.86,-122.29,Non-moving violation including registration,VC 5204,license / registration,Verbal warning,warning
 new,B00000000623,2024-02-25 21:48:00,2024,2024-02-01,21,Sunday,late evening,Vehicle,20,37.895,-122.265,37.895,-122.265,Moving violation,VC 23103,other,Citation for infraction,citation
 new,B00000000630,2024-02-26 18:26:00,2024,2024-02-01,18,Monday,evening,Vehicle,5,37.864,-122.268,37.86,-122.27,Moving violation,VC 22450,stop sign,Verbal warning,warning
-new,B00000000632,2024-02-26 19:22:00,2024,2024-02-01,19,Monday,evening,Vehicle,10,37.866,-122.264,37.865,-122.265,Moving violation,VC 21453,red light,Verbal warning,warning
 new,B00000000631,2024-02-26 19:22:00,2024,2024-02-01,19,Monday,evening,Vehicle,5,37.876,-122.273,37.875,-122.275,Moving violation,VC 21453,red light,Verbal warning,warning
+new,B00000000632,2024-02-26 19:22:00,2024,2024-02-01,19,Monday,evening,Vehicle,10,37.866,-122.264,37.865,-122.265,Moving violation,VC 21453,red light,Verbal warning,warning
 new,B00000000634,2024-02-26 20:50:00,2024,2024-02-01,20,Monday,late evening,Vehicle,5,37.881,-122.274,37.88,-122.275,Moving violation,VC 22450,stop sign,Verbal warning,warning
 new,B00000000636,2024-02-26 21:39:00,2024,2024-02-01,21,Monday,late evening,Vehicle,15,37.879,-122.296,37.875,-122.3,Moving violation,VC 21453,red light,Verbal warning,warning
 new,B00000000640,2024-02-26 23:42:00,2024,2024-02-01,23,Monday,late evening,Vehicle,40,37.851,-122.272,37.85,-122.275,Equipment violation,VC 5200,license / registration,Verbal warning,warning
@@ -10370,8 +10370,8 @@ new,B00000000725,2024-03-03 19:14:00,2024,2024-03-01,19,Sunday,evening,Vehicle,1
 new,B00000000727,2024-03-03 23:38:00,2024,2024-03-01,23,Sunday,late evening,Vehicle,10,37.866,-122.261,37.865,-122.265,Moving violation,VC 21453,red light,Verbal warning,warning
 new,B00000000728,2024-03-04 00:05:00,2024,2024-03-01,0,Monday,night,Vehicle,10,37.868,-122.264,37.865,-122.265,Moving violation,VC 21453,red light,Verbal warning,warning
 new,B00000000734,2024-03-04 13:13:00,2024,2024-03-01,13,Monday,midday,Vehicle,5,37.877,-122.277,37.875,-122.28,Moving violation,VC 22450,stop sign,Verbal warning,warning
-new,B00000000736,2024-03-04 13:36:00,2024,2024-03-01,13,Monday,midday,Vehicle,5,37.877,-122.284,37.875,-122.285,Moving violation,VC 22350,speed,Verbal warning,warning
 new,B00000000735,2024-03-04 13:36:00,2024,2024-03-01,13,Monday,midday,Vehicle,5,37.869,-122.291,37.865,-122.295,Moving violation,VC 22107,turn / lane,Verbal warning,warning
+new,B00000000736,2024-03-04 13:36:00,2024,2024-03-01,13,Monday,midday,Vehicle,5,37.877,-122.284,37.875,-122.285,Moving violation,VC 22350,speed,Verbal warning,warning
 new,B00000000737,2024-03-04 13:50:00,2024,2024-03-01,13,Monday,midday,Vehicle,8,37.869,-122.295,37.865,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000000738,2024-03-04 13:58:00,2024,2024-03-01,13,Monday,midday,Vehicle,4,37.868,-122.299,37.865,-122.3,Moving violation,VC 21461,stop sign,Verbal warning,warning
 new,B00000000743,2024-03-04 18:11:00,2024,2024-03-01,18,Monday,evening,Vehicle,10,37.864,-122.25,37.86,-122.25,Moving violation,VC 22450,stop sign,Written warning,warning
@@ -10813,8 +10813,8 @@ new,B00000001428,2024-04-17 11:32:00,2024,2024-04-01,11,Wednesday,midday,Vehicle
 new,B00000001427,2024-04-17 11:38:00,2024,2024-04-01,11,Wednesday,midday,Vehicle,5,37.869,-122.298,37.865,-122.3,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000001429,2024-04-17 11:48:00,2024,2024-04-01,11,Wednesday,midday,Vehicle,8,37.863,-122.272,37.86,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000001436,2024-04-17 11:50:00,2024,2024-04-01,11,Wednesday,midday,Vehicle,7,37.869,-122.293,37.865,-122.295,Moving violation,VC 21453,red light,Citation for infraction,citation
-new,B00000001435,2024-04-17 12:00:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,20,37.869,-122.292,37.865,-122.295,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 new,B00000001430,2024-04-17 12:00:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,5,37.871,-122.279,37.87,-122.28,Moving violation,VC 23123,phone,Citation for infraction,citation
+new,B00000001435,2024-04-17 12:00:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,20,37.869,-122.292,37.865,-122.295,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 new,B00000001431,2024-04-17 12:18:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,8,37.859,-122.272,37.855,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000001440,2024-04-17 12:25:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,15,,,,,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 new,B00000001432,2024-04-17 12:35:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,8,37.864,-122.272,37.86,-122.275,Moving violation,VC 14601.1,license / registration,Citation for infraction,citation
@@ -10905,8 +10905,8 @@ new,B00000001537,2024-04-24 12:06:00,2024,2024-04-01,12,Wednesday,midday,Vehicle
 new,B00000001540,2024-04-24 12:11:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,7,37.866,-122.272,37.865,-122.275,Moving violation,VC 23123,phone,Citation for infraction,citation
 new,B00000001541,2024-04-24 12:24:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,8,37.859,-122.272,37.855,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000001539,2024-04-24 12:27:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,8,37.867,-122.267,37.865,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
-new,B00000001543,2024-04-24 12:37:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,5,37.855,-122.267,37.855,-122.27,Moving violation,VC 21460,turn / lane,Verbal warning,warning
 new,B00000001547,2024-04-24 12:37:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,8,37.867,-122.265,37.865,-122.265,Moving violation,VC 21461,stop sign,Citation for infraction,citation
+new,B00000001543,2024-04-24 12:37:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,5,37.855,-122.267,37.855,-122.27,Moving violation,VC 21460,turn / lane,Verbal warning,warning
 new,B00000001542,2024-04-24 12:43:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,5,37.852,-122.291,37.85,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000001545,2024-04-24 12:49:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,8,37.857,-122.267,37.855,-122.27,Moving violation,VC 23123,phone,Citation for infraction,citation
 new,B00000001544,2024-04-24 12:56:00,2024,2024-04-01,12,Wednesday,midday,Vehicle,5,37.859,-122.294,37.855,-122.295,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
@@ -11155,8 +11155,8 @@ new,B00000002139,2024-05-24 21:44:00,2024,2024-05-01,21,Friday,late evening,Vehi
 new,B00000001901,2024-05-24 22:00:00,2024,2024-05-01,22,Friday,late evening,Vehicle,5,37.879,-122.303,37.875,-122.305,Moving violation,VC 22450,stop sign,Verbal warning,warning
 new,B00000001904,2024-05-25 17:27:00,2024,2024-05-01,17,Saturday,evening,Vehicle,2,37.872,-122.293,37.87,-122.295,Equipment violation,VC 4000,license / registration,Verbal warning,warning
 new,B00000001906,2024-05-25 20:58:00,2024,2024-05-01,20,Saturday,late evening,Vehicle,2,37.853,-122.287,37.85,-122.29,Moving violation,VC 24250,equipment,Verbal warning,warning
-new,B00000001907,2024-05-25 21:17:00,2024,2024-05-01,21,Saturday,late evening,Vehicle,5,37.869,-122.254,37.865,-122.255,Moving violation,VC 22107,turn / lane,Verbal warning,warning
 new,B00000001911,2024-05-25 21:17:00,2024,2024-05-01,21,Saturday,late evening,Vehicle,3,37.865,-122.297,37.865,-122.3,Equipment violation,VC 24400,equipment,Verbal warning,warning
+new,B00000001907,2024-05-25 21:17:00,2024,2024-05-01,21,Saturday,late evening,Vehicle,5,37.869,-122.254,37.865,-122.255,Moving violation,VC 22107,turn / lane,Verbal warning,warning
 new,B00000001908,2024-05-25 21:25:00,2024,2024-05-01,21,Saturday,late evening,Vehicle,2,37.862,-122.268,37.86,-122.27,Moving violation,VC 24250,equipment,Verbal warning,warning
 new,B00000002140,2024-05-25 23:22:00,2024,2024-05-01,23,Saturday,late evening,Vehicle,8,37.862,-122.251,37.86,-122.255,Moving violation,VC 22450,stop sign,Written warning,warning
 new,B00000001912,2024-05-26 15:05:00,2024,2024-05-01,15,Sunday,midday,Vehicle,5,37.872,-122.271,37.87,-122.275,Moving violation,VC 23123,phone,Verbal warning,warning
@@ -11836,8 +11836,8 @@ new,B00000003145,2024-08-29 21:15:00,2024,2024-08-01,21,Thursday,late evening,Ve
 new,B00000003127,2024-08-29 21:25:00,2024,2024-08-01,21,Thursday,late evening,Vehicle,5,37.87,-122.283,37.87,-122.285,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 new,B00000003131,2024-08-29 21:27:00,2024,2024-08-01,21,Thursday,late evening,Vehicle,17,37.87,-122.284,37.87,-122.285,Non-moving violation including registration,,unknown,Custodial arrest without warrant,arrest
 new,B00000003146,2024-08-29 21:50:00,2024,2024-08-01,21,Thursday,late evening,Vehicle,10,37.87,-122.284,37.87,-122.285,Moving violation,VC 12500,license / registration,Citation for infraction,citation
-new,B00000003139,2024-08-29 21:55:00,2024,2024-08-01,21,Thursday,late evening,Vehicle,8,37.87,-122.284,37.87,-122.285,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 new,B00000003130,2024-08-29 21:55:00,2024,2024-08-01,21,Thursday,late evening,Vehicle,5,37.87,-122.283,37.87,-122.285,Moving violation,VC 12500,license / registration,Citation for infraction,citation
+new,B00000003139,2024-08-29 21:55:00,2024,2024-08-01,21,Thursday,late evening,Vehicle,8,37.87,-122.284,37.87,-122.285,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 new,B00000003128,2024-08-29 22:00:00,2024,2024-08-01,22,Thursday,late evening,Vehicle,10,37.87,-122.284,37.87,-122.285,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 new,B00000003126,2024-08-29 22:15:00,2024,2024-08-01,22,Thursday,late evening,Vehicle,10,37.87,-122.284,37.87,-122.285,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 new,B00000003147,2024-08-29 22:15:00,2024,2024-08-01,22,Thursday,late evening,Vehicle,10,37.87,-122.284,37.87,-122.285,Moving violation,VC 12500,license / registration,Citation for infraction,citation
@@ -11919,8 +11919,8 @@ new,B00000003170,2024-09-04 00:37:00,2024,2024-09-01,0,Wednesday,night,Vehicle,1
 new,B00000003174,2024-09-04 07:15:00,2024,2024-09-01,7,Wednesday,morning,Vehicle,8,37.871,-122.276,37.87,-122.28,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003173,2024-09-04 07:23:00,2024,2024-09-01,7,Wednesday,morning,Vehicle,5,37.871,-122.274,37.87,-122.275,Moving violation,VC 21950,fail to yield to ped,Written warning,warning
 new,B00000003175,2024-09-04 07:26:00,2024,2024-09-01,7,Wednesday,morning,Vehicle,8,37.871,-122.273,37.87,-122.275,Moving violation,VC 16028,license / registration,Citation for infraction| Verbal warning,citation
-new,B00000003180,2024-09-04 07:30:00,2024,2024-09-01,7,Wednesday,morning,Vehicle,2,37.871,-122.281,37.87,-122.285,Moving violation,VC 21950,fail to yield to ped,Verbal warning,warning
 new,B00000003177,2024-09-04 07:30:00,2024,2024-09-01,7,Wednesday,morning,Vehicle,8,37.871,-122.274,37.87,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+new,B00000003180,2024-09-04 07:30:00,2024,2024-09-01,7,Wednesday,morning,Vehicle,2,37.871,-122.281,37.87,-122.285,Moving violation,VC 21950,fail to yield to ped,Verbal warning,warning
 new,B00000003176,2024-09-04 07:31:00,2024,2024-09-01,7,Wednesday,morning,Vehicle,5,37.871,-122.275,37.87,-122.275,Moving violation,VC 21950,fail to yield to ped,Verbal warning,warning
 new,B00000003178,2024-09-04 07:45:00,2024,2024-09-01,7,Wednesday,morning,Vehicle,8,37.871,-122.278,37.87,-122.28,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003179,2024-09-04 07:46:00,2024,2024-09-01,7,Wednesday,morning,Vehicle,5,37.871,-122.274,37.87,-122.275,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
@@ -11991,8 +11991,8 @@ new,B00000003268,2024-09-09 17:15:00,2024,2024-09-01,17,Monday,evening,Vehicle,8
 new,B00000003270,2024-09-10 07:16:00,2024,2024-09-01,7,Tuesday,morning,Vehicle,3,37.869,-122.294,37.865,-122.295,Moving violation,VC 21453,red light,Verbal warning,warning
 new,B00000003271,2024-09-10 07:28:00,2024,2024-09-01,7,Tuesday,morning,Vehicle,7,37.874,-122.266,37.87,-122.27,Moving violation,VC 21655.1,other,Verbal warning,warning
 new,B00000003274,2024-09-10 08:25:00,2024,2024-09-01,8,Tuesday,morning,Vehicle,8,37.872,-122.266,37.87,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
-new,B00000003275,2024-09-10 08:29:00,2024,2024-09-01,8,Tuesday,morning,Vehicle,2,37.873,-122.282,37.87,-122.285,Moving violation,VC 21453,red light,Verbal warning,warning
 new,B00000003273,2024-09-10 08:29:00,2024,2024-09-01,8,Tuesday,morning,Vehicle,8,37.868,-122.266,37.865,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+new,B00000003275,2024-09-10 08:29:00,2024,2024-09-01,8,Tuesday,morning,Vehicle,2,37.873,-122.282,37.87,-122.285,Moving violation,VC 21453,red light,Verbal warning,warning
 new,B00000003278,2024-09-10 08:41:00,2024,2024-09-01,8,Tuesday,morning,Vehicle,8,37.871,-122.266,37.87,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003276,2024-09-10 08:43:00,2024,2024-09-01,8,Tuesday,morning,Vehicle,5,37.871,-122.266,37.87,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003277,2024-09-10 08:45:00,2024,2024-09-01,8,Tuesday,morning,Vehicle,5,37.871,-122.266,37.87,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
@@ -12000,10 +12000,10 @@ new,B00000003279,2024-09-10 08:59:00,2024,2024-09-01,8,Tuesday,morning,Vehicle,2
 new,B00000003280,2024-09-10 09:03:00,2024,2024-09-01,9,Tuesday,morning,Vehicle,5,37.867,-122.262,37.865,-122.265,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003281,2024-09-10 09:10:00,2024,2024-09-01,9,Tuesday,morning,Vehicle,12,37.869,-122.266,37.865,-122.27,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000003282,2024-09-10 09:38:00,2024,2024-09-01,9,Tuesday,morning,Vehicle,8,37.87,-122.266,37.87,-122.27,Moving violation,VC 27315,equipment,Citation for infraction| Verbal warning,citation
-new,B00000003284,2024-09-10 09:46:00,2024,2024-09-01,9,Tuesday,morning,Vehicle,8,37.871,-122.266,37.87,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003283,2024-09-10 09:46:00,2024,2024-09-01,9,Tuesday,morning,Vehicle,5,37.87,-122.271,37.87,-122.275,Moving violation,VC 21461,stop sign,Verbal warning,warning
-new,B00000003285,2024-09-10 10:00:00,2024,2024-09-01,10,Tuesday,midday,Vehicle,5,37.873,-122.266,37.87,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+new,B00000003284,2024-09-10 09:46:00,2024,2024-09-01,9,Tuesday,morning,Vehicle,8,37.871,-122.266,37.87,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003305,2024-09-10 10:00:00,2024,2024-09-01,10,Tuesday,midday,Vehicle,7,37.87,-122.266,37.87,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+new,B00000003285,2024-09-10 10:00:00,2024,2024-09-01,10,Tuesday,midday,Vehicle,5,37.873,-122.266,37.87,-122.27,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003286,2024-09-10 10:07:00,2024,2024-09-01,10,Tuesday,midday,Vehicle,8,37.868,-122.261,37.865,-122.265,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000003288,2024-09-10 10:42:00,2024,2024-09-01,10,Tuesday,midday,Vehicle,5,37.87,-122.284,37.87,-122.285,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000003290,2024-09-10 15:23:00,2024,2024-09-01,15,Tuesday,midday,Vehicle,3,37.854,-122.271,37.85,-122.275,Equipment violation,VC 4000,license / registration,Verbal warning,warning
@@ -12077,12 +12077,12 @@ new,B00000003423,2024-09-22 19:02:00,2024,2024-09-01,19,Sunday,evening,Vehicle,2
 new,B00000003417,2024-09-22 23:57:00,2024,2024-09-01,23,Sunday,late evening,Vehicle,5,37.871,-122.273,37.87,-122.275,Moving violation,VC 21453,red light,Verbal warning,warning
 new,B00000003427,2024-09-23 06:35:00,2024,2024-09-01,6,Monday,morning,Vehicle,20,37.869,-122.296,37.865,-122.3,Moving violation,VC 21453,red light,Citation for infraction,citation
 new,B00000003477,2024-09-23 07:00:00,2024,2024-09-01,7,Monday,morning,Vehicle,8,37.856,-122.288,37.855,-122.29,Moving violation,VC 21453,red light,Citation for infraction,citation
-new,B00000003476,2024-09-23 07:25:00,2024,2024-09-01,7,Monday,morning,Vehicle,8,37.857,-122.288,37.855,-122.29,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003446,2024-09-23 07:25:00,2024,2024-09-01,7,Monday,morning,Vehicle,5,37.851,-122.291,37.85,-122.295,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+new,B00000003476,2024-09-23 07:25:00,2024,2024-09-01,7,Monday,morning,Vehicle,8,37.857,-122.288,37.855,-122.29,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003426,2024-09-23 07:33:00,2024,2024-09-01,7,Monday,morning,Vehicle,8,37.855,-122.288,37.855,-122.29,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003428,2024-09-23 07:36:00,2024,2024-09-01,7,Monday,morning,Vehicle,5,37.853,-122.284,37.85,-122.285,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
-new,B00000003475,2024-09-23 07:40:00,2024,2024-09-01,7,Monday,morning,Vehicle,8,37.857,-122.288,37.855,-122.29,Moving violation,VC 16028,license / registration,Citation for infraction,citation
 new,B00000003447,2024-09-23 07:40:00,2024,2024-09-01,7,Monday,morning,Vehicle,6,37.852,-122.287,37.85,-122.29,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+new,B00000003475,2024-09-23 07:40:00,2024,2024-09-01,7,Monday,morning,Vehicle,8,37.857,-122.288,37.855,-122.29,Moving violation,VC 16028,license / registration,Citation for infraction,citation
 new,B00000003429,2024-09-23 07:47:00,2024,2024-09-01,7,Monday,morning,Vehicle,5,37.856,-122.288,37.855,-122.29,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003430,2024-09-23 07:53:00,2024,2024-09-01,7,Monday,morning,Vehicle,8,37.853,-122.287,37.85,-122.29,Moving violation,VC 21951,fail to yield to ped,Citation for infraction,citation
 new,B00000003448,2024-09-23 07:58:00,2024,2024-09-01,7,Monday,morning,Vehicle,6,37.856,-122.288,37.855,-122.29,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
@@ -12166,8 +12166,8 @@ new,B00000003576,2024-09-29 09:10:00,2024,2024-09-01,9,Sunday,morning,Vehicle,8,
 new,B00000003547,2024-09-29 09:12:00,2024,2024-09-01,9,Sunday,morning,Vehicle,8,37.872,-122.273,37.87,-122.275,Moving violation,VC 4000,license / registration,Citation for infraction,citation
 new,B00000003549,2024-09-29 09:30:00,2024,2024-09-01,9,Sunday,morning,Vehicle,8,37.872,-122.273,37.87,-122.275,Moving violation,VC 22350,speed,Citation for infraction,citation
 new,B00000003548,2024-09-29 09:42:00,2024,2024-09-01,9,Sunday,morning,Vehicle,8,37.87,-122.273,37.87,-122.275,Moving violation,VC 22350,speed,Citation for infraction,citation
-new,B00000003551,2024-09-29 10:14:00,2024,2024-09-01,10,Sunday,midday,Vehicle,8,37.87,-122.287,37.87,-122.29,Moving violation,VC 22350,speed,Citation for infraction,citation
 new,B00000003550,2024-09-29 10:14:00,2024,2024-09-01,10,Sunday,midday,Vehicle,8,37.87,-122.287,37.87,-122.29,Moving violation,VC 16028,license / registration,Citation for infraction,citation
+new,B00000003551,2024-09-29 10:14:00,2024,2024-09-01,10,Sunday,midday,Vehicle,8,37.87,-122.287,37.87,-122.29,Moving violation,VC 22350,speed,Citation for infraction,citation
 new,B00000003552,2024-09-29 10:30:00,2024,2024-09-01,10,Sunday,midday,Vehicle,8,37.87,-122.29,37.87,-122.29,Moving violation,VC 21453,red light,Citation for infraction,citation
 new,B00000003553,2024-09-29 10:41:00,2024,2024-09-01,10,Sunday,midday,Vehicle,8,37.86,-122.293,37.86,-122.295,Moving violation,VC 22350,speed,Citation for infraction,citation
 new,B00000003555,2024-09-29 10:58:00,2024,2024-09-01,10,Sunday,midday,Vehicle,8,37.861,-122.292,37.86,-122.295,Moving violation,VC 22350,speed,Citation for infraction,citation
@@ -12226,8 +12226,8 @@ new,B00000003613,2024-09-30 13:16:00,2024,2024-09-01,13,Monday,midday,Vehicle,5,
 new,B00000003614,2024-09-30 13:20:00,2024,2024-09-01,13,Monday,midday,Vehicle,8,37.879,-122.295,37.875,-122.295,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003615,2024-09-30 13:31:00,2024,2024-09-01,13,Monday,midday,Vehicle,5,37.88,-122.296,37.88,-122.3,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003617,2024-09-30 13:32:00,2024,2024-09-01,13,Monday,midday,Vehicle,17,37.876,-122.295,37.875,-122.295,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
-new,B00000003624,2024-09-30 13:49:00,2024,2024-09-01,13,Monday,midday,Vehicle,5,37.879,-122.295,37.875,-122.295,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003616,2024-09-30 13:49:00,2024,2024-09-01,13,Monday,midday,Vehicle,5,37.879,-122.295,37.875,-122.295,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
+new,B00000003624,2024-09-30 13:49:00,2024,2024-09-01,13,Monday,midday,Vehicle,5,37.879,-122.295,37.875,-122.295,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003618,2024-09-30 13:54:00,2024,2024-09-01,13,Monday,midday,Vehicle,10,37.875,-122.294,37.875,-122.295,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
 new,B00000003619,2024-09-30 14:40:00,2024,2024-09-01,14,Monday,midday,Vehicle,5,37.866,-122.306,37.865,-122.31,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000003628,2024-09-30 19:36:00,2024,2024-09-01,19,Monday,evening,Vehicle,30,37.865,-122.296,37.865,-122.3,Moving violation,VC 22450,stop sign,Citation for infraction,citation
@@ -12830,8 +12830,8 @@ new,B00000004630,2024-12-30 23:40:00,2024,2024-12-01,23,Monday,late evening,Vehi
 new,B00000004648,2024-12-31 07:19:00,2024,2024-12-01,7,Tuesday,morning,Vehicle,5,37.857,-122.253,37.855,-122.255,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 new,B00000004649,2024-12-31 07:38:00,2024,2024-12-01,7,Tuesday,morning,Vehicle,5,37.857,-122.253,37.855,-122.255,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 new,B00000004633,2024-12-31 07:39:00,2024,2024-12-01,7,Tuesday,morning,Vehicle,8,37.856,-122.253,37.855,-122.255,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
-new,B00000004650,2024-12-31 07:40:00,2024,2024-12-01,7,Tuesday,morning,Vehicle,6,37.858,-122.253,37.855,-122.255,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 new,B00000004635,2024-12-31 07:40:00,2024,2024-12-01,7,Tuesday,morning,Vehicle,8,37.857,-122.253,37.855,-122.255,Moving violation,VC 21461,stop sign,Citation for infraction,citation
+new,B00000004650,2024-12-31 07:40:00,2024,2024-12-01,7,Tuesday,morning,Vehicle,6,37.858,-122.253,37.855,-122.255,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 new,B00000004636,2024-12-31 07:47:00,2024,2024-12-01,7,Tuesday,morning,Vehicle,8,37.857,-122.253,37.855,-122.255,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000004634,2024-12-31 07:49:00,2024,2024-12-01,7,Tuesday,morning,Vehicle,8,37.856,-122.253,37.855,-122.255,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 new,B00000004637,2024-12-31 07:58:00,2024,2024-12-01,7,Tuesday,morning,Vehicle,8,37.857,-122.253,37.855,-122.255,Moving violation,VC 21461,stop sign,Citation for infraction,citation
@@ -12845,8 +12845,8 @@ new,B00000004639,2024-12-31 08:23:00,2024,2024-12-01,8,Tuesday,morning,Vehicle,8
 new,B00000004641,2024-12-31 08:30:00,2024,2024-12-01,8,Tuesday,morning,Vehicle,8,37.857,-122.253,37.855,-122.255,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000004653,2024-12-31 08:32:00,2024,2024-12-01,8,Tuesday,morning,Vehicle,5,37.857,-122.253,37.855,-122.255,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 new,B00000004654,2024-12-31 08:43:00,2024,2024-12-01,8,Tuesday,morning,Vehicle,5,37.857,-122.253,37.855,-122.255,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
-new,B00000004643,2024-12-31 08:44:00,2024,2024-12-01,8,Tuesday,morning,Vehicle,8,37.857,-122.253,37.855,-122.255,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000004642,2024-12-31 08:44:00,2024,2024-12-01,8,Tuesday,morning,Vehicle,8,37.856,-122.253,37.855,-122.255,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
+new,B00000004643,2024-12-31 08:44:00,2024,2024-12-01,8,Tuesday,morning,Vehicle,8,37.857,-122.253,37.855,-122.255,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000004645,2024-12-31 08:45:00,2024,2024-12-01,8,Tuesday,morning,Vehicle,10,37.857,-122.254,37.855,-122.255,Moving violation,VC 22101,turn / lane,Citation for infraction| Verbal warning,citation
 new,B00000004646,2024-12-31 10:00:00,2024,2024-12-01,10,Tuesday,midday,Vehicle,8,37.872,-122.271,37.87,-122.275,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000004644,2024-12-31 10:01:00,2024,2024-12-01,10,Tuesday,midday,Vehicle,8,37.872,-122.27,37.87,-122.27,Moving violation,VC 21461,stop sign,Citation for infraction,citation
@@ -13323,8 +13323,8 @@ new,B00000005418,2025-02-26 08:10:00,2025,2025-02-01,8,Wednesday,morning,Vehicle
 new,B00000005431,2025-02-26 08:25:00,2025,2025-02-01,8,Wednesday,morning,Vehicle,5,37.865,-122.271,37.865,-122.275,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 new,B00000005419,2025-02-26 08:28:00,2025,2025-02-01,8,Wednesday,morning,Vehicle,12,37.865,-122.272,37.865,-122.275,Moving violation,VC 4000,license / registration,Citation for infraction,citation
 new,B00000005421,2025-02-26 08:42:00,2025,2025-02-01,8,Wednesday,morning,Vehicle,8,37.867,-122.27,37.865,-122.27,Moving violation,VC 23124,other,Citation for infraction,citation
-new,B00000005430,2025-02-26 08:43:00,2025,2025-02-01,8,Wednesday,morning,Vehicle,5,37.868,-122.292,37.865,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000005422,2025-02-26 08:43:00,2025,2025-02-01,8,Wednesday,morning,Vehicle,8,37.867,-122.272,37.865,-122.275,Non-moving violation including registration,VC 12951,license / registration,Citation for infraction,citation
+new,B00000005430,2025-02-26 08:43:00,2025,2025-02-01,8,Wednesday,morning,Vehicle,5,37.868,-122.292,37.865,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000005429,2025-02-26 11:49:00,2025,2025-02-01,11,Wednesday,midday,Vehicle,27,37.867,-122.272,37.865,-122.275,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 new,B00000005427,2025-02-26 11:57:00,2025,2025-02-01,11,Wednesday,midday,Vehicle,8,37.864,-122.314,37.86,-122.315,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000005424,2025-02-26 11:58:00,2025,2025-02-01,11,Wednesday,midday,Vehicle,8,37.869,-122.269,37.865,-122.27,Moving violation,VC 21650,other,Citation for infraction,citation
@@ -13852,8 +13852,8 @@ new,B00000006221,2025-04-16 09:09:00,2025,2025-04-01,9,Wednesday,morning,Vehicle
 new,B00000006223,2025-04-16 09:20:00,2025,2025-04-01,9,Wednesday,morning,Vehicle,8,37.871,-122.276,37.87,-122.28,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000006225,2025-04-16 09:29:00,2025,2025-04-01,9,Wednesday,morning,Vehicle,10,37.873,-122.294,37.87,-122.295,Moving violation,VC 22450,stop sign,Citation for infraction,citation
 new,B00000006226,2025-04-16 09:50:00,2025,2025-04-01,9,Wednesday,morning,Vehicle,10,37.876,-122.292,37.875,-122.295,Moving violation,VC 21461,stop sign,Citation for infraction,citation
-new,B00000006227,2025-04-16 10:19:00,2025,2025-04-01,10,Wednesday,midday,Vehicle,8,37.862,-122.279,37.86,-122.28,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006228,2025-04-16 10:19:00,2025,2025-04-01,10,Wednesday,midday,Vehicle,10,37.877,-122.28,37.875,-122.28,Moving violation,VC 4000,license / registration,Citation for infraction,citation
+new,B00000006227,2025-04-16 10:19:00,2025,2025-04-01,10,Wednesday,midday,Vehicle,8,37.862,-122.279,37.86,-122.28,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006229,2025-04-16 10:35:00,2025,2025-04-01,10,Wednesday,midday,Vehicle,8,37.867,-122.282,37.865,-122.285,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000006230,2025-04-16 10:55:00,2025,2025-04-01,10,Wednesday,midday,Vehicle,10,37.876,-122.285,37.875,-122.285,Moving violation,VC 21461,stop sign,Citation for infraction,citation
 new,B00000006231,2025-04-16 11:10:00,2025,2025-04-01,11,Wednesday,midday,Vehicle,10,37.877,-122.286,37.875,-122.29,Equipment violation,VC 4000,license / registration,Citation for infraction,citation
@@ -13910,15 +13910,15 @@ new,B00000006313,2025-04-23 08:31:00,2025,2025-04-01,8,Wednesday,morning,Vehicle
 new,B00000006324,2025-04-23 08:35:00,2025,2025-04-01,8,Wednesday,morning,Vehicle,5,37.872,-122.273,37.87,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006333,2025-04-23 08:46:00,2025,2025-04-01,8,Wednesday,morning,Vehicle,7,37.857,-122.253,37.855,-122.255,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 new,B00000006323,2025-04-23 08:50:00,2025,2025-04-01,8,Wednesday,morning,Vehicle,5,37.87,-122.273,37.87,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
-new,B00000006947,2025-04-23 08:50:00,2025,2025-04-01,8,Wednesday,morning,Vehicle,7,37.865,-122.267,37.865,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006314,2025-04-23 08:50:00,2025,2025-04-01,8,Wednesday,morning,Vehicle,8,37.873,-122.268,37.87,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction| Verbal warning,citation
+new,B00000006947,2025-04-23 08:50:00,2025,2025-04-01,8,Wednesday,morning,Vehicle,7,37.865,-122.267,37.865,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006948,2025-04-23 09:15:00,2025,2025-04-01,9,Wednesday,morning,Vehicle,7,37.866,-122.267,37.865,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006315,2025-04-23 09:25:00,2025,2025-04-01,9,Wednesday,morning,Vehicle,20,37.871,-122.276,37.87,-122.28,Moving violation,VC 14601.1,license / registration,Citation for infraction| Verbal warning,citation
 new,B00000006322,2025-04-23 09:35:00,2025,2025-04-01,9,Wednesday,morning,Vehicle,5,37.872,-122.273,37.87,-122.275,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006949,2025-04-23 09:39:00,2025,2025-04-01,9,Wednesday,morning,Vehicle,5,37.869,-122.268,37.865,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006316,2025-04-23 09:49:00,2025,2025-04-01,9,Wednesday,morning,Vehicle,10,37.871,-122.269,37.87,-122.27,Moving violation,VC 22100,turn / lane,Citation for infraction,citation
-new,B00000006320,2025-04-23 10:04:00,2025,2025-04-01,10,Wednesday,midday,Vehicle,5,37.869,-122.292,37.865,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006950,2025-04-23 10:04:00,2025,2025-04-01,10,Wednesday,midday,Vehicle,5,37.868,-122.273,37.865,-122.275,Moving violation,VC 23123.5,phone,Verbal warning,warning
+new,B00000006320,2025-04-23 10:04:00,2025,2025-04-01,10,Wednesday,midday,Vehicle,5,37.869,-122.292,37.865,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006319,2025-04-23 10:25:00,2025,2025-04-01,10,Wednesday,midday,Vehicle,5,37.869,-122.292,37.865,-122.295,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006318,2025-04-23 10:50:00,2025,2025-04-01,10,Wednesday,midday,Vehicle,8,37.868,-122.297,37.865,-122.3,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000006329,2025-04-23 11:03:00,2025,2025-04-01,11,Wednesday,midday,Vehicle,20,37.87,-122.268,37.87,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
@@ -14010,8 +14010,8 @@ new,B00000006460,2025-05-02 16:30:00,2025,2025-05-01,16,Friday,evening,Vehicle,3
 new,B00000006461,2025-05-02 18:30:00,2025,2025-05-01,18,Friday,evening,Vehicle,14,37.877,-122.28,37.875,-122.28,Moving violation,VC 21453,red light,Citation for infraction,citation
 new,B00000006733,2025-05-02 18:46:00,2025,2025-05-01,18,Friday,evening,Vehicle,10,37.878,-122.276,37.875,-122.28,Moving violation,VC 23123,phone,Verbal warning,warning
 new,B00000006463,2025-05-02 23:06:00,2025,2025-05-01,23,Friday,late evening,Vehicle,5,37.866,-122.259,37.865,-122.26,Moving violation,VC 22107,turn / lane,Verbal warning,warning
-new,B00000006466,2025-05-03 00:31:00,2025,2025-05-01,0,Saturday,night,Vehicle,4,37.868,-122.265,37.865,-122.265,Moving violation,VC 21658,turn / lane,Verbal warning,warning
 new,B00000006465,2025-05-03 00:31:00,2025,2025-05-01,0,Saturday,night,Vehicle,12,37.869,-122.257,37.865,-122.26,Equipment violation,VC 24250,equipment,Verbal warning,warning
+new,B00000006466,2025-05-03 00:31:00,2025,2025-05-01,0,Saturday,night,Vehicle,4,37.868,-122.265,37.865,-122.265,Moving violation,VC 21658,turn / lane,Verbal warning,warning
 new,B00000006467,2025-05-03 01:30:00,2025,2025-05-01,1,Saturday,night,Vehicle,5,37.861,-122.267,37.86,-122.27,Equipment violation,VC 5204,license / registration,Verbal warning,warning
 new,B00000006468,2025-05-03 02:28:00,2025,2025-05-01,2,Saturday,night,Vehicle,5,37.865,-122.255,37.865,-122.255,Moving violation,VC 21453,red light,Citation for infraction,citation
 new,B00000006523,2025-05-03 15:52:00,2025,2025-05-01,15,Saturday,midday,Vehicle,6,37.873,-122.272,37.87,-122.275,Moving violation,VC 21802,turn / lane,Verbal warning,warning
@@ -14576,8 +14576,8 @@ new,B00000007349,2025-07-11 14:21:00,2025,2025-07-01,14,Friday,midday,Vehicle,10
 new,B00000007350,2025-07-11 17:43:00,2025,2025-07-01,17,Friday,evening,Vehicle,5,37.863,-122.297,37.86,-122.3,Moving violation,VC 21460,turn / lane,Verbal warning,warning
 new,B00000007351,2025-07-11 19:10:00,2025,2025-07-01,19,Friday,evening,Vehicle,8,37.87,-122.269,37.87,-122.27,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 new,B00000007353,2025-07-11 19:31:00,2025,2025-07-01,19,Friday,evening,Vehicle,10,37.865,-122.259,37.865,-122.26,Moving violation,VC 22350,speed,Citation for infraction,citation
-new,B00000007352,2025-07-11 19:40:00,2025,2025-07-01,19,Friday,evening,Vehicle,10,37.851,-122.286,37.85,-122.29,Equipment violation,VC 5201,license / registration,Verbal warning,warning
 new,B00000007355,2025-07-11 19:40:00,2025,2025-07-01,19,Friday,evening,Vehicle,8,37.869,-122.295,37.865,-122.295,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
+new,B00000007352,2025-07-11 19:40:00,2025,2025-07-01,19,Friday,evening,Vehicle,10,37.851,-122.286,37.85,-122.29,Equipment violation,VC 5201,license / registration,Verbal warning,warning
 new,B00000007934,2025-07-11 21:21:00,2025,2025-07-01,21,Friday,late evening,Vehicle,20,37.861,-122.317,37.86,-122.32,Equipment violation,VC 5200,license / registration,Citation for infraction,citation
 new,B00000007357,2025-07-11 21:45:00,2025,2025-07-01,21,Friday,late evening,Vehicle,10,37.866,-122.312,37.865,-122.315,Moving violation,VC 12500,license / registration,Citation for infraction,citation
 new,B00000007358,2025-07-11 23:03:00,2025,2025-07-01,23,Friday,late evening,Vehicle,3,37.851,-122.291,37.85,-122.295,Equipment violation,VC 24400,equipment,Verbal warning,warning
@@ -15961,8 +15961,8 @@ new,B00000009389,2026-01-17 12:58:00,2026,2026-01-01,12,Saturday,midday,Vehicle,
 new,B00000009392,2026-01-17 19:32:00,2026,2026-01-01,19,Saturday,evening,Vehicle,7,37.868,-122.297,37.865,-122.3,Moving violation,VC 24951,equipment,Verbal warning,warning
 new,B00000009391,2026-01-17 19:39:00,2026,2026-01-01,19,Saturday,evening,Vehicle,5,37.869,-122.258,37.865,-122.26,Equipment violation,VC 24252,equipment,Verbal warning,warning
 new,B00000009394,2026-01-17 19:58:00,2026,2026-01-01,19,Saturday,evening,Vehicle,4,37.855,-122.267,37.855,-122.27,Equipment violation,VC 23103,other,Verbal warning,warning
-new,B00000009412,2026-01-17 20:00:00,2026,2026-01-01,20,Saturday,late evening,Vehicle,15,37.866,-122.261,37.865,-122.265,Non-moving violation including registration,VC 4000,license / registration,Citation for infraction,citation
 new,B00000009395,2026-01-17 20:00:00,2026,2026-01-01,20,Saturday,late evening,Vehicle,6,37.871,-122.293,37.87,-122.295,Equipment violation,VC 24600,equipment,Verbal warning,warning
+new,B00000009412,2026-01-17 20:00:00,2026,2026-01-01,20,Saturday,late evening,Vehicle,15,37.866,-122.261,37.865,-122.265,Non-moving violation including registration,VC 4000,license / registration,Citation for infraction,citation
 new,B00000009408,2026-01-17 20:16:00,2026,2026-01-01,20,Saturday,late evening,Vehicle,5,37.872,-122.294,37.87,-122.295,Non-moving violation including registration,VC 4000,license / registration,Verbal warning,warning
 new,B00000009393,2026-01-17 20:18:00,2026,2026-01-01,20,Saturday,late evening,Vehicle,45,37.865,-122.27,37.865,-122.27,Non-moving violation including registration,,unknown,Custodial arrest without warrant,arrest
 new,B00000009398,2026-01-18 09:07:00,2026,2026-01-01,9,Sunday,morning,Vehicle,2,37.88,-122.269,37.88,-122.27,Moving violation,VC 22108,other,Verbal warning,warning
@@ -15989,8 +15989,8 @@ new,B00000009429,2026-01-20 00:39:00,2026,2026-01-01,0,Tuesday,night,Vehicle,6,3
 new,B00000009430,2026-01-20 01:30:00,2026,2026-01-01,1,Tuesday,night,Vehicle,5,37.87,-122.284,37.87,-122.285,Moving violation,VC 24250,equipment,Verbal warning,warning
 new,B00000009434,2026-01-20 15:26:00,2026,2026-01-01,15,Tuesday,midday,Vehicle,10,37.872,-122.273,37.87,-122.275,Moving violation,VC 22101,turn / lane,Citation for infraction,citation
 new,B00000009436,2026-01-20 16:02:00,2026,2026-01-01,16,Tuesday,evening,Vehicle,15,37.854,-122.289,37.85,-122.29,Moving violation,VC 23123,phone,Citation for infraction,citation
-new,B00000009441,2026-01-20 16:25:00,2026,2026-01-01,16,Tuesday,evening,Vehicle,10,37.871,-122.282,37.87,-122.285,Non-moving violation including registration,VC 5200,license / registration,Verbal warning,warning
 new,B00000009437,2026-01-20 16:25:00,2026,2026-01-01,16,Tuesday,evening,Vehicle,15,37.856,-122.279,37.855,-122.28,Moving violation,VC 38300,other,Citation for infraction,citation
+new,B00000009441,2026-01-20 16:25:00,2026,2026-01-01,16,Tuesday,evening,Vehicle,10,37.871,-122.282,37.87,-122.285,Non-moving violation including registration,VC 5200,license / registration,Verbal warning,warning
 new,B00000009438,2026-01-20 16:41:00,2026,2026-01-01,16,Tuesday,evening,Vehicle,10,37.854,-122.279,37.85,-122.28,Moving violation,VC 38300,other,Citation for infraction,citation
 new,B00000009440,2026-01-20 16:49:00,2026,2026-01-01,16,Tuesday,evening,Vehicle,11,37.862,-122.281,37.86,-122.285,Moving violation,VC 21453,red light,Citation for infraction,citation
 new,B00000009439,2026-01-20 16:59:00,2026,2026-01-01,16,Tuesday,evening,Vehicle,15,37.852,-122.279,37.85,-122.28,Moving violation,VC 38300,other,Citation for infraction,citation
@@ -16091,8 +16091,8 @@ new,B00000009562,2026-01-29 14:53:00,2026,2026-01-01,14,Thursday,midday,Vehicle,
 new,B00000009552,2026-01-29 14:57:00,2026,2026-01-01,14,Thursday,midday,Vehicle,8,37.874,-122.294,37.87,-122.295,Non-moving violation including registration,VC 23123.5,phone,Citation for infraction,citation
 new,B00000009563,2026-01-29 15:06:00,2026,2026-01-01,15,Thursday,midday,Vehicle,10,37.877,-122.269,37.875,-122.27,Moving violation,VC 23123.5,phone,Citation for infraction,citation
 new,B00000009553,2026-01-29 15:35:00,2026,2026-01-01,15,Thursday,midday,Vehicle,10,37.877,-122.283,37.875,-122.285,Moving violation,VC 22450,stop sign,Citation for infraction,citation
-new,B00000009565,2026-01-29 16:03:00,2026,2026-01-01,16,Thursday,evening,Vehicle,10,37.873,-122.27,37.87,-122.27,Moving violation,VC 23123,phone,Citation for infraction,citation
 new,B00000009554,2026-01-29 16:03:00,2026,2026-01-01,16,Thursday,evening,Vehicle,8,37.858,-122.289,37.855,-122.29,Non-moving violation including registration,VC 23123.5,phone,Citation for infraction,citation
+new,B00000009565,2026-01-29 16:03:00,2026,2026-01-01,16,Thursday,evening,Vehicle,10,37.873,-122.27,37.87,-122.27,Moving violation,VC 23123,phone,Citation for infraction,citation
 new,B00000009566,2026-01-29 16:23:00,2026,2026-01-01,16,Thursday,evening,Vehicle,10,37.88,-122.274,37.88,-122.275,Moving violation,VC 21453,red light,Citation for infraction,citation
 new,B00000009555,2026-01-29 17:00:00,2026,2026-01-01,17,Thursday,evening,Vehicle,15,37.867,-122.291,37.865,-122.295,Non-moving violation including registration,VC 12500,license / registration,Citation for infraction,citation
 new,B00000009556,2026-01-29 17:13:00,2026,2026-01-01,17,Thursday,evening,Vehicle,10,37.851,-122.293,37.85,-122.295,Moving violation,VC 23123,phone,Citation for infraction,citation
@@ -16226,8 +16226,8 @@ new,B00000009734,2026-02-12 11:26:00,2026,2026-02-01,11,Thursday,midday,Vehicle,
 new,B00000009733,2026-02-12 11:27:00,2026,2026-02-01,11,Thursday,midday,Vehicle,10,37.852,-122.286,37.85,-122.29,Moving violation,VC 23123,phone,Citation for infraction,citation
 new,B00000009736,2026-02-12 11:37:00,2026,2026-02-01,11,Thursday,midday,Vehicle,8,37.865,-122.281,37.865,-122.285,Moving violation,VC 21951,fail to yield to ped,Citation for infraction,citation
 new,B00000009735,2026-02-12 11:40:00,2026,2026-02-01,11,Thursday,midday,Vehicle,10,37.853,-122.287,37.85,-122.29,Moving violation,VC 21950,fail to yield to ped,Citation for infraction,citation
-new,B00000009738,2026-02-12 11:50:00,2026,2026-02-01,11,Thursday,midday,Vehicle,9,37.87,-122.282,37.87,-122.285,Non-moving violation including registration,VC 27315,equipment,Citation for infraction,citation
 new,B00000009737,2026-02-12 11:50:00,2026,2026-02-01,11,Thursday,midday,Vehicle,10,37.854,-122.276,37.85,-122.28,Moving violation,VC 23123,phone,Citation for infraction,citation
+new,B00000009738,2026-02-12 11:50:00,2026,2026-02-01,11,Thursday,midday,Vehicle,9,37.87,-122.282,37.87,-122.285,Non-moving violation including registration,VC 27315,equipment,Citation for infraction,citation
 new,B00000009739,2026-02-12 12:28:00,2026,2026-02-01,12,Thursday,midday,Vehicle,15,37.857,-122.288,37.855,-122.29,Moving violation,VC 23123,phone,Citation for infraction,citation
 new,B00000009740,2026-02-12 13:02:00,2026,2026-02-01,13,Thursday,midday,Vehicle,10,37.868,-122.298,37.865,-122.3,Moving violation,VC 23123,phone,Citation for infraction,citation
 new,B00000009741,2026-02-12 13:03:00,2026,2026-02-01,13,Thursday,midday,Vehicle,8,37.864,-122.313,37.86,-122.315,Moving violation,VC 22350,speed,Citation for infraction,citation
