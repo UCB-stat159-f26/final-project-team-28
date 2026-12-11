@@ -1,0 +1,10 @@
+group,mean,size
+equipment,0.347,1466
+speed,0.361,862
+other,0.403,1377
+red light,0.442,1696
+turn / lane,0.454,1590
+license / registration,0.465,2646
+stop sign,0.621,2674
+fail to yield to ped,0.621,745
+phone,0.87,2438

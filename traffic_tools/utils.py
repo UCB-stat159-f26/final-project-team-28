@@ -6,7 +6,7 @@ import numpy as np
 def to_grid(lat, lon, size=0.005):
     """Snap lat/lon to the south-west corner of a grid cell.
 
-    0.005 deg is about 550 x 440 m in Berkeley.
+    0.005 deg is about 550 x 440 m in Berkeley. Used for stops, collisions and calls.
 
     Args:
         lat (float or array): latitude in degrees
