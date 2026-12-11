@@ -154,3 +154,42 @@ def violation_group(code):
     if law == "VC" and 24000 <= float(section) < 29000:
         return "equipment"
     return "other"
+
+
+# most severe first
+OUTCOMES = ["arrest", "cite and release", "citation", "warning", "other", "no action"]
+
+
+def worst_outcome(result):
+    """Reduce a ResultOfStop value to the most severe outcome.
+
+    One stop can have several results joined by ``|``. We don't split on
+    ``|`` because one of the BPD labels ("Noncriminal transport ...")
+    has a ``|`` inside it, so instead we look for key words, checking the
+    most severe outcome first.
+
+    Parameters
+    ----------
+    result : str or None
+        Raw ResultOfStop text.
+
+    Returns
+    -------
+    str
+        One of OUTCOMES. Psychiatric holds, field interview cards,
+        transports etc. count as "other". Missing values give "no action".
+    """
+    if not isinstance(result, str):
+        return "no action"
+    text = result.lower()
+    if "arrest" in text:
+        return "arrest"
+    if "in-field cite" in text:
+        return "cite and release"
+    if "citation" in text:
+        return "citation"
+    if "warning" in text:
+        return "warning"
+    if text.strip() == "no action":
+        return "no action"
+    return "other"
