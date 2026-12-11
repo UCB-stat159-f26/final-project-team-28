@@ -9,6 +9,8 @@ from .paths import DATA_RAW
 
 COLLISION_FILE = "Collision_Data_(2011_to_Current)_-5081589139416405175.csv"
 
+SEVERITY_ORDER = ["fatal", "serious", "minor", "possible", "unspecified", "none"]
+
 
 def mercator_to_wgs84(x, y):
     """Convert Web Mercator (EPSG:3857) coordinates to WGS-84 lat/lon.
@@ -60,11 +62,85 @@ def load_collisions(raw_dir=DATA_RAW):
 
     df["lat"], df["lon"] = mercator_to_wgs84(df["x"].values, df["y"].values)
 
+    df["pcf_code"] = df["pcf_description"].map(pcf_code)
+    df["severity"] = df["severity_raw"].map(severity_label)
+
     keep = [
         "datetime", "year", "month", "hour", "day_of_week",
-        "location", "pcf_description", "pcf_category",
-        "involved_objects", "party_at_fault", "severity_raw",
+        "location", "pcf_code", "pcf_description", "pcf_category",
+        "involved_objects", "party_at_fault", "severity",
         "serious_injuries", "minor_injuries", "possible_injuries",
         "lat", "lon",
     ]
     return df[keep].reset_index(drop=True)
+
+
+def pcf_code(description):
+    """Extract the violation code from a PCF description string.
+
+    "VC 22350: Unsafe speed ..." -> "VC 22350"
+    "Unknown / Not Stated" -> None, "Other" -> None
+    """
+    if not isinstance(description, str):
+        return None
+    m = re.match(r"([A-Z]+ [\d.]+(?:\([a-z]\))?)", description)
+    if m is None:
+        return None
+    return m.group(1)
+
+
+CAUSE_GROUPS = {
+    "speed": ["Speed Laws"],
+    "turning / starting": ["Turning, Starting, Signaling"],
+    "right of way": ["Right of Way"],
+    "pedestrian": ["Pedestrians"],
+    "signals / signs": ["Signs, Signals, Markings"],
+    "DUI": ["Alcohol, DUI, Drug Offenses"],
+    "passing / overtaking": ["Driving, Overtaking, Passing"],
+}
+
+
+def cause_group(pcf_category):
+    """Map a PCF Category to a simplified cause group."""
+    if pd.isna(pcf_category):
+        return "other"
+    for group, categories in CAUSE_GROUPS.items():
+        if pcf_category in categories:
+            return group
+    return "other"
+
+
+def severity_label(raw):
+    """Normalise the Injury Severity string to a short label.
+
+    "Suspected Serious Injury" -> "serious", "No Injury" -> "none", etc.
+    """
+    if pd.isna(raw):
+        return "none"
+    text = raw.lower()
+    if "fatal" in text:
+        return "fatal"
+    if "serious" in text:
+        return "serious"
+    if "minor" in text:
+        return "minor"
+    if "possible" in text:
+        return "possible"
+    if "no injury" in text:
+        return "none"
+    return "unspecified"
+
+
+def collision_mode(involved_objects):
+    """Classify a collision by the vulnerable road user involved.
+
+    Returns "pedestrian", "bicycle", or "vehicle".
+    """
+    if not isinstance(involved_objects, str):
+        return "vehicle"
+    text = involved_objects.lower()
+    if "pedestrian" in text:
+        return "pedestrian"
+    if "bicycle" in text or "skateboard" in text or "scooter" in text:
+        return "bicycle"
+    return "vehicle"
