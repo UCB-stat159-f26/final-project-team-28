@@ -18,6 +18,10 @@ def test_violation_code():
     assert violation_code("VC 5202 LICENSE PLATE DISPLAY VIO (I)") == "VC 5202"
 
 
+def test_violation_code_letter_after_number():
+    assert violation_code("VC 21461A FAIL OBEY SIGN (I)") == "VC 21461"
+
+
 def test_violation_code_takes_first_of_several():
     text = "VC 4000(A)(1) NO REG:VEH/TRAILER/ETC (I)|VC 16028(A) FAIL PROVE FIN RSP (I)"
     assert violation_code(text) == "VC 4000"

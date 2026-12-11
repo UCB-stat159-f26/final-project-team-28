@@ -1,5 +1,7 @@
 """Helpers for the BPD stop data (notebooks/02_stops.ipynb)."""
 
+import re
+
 import pandas as pd
 
 from .paths import DATA_RAW
@@ -22,7 +24,8 @@ def load_stops(raw_dir=DATA_RAW):
     Old file rows from 2024 on are dropped since the new file has them too.
 
     Args:
-        raw_dir (str or Path): folder with the two raw csv files
+        raw_dir (str or Path): folder with RIPAData.csv and
+            Berkeley_PD_Stop_Data_2024-Current.csv, default is data/raw
     Returns:
         DataFrame: one row per person stopped, columns in COLUMNS + "source"
     """
@@ -86,10 +89,11 @@ def violation_code(text):
     parts = first.split(" ")
     if len(parts) < 2 or not parts[0].isalpha():
         return None
-    section = parts[1].split("(")[0]
-    if not section[:1].isdigit():
+    # number part only, so "22450(A)" and "21461A" both work
+    section = re.match(r"\d+(\.\d+)?", parts[1])
+    if section is None:
         return None
-    return parts[0] + " " + section
+    return parts[0] + " " + section.group()
 
 
 # hand-made from the most common codes in the data, everything else is "other"
@@ -118,7 +122,7 @@ def violation_group(code):
     Returns:
         str: group name, "equipment", "other", or "unknown" if code is missing
     """
-    if code is None or code != code:
+    if pd.isna(code):
         return "unknown"
     for group, codes in VIOLATION_GROUPS.items():
         if code in codes:
