@@ -68,7 +68,7 @@ def load_stops(raw_dir=DATA_RAW):
     new["datetime"] = pd.to_datetime(new["StopDate"] + " " + new["StopTime"],
                                      format="%m/%d/%Y %H:%M")
     # new file splits warnings into verbal / written, old file doesn't
-    new["warning"] = new["VerbalWarningOffense"].fillna(new["WrittenWarningOffense"])
+    new["warning"] = new["VerbalWarningOffense"].astype(object).fillna(new["WrittenWarningOffense"])
     new["stop_type"] = new["stop_type"].str.replace(" Stop", "").str.replace("Vehicular", "Vehicle")
     new["city"] = new["city"].str.title()
 
