@@ -36,7 +36,6 @@ TODO: to be updated...
 ├── environment.yml # conda environment
 ├── Makefile # make scripts for build, test, clean, etc.
 ├── myst.yml # website configuration
-├── ai-documentation.txt # how AI tools were used
 ├── LICENSE # MIT license for code
 └── LICENSE-CC-BY # CC BY 4.0 license for text and figures
 ```
