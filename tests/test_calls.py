@@ -1,7 +1,16 @@
 import numpy as np
 import pandas as pd
+import pytest
 
-from traffic_tools.calls import call_code, load_calls, traffic_group
+from traffic_tools.calls import (
+    call_code,
+    caller_type,
+    load_calls,
+    place_name,
+    season,
+    street_names,
+    traffic_group,
+)
 
 
 def test_call_code():
@@ -34,6 +43,53 @@ def test_traffic_group_not_traffic():
     assert traffic_group("10851") is None
     assert traffic_group(None) is None
     assert traffic_group(np.nan) is None
+
+
+def test_caller_type():
+    assert caller_type("911 Call") == "public"
+    assert caller_type("Telephone") == "public"
+    assert caller_type("OnLine") == "public"
+    assert caller_type("Officer Initiated") == "officer"
+    assert caller_type("On View") == "officer"
+    assert caller_type("Alarm") == "other"
+    assert caller_type(None) == "other"
+    assert caller_type(np.nan) == "other"
+
+
+def test_street_names_block():
+    assert street_names("2500 DURANT AVE") == ["DURANT AVE"]
+    assert street_names("2100 MARTIN LUTHER KING JR WAY") == ["MARTIN LUTHER KING JR WAY"]
+    # the street itself starts with a number
+    assert street_names("1700 4TH ST") == ["4TH ST"]
+
+
+def test_street_names_intersection():
+    assert street_names("UNIVERSITY AVE  &  ACTON ST") == ["ACTON ST", "UNIVERSITY AVE"]
+    assert street_names("ACTON ST & UNIVERSITY AVE") == ["ACTON ST", "UNIVERSITY AVE"]
+
+
+def test_street_names_missing():
+    assert street_names(None) == []
+    assert street_names(np.nan) == []
+    assert street_names("  ") == []
+
+
+def test_place_name():
+    # the same intersection written both ways gets one label
+    assert place_name("UNIVERSITY AVE  &  ACTON ST") == "ACTON ST & UNIVERSITY AVE"
+    assert place_name("ACTON ST & UNIVERSITY AVE") == "ACTON ST & UNIVERSITY AVE"
+    assert place_name("2500  DURANT AVE") == "2500 DURANT AVE"
+    assert place_name(None) is None
+
+
+def test_season():
+    assert season(12) == "winter"
+    assert season(1) == "winter"
+    assert season(3) == "spring"
+    assert season(8) == "summer"
+    assert season(11) == "fall"
+    with pytest.raises(ValueError):
+        season(13)
 
 
 def write_fake_file(folder):

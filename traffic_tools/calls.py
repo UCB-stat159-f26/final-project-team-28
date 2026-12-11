@@ -1,5 +1,7 @@
 """Helpers for the BPD calls for service data (notebooks/03_calls_for_service.ipynb)."""
 
+import re
+
 import pandas as pd
 
 from .paths import DATA_RAW
@@ -83,3 +85,81 @@ def traffic_group(code):
         if code in codes:
             return group
     return None
+
+
+PUBLIC_SOURCES = ["911 Call", "Telephone", "OnLine", "Cellular",
+                  "Voice over Internet Protocol", "CHP Transfer", "CHP"]
+OFFICER_SOURCES = ["Officer Initiated", "On View", "Traffic Stop"]
+
+
+def caller_type(source):
+    """Who started the call: a member of the public or an officer.
+
+    Args:
+        source (str): raw Source value, e.g. "911 Call" or "Officer Initiated"
+    Returns:
+        str: "public", "officer", or "other" (alarms, unlabeled and missing sources)
+    """
+    if source in PUBLIC_SOURCES:
+        return "public"
+    if source in OFFICER_SOURCES:
+        return "officer"
+    return "other"
+
+
+def street_names(address):
+    """Street names in a block address.
+
+    "2500 DURANT AVE" -> ["DURANT AVE"], and an intersection like
+    "UNIVERSITY AVE  &  ACTON ST" -> ["ACTON ST", "UNIVERSITY AVE"] (sorted).
+
+    Args:
+        address (str): raw Block_Address value
+    Returns:
+        list of str: one street for a block, two for an intersection, empty if missing
+    """
+    if not isinstance(address, str) or not address.strip():
+        return []
+    parts = [" ".join(p.split()) for p in address.split("&")]
+    parts = [p for p in parts if p]
+    if len(parts) > 1:
+        return sorted(set(parts))
+    # drop the block number, "1700 4TH ST" -> "4TH ST"
+    return [re.sub(r"^\d+\s+", "", parts[0])]
+
+
+def place_name(address):
+    """One label per place, so the same intersection written both ways is counted together.
+
+    "UNIVERSITY AVE  &  ACTON ST" and "ACTON ST & UNIVERSITY AVE" -> "ACTON ST & UNIVERSITY AVE".
+    Block addresses only get their spaces cleaned up.
+
+    Args:
+        address (str): raw Block_Address value
+    Returns:
+        str or None: the label, None if missing
+    """
+    if not isinstance(address, str) or not address.strip():
+        return None
+    if "&" in address:
+        return " & ".join(street_names(address))
+    return " ".join(address.split())
+
+
+def season(month):
+    """Season of a month: winter (Dec-Feb), spring (Mar-May), summer (Jun-Aug), fall (Sep-Nov).
+
+    Args:
+        month (int): 1-12
+    Returns:
+        str: name of the season
+    """
+    if month < 1 or month > 12:
+        raise ValueError(f"month should be 1-12, got {month}")
+    if month in (12, 1, 2):
+        return "winter"
+    if month <= 5:
+        return "spring"
+    if month <= 8:
+        return "summer"
+    return "fall"
