@@ -18,3 +18,20 @@ def to_grid(lat, lon, size=0.005):
     lat = np.floor(np.asarray(lat) / size + 1e-9) * size
     lon = np.floor(np.asarray(lon) / size + 1e-9) * size
     return np.round(lat, 4), np.round(lon, 4)
+
+
+def mercator_to_latlon(x, y):
+    """Convert Web Mercator x / y (EPSG:3857, in meters) to latitude / longitude in degrees.
+
+    The collision file stores its points as Web Mercator x / y.
+
+    Args:
+        x (float or array): easting in meters
+        y (float or array): northing in meters
+    Returns:
+        tuple: (lat, lon) in degrees
+    """
+    radius = 6378137.0  # the sphere Web Mercator uses
+    lon = np.degrees(np.asarray(x, dtype=float) / radius)
+    lat = np.degrees(2 * np.arctan(np.exp(np.asarray(y, dtype=float) / radius)) - np.pi / 2)
+    return lat, lon
