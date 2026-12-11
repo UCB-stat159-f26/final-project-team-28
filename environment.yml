@@ -1,0 +1,19 @@
+name: team28-traffic
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scipy
+  - geopandas
+  - folium
+  - jupyterlab
+  - ipykernel
+  - nbconvert
+  - pytest
+  - nodejs>=20
+  - mystmd

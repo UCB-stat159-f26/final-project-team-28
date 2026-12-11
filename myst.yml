@@ -1,0 +1,25 @@
+version: 1
+project:
+  title: Does traffic enforcement in Berkeley match traffic danger?
+  authors:
+    - name: STAT 159/259 Team 28
+  github: https://github.com/UCB-stat159-f26/final-project-team-28
+  license:
+    code: MIT
+    content: CC-BY-4.0
+  exclude:
+    - instructions.md
+    - data/**
+    - tests/**
+  toc:
+    - file: README.md
+    - file: main.ipynb
+    - title: Analysis notebooks
+      children:
+        - file: notebooks/01_collisions.ipynb
+        - file: notebooks/02_stops.ipynb
+        - file: notebooks/03_calls_for_service.ipynb
+        - file: notebooks/04_enforcement_vs_danger.ipynb
+    - file: contributions.ipynb
+site:
+  template: book-theme

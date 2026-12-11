@@ -1,0 +1,4 @@
+#!/bin/bash
+# Run by Binder after the environment is built to make traffic_tools importable.
+set -e
+python -m pip install --no-deps -e .
