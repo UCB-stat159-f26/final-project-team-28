@@ -78,3 +78,34 @@ def load_stops(raw_dir=DATA_RAW):
     new["source"] = "new"
 
     return pd.concat([old, new], ignore_index=True)
+
+
+def violation_code(text):
+    """Get the code section out of an offense description.
+
+    BPD writes offenses like ``"VC 22450(A) FAIL STOP VEH:XWALK/ETC (I)"``.
+    We only keep the code and section number, without the subsection,
+    so ``"VC 22450"``. If there are several offenses separated by ``|``,
+    only the first one is used.
+
+    Parameters
+    ----------
+    text : str or None
+        Offense text from the warning or citation column.
+
+    Returns
+    -------
+    str or None
+        Something like ``"VC 22450"`` or ``"VC 23123.5"``, or None if
+        the text is missing or doesn't start with a code.
+    """
+    if not isinstance(text, str):
+        return None
+    first = text.split("|")[0].strip()
+    parts = first.split(" ")
+    if len(parts) < 2 or not parts[0].isalpha():
+        return None
+    section = parts[1].split("(")[0]
+    if not section[:1].isdigit():
+        return None
+    return parts[0] + " " + section
