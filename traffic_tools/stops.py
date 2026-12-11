@@ -17,23 +17,14 @@ COLUMNS = [
 
 
 def load_stops(raw_dir=DATA_RAW):
-    """Read both BPD stop files and stack them into one table.
+    """Read the old (RIPA) and new stop files and combine them into one table.
 
-    The two files use different column names, so they are renamed to a
-    shared set (see COLUMNS). Rows from the old RIPA file on or after
-    2024-01-01 are dropped because the new file already has them.
+    Old file rows from 2024 on are dropped since the new file has them too.
 
-    Parameters
-    ----------
-    raw_dir : str or pathlib.Path
-        Folder holding the two raw csv files.
-
-    Returns
-    -------
-    pandas.DataFrame
-        One row per person stopped, with the columns in COLUMNS. Has
-        ``datetime`` as a datetime column and a ``source`` column
-        ("ripa" or "new") saying which file the row came from.
+    Args:
+        raw_dir (str or Path): folder with the two raw csv files
+    Returns:
+        DataFrame: one row per person stopped, columns in COLUMNS + "source"
     """
     old = pd.read_csv(f"{raw_dir}/{OLD_FILE}", low_memory=False)
     new = pd.read_csv(f"{raw_dir}/{NEW_FILE}", low_memory=False)
@@ -81,23 +72,13 @@ def load_stops(raw_dir=DATA_RAW):
 
 
 def violation_code(text):
-    """Get the code section out of an offense description.
+    """Get the code from an offense string,
+    e.g. "VC 22450(A) FAIL STOP VEH:XWALK/ETC (I)" -> "VC 22450".
 
-    BPD writes offenses like ``"VC 22450(A) FAIL STOP VEH:XWALK/ETC (I)"``.
-    We only keep the code and section number, without the subsection,
-    so ``"VC 22450"``. If there are several offenses separated by ``|``,
-    only the first one is used.
-
-    Parameters
-    ----------
-    text : str or None
-        Offense text from the warning or citation column.
-
-    Returns
-    -------
-    str or None
-        Something like ``"VC 22450"`` or ``"VC 23123.5"``, or None if
-        the text is missing or doesn't start with a code.
+    Args:
+        text (str): offense text, if there are several (split by |) we use the first one
+    Returns:
+        str or None: the code, None if missing or no code found
     """
     if not isinstance(text, str):
         return None
@@ -128,22 +109,14 @@ VIOLATION_GROUPS = {
 
 
 def violation_group(code):
-    """Put a vehicle code section into a broader violation group.
+    """Map a code like "VC 21453" to a violation group (see VIOLATION_GROUPS).
 
-    Uses the VIOLATION_GROUPS lookup. Vehicle code sections 24000-28999
-    are all about equipment (lights, plates lamps, tint, seatbelts...),
-    so those go to "equipment" without being listed one by one.
+    VC 24000-28999 is all equipment stuff (lights, plates, seatbelts...).
 
-    Parameters
-    ----------
-    code : str or None
-        A code from ``violation_code``, e.g. ``"VC 21453"``.
-
-    Returns
-    -------
-    str
-        One of the keys of VIOLATION_GROUPS, "equipment", "other", or
-        "unknown" if code is missing.
+    Args:
+        code (str): output of violation_code
+    Returns:
+        str: group name, "equipment", "other", or "unknown" if code is missing
     """
     if code is None or code != code:
         return "unknown"
@@ -161,26 +134,16 @@ OUTCOMES = ["arrest", "cite and release", "citation", "warning", "other", "no ac
 
 
 def worst_outcome(result):
-    """Reduce a ResultOfStop value to the most severe outcome.
+    """Most severe outcome of a stop (order in OUTCOMES).
 
-    One stop can have several results joined by ``|``. We don't split on
-    ``|`` because one of the BPD labels ("Noncriminal transport ...")
-    has a ``|`` inside it, so instead we look for key words, checking the
-    most severe outcome first.
-
-    Parameters
-    ----------
-    result : str or None
-        Raw ResultOfStop text.
-
-    Returns
-    -------
-    str
-        One of OUTCOMES. Psychiatric holds, field interview cards,
-        transports etc. count as "other". Missing values give "no action".
+    Args:
+        result (str): raw ResultOfStop value, can have several results
+    Returns:
+        str: one of OUTCOMES, missing -> "no action"
     """
     if not isinstance(result, str):
         return "no action"
+    # can't just split on "|", one of the labels ("Noncriminal transport ...") has a | in it
     text = result.lower()
     if "arrest" in text:
         return "arrest"
@@ -196,20 +159,13 @@ def worst_outcome(result):
 
 
 def time_of_day(hour):
-    """Bin an hour (0-23) into a part of the day.
+    """Bin an hour into night (0-5), morning (6-9), midday (10-15),
+    evening (16-19) or late evening (20-23).
 
-    Bins: night 0-5, morning 6-9, midday 10-15, evening 16-19,
-    late evening 20-23. Morning and evening roughly match commute hours.
-
-    Parameters
-    ----------
-    hour : int
-        Hour of the day, 0 to 23.
-
-    Returns
-    -------
-    str
-        Name of the bin.
+    Args:
+        hour (int): 0-23
+    Returns:
+        str: name of the bin
     """
     if hour < 0 or hour > 23:
         raise ValueError(f"hour should be 0-23, got {hour}")

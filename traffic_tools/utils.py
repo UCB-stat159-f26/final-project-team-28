@@ -9,25 +9,15 @@ def hello():
 
 
 def to_grid(lat, lon, size=0.005):
-    """Snap coordinates to the corner of a square grid cell.
+    """Snap lat/lon to the south-west corner of a grid cell.
 
-    Used to put stops, collisions and calls on the same grid so they can
-    be compared cell by cell. With the default size a cell is about
-    550 m x 440 m in Berkeley. Stop data only has 3 decimals, so cells
-    smaller than 0.001 don't make sense.
+    0.005 deg is about 550 x 440 m in Berkeley. Used for stops, collisions and calls.
 
-    Parameters
-    ----------
-    lat, lon : float or array-like
-        Latitude and longitude in degrees.
-    size : float
-        Cell size in degrees.
-
-    Returns
-    -------
-    tuple
-        (lat, lon) of the south-west corner of the cell, rounded to 4
-        decimals. Same shape as the inputs.
+    Args:
+        lat, lon (float or array): coordinates in degrees
+        size (float): cell size in degrees
+    Returns:
+        tuple: (cell_lat, cell_lon)
     """
     lat = np.floor(np.asarray(lat) / size + 1e-9) * size
     lon = np.floor(np.asarray(lon) / size + 1e-9) * size
