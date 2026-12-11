@@ -3,6 +3,7 @@
 from .paths import DATA_PROCESSED, DATA_RAW, FIGURES, ROOT
 from .utils import to_grid
 from .stops import load_stops, violation_code, violation_group, worst_outcome, time_of_day
+from .calls import load_calls, call_code, traffic_group
 
 __all__ = [
     "ROOT",
@@ -15,4 +16,7 @@ __all__ = [
     "violation_group",
     "worst_outcome",
     "time_of_day",
+    "load_calls",
+    "call_code",
+    "traffic_group",
 ]
