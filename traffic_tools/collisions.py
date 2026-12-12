@@ -31,7 +31,7 @@ def load_collisions(raw_dir=DATA_RAW):
     """Read the collision CSV and return a cleaned DataFrame.
 
     Rows without a year are dropped.  Web Mercator x/y are converted
-    to WGS-84 lat/lon.
+    to WGS-84 lat/lon, and pcf_code / severity columns are derived.
     """
     df = pd.read_csv(f"{raw_dir}/{COLLISION_FILE}", low_memory=False)
 
