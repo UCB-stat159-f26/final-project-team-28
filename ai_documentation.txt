@@ -1,0 +1,7 @@
+AI Documentation
+
+We used Codex / Claude Code while working on this project.
+
+We used them to check the project instructions and review wording in the report.
+
+We wrote all the code and documentation ourselves.
