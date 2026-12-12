@@ -11,16 +11,36 @@ Traffic stops are usually justified as a road-safety tool.
 If that is their purpose, stops should concentrate where and when people actually get hurt, and where residents report dangerous driving.
 We use three datasets from the [Berkeley Police Transparency Hub](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/search) to check whether they do.
 
-## Research questions
+## Research questions and findings
 
-| Dataset | Questions | Notebook |
-| --- | --- | --- |
-| Collision Data | Where and when do injury collisions concentrate, and are the hotspots stable from year to year? How do collisions involving pedestrians and cyclists differ from vehicle-only collisions in location, timing, severity, and primary cause? | `notebooks/01_collisions.ipynb` |
-| Stop Data | Where and when do traffic stops concentrate, and has that pattern shifted over the years? Which violations are drivers stopped for, and how do outcomes (warning, citation, arrest) vary by violation type and time of day? | `notebooks/02_stops.ipynb` |
-| Calls for Service | Where and when do traffic-related calls from the public concentrate? How have the volume and mix of traffic-related calls changed over time, by season and by year? | `notebooks/03_calls_for_service.ipynb` |
-| All three | Do stops line up with collisions and calls in space and time? | `notebooks/04_enforcement_vs_danger.ipynb` |
+**Collision Data** ([`01_collisions.ipynb`](notebooks/01_collisions.ipynb)):
+- Where and when do injury collisions concentrate, and are the hotspots stable from year to year?
+- How do collisions involving pedestrians and cyclists differ from vehicle-only collisions in location, timing, severity, and primary cause?
 
-`main.ipynb` is the report. It discusses the results using the saved figures and tables.
+We find that hotspots are stable (Spearman r > 0.82 between consecutive years).
+Pedestrian and bicycle collisions are about 25% of all collisions but carry a disproportionate share of serious injuries, and shift later in the day.
+
+**Stop Data** ([`02_stops.ipynb`](notebooks/02_stops.ipynb)):
+- Where and when do traffic stops concentrate, and has that pattern shifted over the years?
+- Which violations are drivers stopped for, and how do outcomes (warning, citation, arrest) vary by violation type and time of day?
+
+Stops peak late at night (9 pm to midnight), unlike collisions which peak in the afternoon rush.
+About 80% are for moving violations; phone use is almost always cited, while speeding often gets a warning.
+
+**Calls for Service** ([`03_calls_for_service.ipynb`](notebooks/03_calls_for_service.ipynb)):
+- Where and when do traffic-related calls from the public concentrate?
+- How have the volume and mix of traffic-related calls changed over time, by season and by year?
+
+Calls mirror collisions almost perfectly in space and time.
+Collision and hit-and-run calls grew about 5% per year; fall is the busiest season.
+
+**Joint Analysis** ([`04_enforcement_vs_danger.ipynb`](notebooks/04_enforcement_vs_danger.ipynb)):
+- Do stops line up with collisions and calls in space and time?
+
+Enforcement broadly matches danger in space (Spearman r = 0.85-0.96), but stops are under-represented during the afternoon rush and over-represented at night.
+Some cells in west Berkeley get far more stops per collision than south Berkeley or the hills.
+
+[`main.ipynb`](main.ipynb) is the full report, discussing the results with saved figures and tables.
 
 ## Repository layout
 
