@@ -24,21 +24,34 @@ def load_calls(raw_dir=DATA_RAW):
             call_type, source, progress, priority, disposition, address, zip
     """
     raw = pd.read_csv(f"{raw_dir}/{CALLS_FILE}", low_memory=False)
-    calls = raw.rename(columns={
-        "Incident_Number": "incident",
-        "Call_Type": "call_type",
-        "Source": "source",
-        "Progress": "progress",
-        "Priority": "priority",
-        "Dispositions": "disposition",
-        "Block_Address": "address",
-        "ZIP_Code": "zip",
-    })
-    utc = pd.to_datetime(calls["CreateDatetime"], format="%Y/%m/%d %H:%M:%S+00", utc=True)
+    calls = raw.rename(
+        columns={
+            "Incident_Number": "incident",
+            "Call_Type": "call_type",
+            "Source": "source",
+            "Progress": "progress",
+            "Priority": "priority",
+            "Dispositions": "disposition",
+            "Block_Address": "address",
+            "ZIP_Code": "zip",
+        }
+    )
+    utc = pd.to_datetime(
+        calls["CreateDatetime"], format="%Y/%m/%d %H:%M:%S+00", utc=True
+    )
     calls["datetime"] = utc.dt.tz_convert(LOCAL_TZ).dt.tz_localize(None)
     calls = calls[calls["datetime"].notna()]
-    cols = ["incident", "datetime", "call_type", "source", "progress",
-            "priority", "disposition", "address", "zip"]
+    cols = [
+        "incident",
+        "datetime",
+        "call_type",
+        "source",
+        "progress",
+        "priority",
+        "disposition",
+        "address",
+        "zip",
+    ]
     return calls[cols].reset_index(drop=True)
 
 
@@ -87,8 +100,15 @@ def traffic_group(code):
     return None
 
 
-PUBLIC_SOURCES = ["911 Call", "Telephone", "OnLine", "Cellular",
-                  "Voice over Internet Protocol", "CHP Transfer", "CHP"]
+PUBLIC_SOURCES = [
+    "911 Call",
+    "Telephone",
+    "OnLine",
+    "Cellular",
+    "Voice over Internet Protocol",
+    "CHP Transfer",
+    "CHP",
+]
 OFFICER_SOURCES = ["Officer Initiated", "On View", "Traffic Stop"]
 
 
@@ -109,9 +129,20 @@ def caller_type(source):
 
 # the collision file writes street types in full ("Adeline Street"), the calls file abbreviates them
 STREET_TYPES = {
-    "STREET": "ST", "AVENUE": "AVE", "AV": "AVE", "WY": "WAY", "BOULEVARD": "BLVD", "ROAD": "RD",
-    "DRIVE": "DR", "PLACE": "PL", "COURT": "CT", "LANE": "LN", "TERRACE": "TER", "TERR": "TER",
-    "HIGHWAY": "HWY", "SQUARE": "SQ",
+    "STREET": "ST",
+    "AVENUE": "AVE",
+    "AV": "AVE",
+    "WY": "WAY",
+    "BOULEVARD": "BLVD",
+    "ROAD": "RD",
+    "DRIVE": "DR",
+    "PLACE": "PL",
+    "COURT": "CT",
+    "LANE": "LN",
+    "TERRACE": "TER",
+    "TERR": "TER",
+    "HIGHWAY": "HWY",
+    "SQUARE": "SQ",
 }
 
 
@@ -130,7 +161,7 @@ def clean_street(name):
     if words and words[-1] in STREET_TYPES:
         words[-1] = STREET_TYPES[words[-1]]
     name = " ".join(words)
-    if name.startswith("MLK") or name.startswith("MARTIN LUTHER KING"):
+    if name.startswith(("MLK", "MARTIN LUTHER KING")):
         return "MARTIN LUTHER KING JR WAY"
     return name
 

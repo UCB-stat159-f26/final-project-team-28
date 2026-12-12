@@ -50,8 +50,13 @@ def test_worst_outcome():
     assert worst_outcome("Verbal warning") == "warning"
     assert worst_outcome("Warning (verbal or written)") == "warning"
     assert worst_outcome("Citation for infraction") == "citation"
-    assert worst_outcome("Citation for infraction| Custodial arrest without warrant") == "arrest"
-    assert worst_outcome("Verbal warning| In-field cite and release") == "cite and release"
+    assert (
+        worst_outcome("Citation for infraction| Custodial arrest without warrant")
+        == "arrest"
+    )
+    assert (
+        worst_outcome("Verbal warning| In-field cite and release") == "cite and release"
+    )
     assert worst_outcome("No action") == "no action"
     assert worst_outcome("Psychiatric hold (W&I Code 5150 or 5585.20)") == "other"
     assert worst_outcome(None) == "no action"
@@ -79,36 +84,40 @@ def test_to_grid():
 
 
 def write_fake_files(folder):
-    old = pd.DataFrame({
-        "LEA_RecordID": ["A1", "A2"],
-        "PersonNum": [1, 1],
-        "DateTimeOfStop": ["12/31/2023 23:00", "01/05/2024 10:00"],
-        "DurationOfStop": [10, 5],
-        "TypeOfStop": ["Vehicle", "Vehicle"],
-        "Latitude": [37.87, 37.86],
-        "Longitude": [-122.27, -122.26],
-        "City": ["Berkeley", "Berkeley"],
-        "TrafficViolationType": ["Moving violation", None],
-        "WarningOffense": ["VC 21453(A) FAIL STOP LINE/ETC AT RED (I)", None],
-        "CitationForInfraction": [None, None],
-        "ResultOfStop": ["Warning (verbal or written)", "No action"],
-    })
-    new = pd.DataFrame({
-        "LEA_Record_ID": ["B1"],
-        "PersonNum": [1],
-        "StopDate": ["01/05/2024"],
-        "StopTime": ["10:00"],
-        "StopDuration": [5],
-        "TypeOfStopDesc": ["Vehicular Stop"],
-        "Latitude": [37.86],
-        "Longitude": [-122.26],
-        "City": ["BERKELEY"],
-        "TrafficViolationType": ["Moving violation"],
-        "VerbalWarningOffense": [None],
-        "WrittenWarningOffense": ["VC 22350 UNSAFE SPEED:PREVAIL COND (I)"],
-        "CitationForInfractionOffense": [None],
-        "ResultOfStop": ["Written warning"],
-    })
+    old = pd.DataFrame(
+        {
+            "LEA_RecordID": ["A1", "A2"],
+            "PersonNum": [1, 1],
+            "DateTimeOfStop": ["12/31/2023 23:00", "01/05/2024 10:00"],
+            "DurationOfStop": [10, 5],
+            "TypeOfStop": ["Vehicle", "Vehicle"],
+            "Latitude": [37.87, 37.86],
+            "Longitude": [-122.27, -122.26],
+            "City": ["Berkeley", "Berkeley"],
+            "TrafficViolationType": ["Moving violation", None],
+            "WarningOffense": ["VC 21453(A) FAIL STOP LINE/ETC AT RED (I)", None],
+            "CitationForInfraction": [None, None],
+            "ResultOfStop": ["Warning (verbal or written)", "No action"],
+        }
+    )
+    new = pd.DataFrame(
+        {
+            "LEA_Record_ID": ["B1"],
+            "PersonNum": [1],
+            "StopDate": ["01/05/2024"],
+            "StopTime": ["10:00"],
+            "StopDuration": [5],
+            "TypeOfStopDesc": ["Vehicular Stop"],
+            "Latitude": [37.86],
+            "Longitude": [-122.26],
+            "City": ["BERKELEY"],
+            "TrafficViolationType": ["Moving violation"],
+            "VerbalWarningOffense": [None],
+            "WrittenWarningOffense": ["VC 22350 UNSAFE SPEED:PREVAIL COND (I)"],
+            "CitationForInfractionOffense": [None],
+            "ResultOfStop": ["Written warning"],
+        }
+    )
     old.to_csv(folder / "RIPAData.csv", index=False)
     new.to_csv(folder / "Berkeley_PD_Stop_Data_2024-Current.csv", index=False)
 

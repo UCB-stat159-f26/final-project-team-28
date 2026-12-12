@@ -3,13 +3,13 @@ import pandas as pd
 import pytest
 
 from traffic_tools.collisions import (
+    COLLISION_FILE,
     cause_group,
     collision_mode,
     load_collisions,
     mercator_to_wgs84,
     pcf_code,
     severity_label,
-    COLLISION_FILE,
 )
 
 
@@ -80,30 +80,32 @@ def test_collision_mode():
 
 def _write_fake_collision_csv(folder):
     """Write a minimal collision CSV for testing load_collisions."""
-    rows = pd.DataFrame({
-        "DateTime": ["1/2/2022 3:38:00 AM", None],
-        "Date": ["2022-01-01", None],
-        "Time": ["19:38:00", None],
-        "Month": [1.0, None],
-        "Year": [2022.0, None],
-        "Day of Week": [5.0, None],
-        "Hour": [19.0, None],
-        "Accident Location": ["Ashby Avenue & San Pablo Avenue", "Unknown"],
-        "PCF Description": [
-            "VC 22350: Unsafe speed for prevailing conditions",
-            "Other",
-        ],
-        "PCF Category": ["Speed Laws", "Other"],
-        "Involved Objects": ["1 Car, 1 Pedestrian", "2 Car"],
-        "Party at Fault": ["Driver", "Driver"],
-        "Suspected Serious Injury": [1, 0],
-        "Suspected Minor Injury": [0, 0],
-        "Suspected Possible Injury": [0, 0],
-        "Injury Severity": ["Serious Injury", "No Injury"],
-        "ObjectId": [1, 2],
-        "x": [-13611162.156, -13610000.0],
-        "y": [4558214.009, 4560000.0],
-    })
+    rows = pd.DataFrame(
+        {
+            "DateTime": ["1/2/2022 3:38:00 AM", None],
+            "Date": ["2022-01-01", None],
+            "Time": ["19:38:00", None],
+            "Month": [1.0, None],
+            "Year": [2022.0, None],
+            "Day of Week": [5.0, None],
+            "Hour": [19.0, None],
+            "Accident Location": ["Ashby Avenue & San Pablo Avenue", "Unknown"],
+            "PCF Description": [
+                "VC 22350: Unsafe speed for prevailing conditions",
+                "Other",
+            ],
+            "PCF Category": ["Speed Laws", "Other"],
+            "Involved Objects": ["1 Car, 1 Pedestrian", "2 Car"],
+            "Party at Fault": ["Driver", "Driver"],
+            "Suspected Serious Injury": [1, 0],
+            "Suspected Minor Injury": [0, 0],
+            "Suspected Possible Injury": [0, 0],
+            "Injury Severity": ["Serious Injury", "No Injury"],
+            "ObjectId": [1, 2],
+            "x": [-13611162.156, -13610000.0],
+            "y": [4558214.009, 4560000.0],
+        }
+    )
     rows.to_csv(folder / COLLISION_FILE, index=False)
 
 
