@@ -71,7 +71,9 @@ def test_clean_street():
 
 
 def test_place_name_same_for_both_files():
-    assert place_name("Berkeley Wy & MLK Jr Way") == place_name("BERKELEY WAY  &  MARTIN LUTHER KING JR WAY")
+    assert place_name("Berkeley Wy & MLK Jr Way") == place_name(
+        "BERKELEY WAY  &  MARTIN LUTHER KING JR WAY"
+    )
     assert place_name("Adeline Street & Harmon Street") == "ADELINE ST & HARMON ST"
 
 
@@ -85,13 +87,17 @@ def test_mercator_to_latlon():
     assert lat == pytest.approx(37.848, abs=0.002)
     assert lon == pytest.approx(-122.271, abs=0.002)
     # arrays work too
-    lat, lon = mercator_to_latlon(np.array([0.0, 20037508.342789244]), np.array([0.0, 0.0]))
+    lat, lon = mercator_to_latlon(
+        np.array([0.0, 20037508.342789244]), np.array([0.0, 0.0])
+    )
     assert list(np.round(lon, 6)) == [0.0, 180.0]
 
 
 def test_street_names_block():
     assert street_names("2500 DURANT AVE") == ["DURANT AVE"]
-    assert street_names("2100 MARTIN LUTHER KING JR WAY") == ["MARTIN LUTHER KING JR WAY"]
+    assert street_names("2100 MARTIN LUTHER KING JR WAY") == [
+        "MARTIN LUTHER KING JR WAY"
+    ]
     # the street itself starts with a number
     assert street_names("1700 4TH ST") == ["4TH ST"]
 
@@ -126,21 +132,35 @@ def test_season():
 
 
 def write_fake_file(folder):
-    raw = pd.DataFrame({
-        "Incident_Number": ["2024-01", "2024-02", "2024-03"],
-        # 08:30 UTC in january is 00:30 PST, 02:00 UTC on july 1 is 19:00 PDT on june 30
-        "CreateDatetime": ["2024/01/15 08:30:00+00", "2024/07/01 02:00:00+00", None],
-        "Call_Type": ["CFS 23103 - Reckless Vehicle", "CFS 1181 - Minor Injuries", "CFS 415 - Disturbance"],
-        "Source": ["911 Call", "Telephone", "Telephone"],
-        "Progress": ["In Progress", "Just Prior", "Cold Report"],
-        "Priority": ["Level 2", "Level 1", "Level 4"],
-        "Dispositions": ["MDT Narrative Only", "Collision Report", None],
-        "Block_Address": ["2500 DURANT AVE", "UNIVERSITY AVE  &  ACTON ST", "1600 OXFORD ST"],
-        "City": ["BERKELEY", "BERKELEY", "BERKELEY"],
-        "ZIP_Code": [94704, 94702, 94709],
-        "NonBerkeley_Address": [None, None, None],
-        "ObjectId": [1, 2, 3],
-    })
+    raw = pd.DataFrame(
+        {
+            "Incident_Number": ["2024-01", "2024-02", "2024-03"],
+            # 08:30 UTC in january is 00:30 PST, 02:00 UTC on july 1 is 19:00 PDT on june 30
+            "CreateDatetime": [
+                "2024/01/15 08:30:00+00",
+                "2024/07/01 02:00:00+00",
+                None,
+            ],
+            "Call_Type": [
+                "CFS 23103 - Reckless Vehicle",
+                "CFS 1181 - Minor Injuries",
+                "CFS 415 - Disturbance",
+            ],
+            "Source": ["911 Call", "Telephone", "Telephone"],
+            "Progress": ["In Progress", "Just Prior", "Cold Report"],
+            "Priority": ["Level 2", "Level 1", "Level 4"],
+            "Dispositions": ["MDT Narrative Only", "Collision Report", None],
+            "Block_Address": [
+                "2500 DURANT AVE",
+                "UNIVERSITY AVE  &  ACTON ST",
+                "1600 OXFORD ST",
+            ],
+            "City": ["BERKELEY", "BERKELEY", "BERKELEY"],
+            "ZIP_Code": [94704, 94702, 94709],
+            "NonBerkeley_Address": [None, None, None],
+            "ObjectId": [1, 2, 3],
+        }
+    )
     raw.to_csv(folder / "callsforservice_csv.csv", index=False)
 
 

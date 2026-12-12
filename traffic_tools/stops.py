@@ -13,8 +13,18 @@ NEW_FILE = "Berkeley_PD_Stop_Data_2024-Current.csv"
 CUTOFF = pd.Timestamp("2024-01-01")
 
 COLUMNS = [
-    "record_id", "person_num", "datetime", "duration", "stop_type",
-    "lat", "lon", "city", "violation_type", "warning", "citation", "result",
+    "record_id",
+    "person_num",
+    "datetime",
+    "duration",
+    "stop_type",
+    "lat",
+    "lon",
+    "city",
+    "violation_type",
+    "warning",
+    "citation",
+    "result",
 ]
 
 
@@ -32,38 +42,47 @@ def load_stops(raw_dir=DATA_RAW):
     old = pd.read_csv(f"{raw_dir}/{OLD_FILE}", low_memory=False)
     new = pd.read_csv(f"{raw_dir}/{NEW_FILE}", low_memory=False)
 
-    old = old.rename(columns={
-        "LEA_RecordID": "record_id",
-        "PersonNum": "person_num",
-        "DurationOfStop": "duration",
-        "TypeOfStop": "stop_type",
-        "Latitude": "lat",
-        "Longitude": "lon",
-        "City": "city",
-        "TrafficViolationType": "violation_type",
-        "WarningOffense": "warning",
-        "CitationForInfraction": "citation",
-        "ResultOfStop": "result",
-    })
+    old = old.rename(
+        columns={
+            "LEA_RecordID": "record_id",
+            "PersonNum": "person_num",
+            "DurationOfStop": "duration",
+            "TypeOfStop": "stop_type",
+            "Latitude": "lat",
+            "Longitude": "lon",
+            "City": "city",
+            "TrafficViolationType": "violation_type",
+            "WarningOffense": "warning",
+            "CitationForInfraction": "citation",
+            "ResultOfStop": "result",
+        }
+    )
     old["datetime"] = pd.to_datetime(old["DateTimeOfStop"], format="%m/%d/%Y %H:%M")
 
-    new = new.rename(columns={
-        "LEA_Record_ID": "record_id",
-        "PersonNum": "person_num",
-        "StopDuration": "duration",
-        "TypeOfStopDesc": "stop_type",
-        "Latitude": "lat",
-        "Longitude": "lon",
-        "City": "city",
-        "TrafficViolationType": "violation_type",
-        "CitationForInfractionOffense": "citation",
-        "ResultOfStop": "result",
-    })
-    new["datetime"] = pd.to_datetime(new["StopDate"] + " " + new["StopTime"],
-                                     format="%m/%d/%Y %H:%M")
+    new = new.rename(
+        columns={
+            "LEA_Record_ID": "record_id",
+            "PersonNum": "person_num",
+            "StopDuration": "duration",
+            "TypeOfStopDesc": "stop_type",
+            "Latitude": "lat",
+            "Longitude": "lon",
+            "City": "city",
+            "TrafficViolationType": "violation_type",
+            "CitationForInfractionOffense": "citation",
+            "ResultOfStop": "result",
+        }
+    )
+    new["datetime"] = pd.to_datetime(
+        new["StopDate"] + " " + new["StopTime"], format="%m/%d/%Y %H:%M"
+    )
     # new file splits warnings into verbal / written, old file doesn't
-    new["warning"] = new["VerbalWarningOffense"].astype(object).fillna(new["WrittenWarningOffense"])
-    new["stop_type"] = new["stop_type"].str.replace(" Stop", "").str.replace("Vehicular", "Vehicle")
+    new["warning"] = (
+        new["VerbalWarningOffense"].astype(object).fillna(new["WrittenWarningOffense"])
+    )
+    new["stop_type"] = (
+        new["stop_type"].str.replace(" Stop", "").str.replace("Vehicular", "Vehicle")
+    )
     new["city"] = new["city"].str.title()
 
     old = old.loc[old["datetime"] < CUTOFF, COLUMNS]
@@ -103,12 +122,33 @@ VIOLATION_GROUPS = {
     "phone": ["VC 23123", "VC 23123.5"],
     "speed": ["VC 22350", "VC 22349", "VC 22352", "VC 22356"],
     "fail to yield to ped": ["VC 21950", "VC 21951", "VC 21952", "VC 21954"],
-    "turn / lane": ["VC 22107", "VC 22101", "VC 22100", "VC 21658",
-                    "VC 21651", "VC 21460", "VC 21801", "VC 22106",
-                    "VC 21657", "VC 21800", "VC 21802", "VC 22102"],
-    "license / registration": ["VC 4000", "VC 5200", "VC 5201", "VC 5202", "VC 5204",
-                               "VC 12500", "VC 14601", "VC 14601.1",
-                               "VC 14601.2", "VC 16028", "VC 12951"],
+    "turn / lane": [
+        "VC 22107",
+        "VC 22101",
+        "VC 22100",
+        "VC 21658",
+        "VC 21651",
+        "VC 21460",
+        "VC 21801",
+        "VC 22106",
+        "VC 21657",
+        "VC 21800",
+        "VC 21802",
+        "VC 22102",
+    ],
+    "license / registration": [
+        "VC 4000",
+        "VC 5200",
+        "VC 5201",
+        "VC 5202",
+        "VC 5204",
+        "VC 12500",
+        "VC 14601",
+        "VC 14601.1",
+        "VC 14601.2",
+        "VC 16028",
+        "VC 12951",
+    ],
 }
 
 

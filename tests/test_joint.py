@@ -1,7 +1,6 @@
 """Tests for the joint analysis helper."""
 
 import pandas as pd
-import pytest
 
 from traffic_tools.utils import load_joint_grid
 
@@ -9,7 +8,9 @@ from traffic_tools.utils import load_joint_grid
 def test_load_joint_grid_returns_dataframe():
     grid = load_joint_grid()
     assert isinstance(grid, pd.DataFrame)
-    assert set(["cell_lat", "cell_lon", "collisions", "stops", "calls"]).issubset(grid.columns)
+    assert {"cell_lat", "cell_lon", "collisions", "stops", "calls"}.issubset(
+        grid.columns
+    )
 
 
 def test_load_joint_grid_no_nans():

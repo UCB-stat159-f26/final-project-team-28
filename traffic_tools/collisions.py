@@ -37,24 +37,26 @@ def load_collisions(raw_dir=DATA_RAW):
 
     df = df.dropna(subset=["Year"])
 
-    df["datetime"] = pd.to_datetime(df["Date"] + " " + df["Time"],
-                                    format="%Y-%m-%d %H:%M:%S",
-                                    errors="coerce")
-    df = df.rename(columns={
-        "Year": "year",
-        "Month": "month",
-        "Hour": "hour",
-        "Day of Week": "day_of_week",
-        "Accident Location": "location",
-        "PCF Description": "pcf_description",
-        "PCF Category": "pcf_category",
-        "Involved Objects": "involved_objects",
-        "Party at Fault": "party_at_fault",
-        "Injury Severity": "severity_raw",
-        "Suspected Serious Injury": "serious_injuries",
-        "Suspected Minor Injury": "minor_injuries",
-        "Suspected Possible Injury": "possible_injuries",
-    })
+    df["datetime"] = pd.to_datetime(
+        df["Date"] + " " + df["Time"], format="%Y-%m-%d %H:%M:%S", errors="coerce"
+    )
+    df = df.rename(
+        columns={
+            "Year": "year",
+            "Month": "month",
+            "Hour": "hour",
+            "Day of Week": "day_of_week",
+            "Accident Location": "location",
+            "PCF Description": "pcf_description",
+            "PCF Category": "pcf_category",
+            "Involved Objects": "involved_objects",
+            "Party at Fault": "party_at_fault",
+            "Injury Severity": "severity_raw",
+            "Suspected Serious Injury": "serious_injuries",
+            "Suspected Minor Injury": "minor_injuries",
+            "Suspected Possible Injury": "possible_injuries",
+        }
+    )
     df["year"] = df["year"].astype(int)
     df["month"] = df["month"].astype(int)
     df["hour"] = df["hour"].astype(int)
@@ -66,11 +68,23 @@ def load_collisions(raw_dir=DATA_RAW):
     df["severity"] = df["severity_raw"].map(severity_label)
 
     keep = [
-        "datetime", "year", "month", "hour", "day_of_week",
-        "location", "pcf_code", "pcf_description", "pcf_category",
-        "involved_objects", "party_at_fault", "severity",
-        "serious_injuries", "minor_injuries", "possible_injuries",
-        "lat", "lon",
+        "datetime",
+        "year",
+        "month",
+        "hour",
+        "day_of_week",
+        "location",
+        "pcf_code",
+        "pcf_description",
+        "pcf_category",
+        "involved_objects",
+        "party_at_fault",
+        "severity",
+        "serious_injuries",
+        "minor_injuries",
+        "possible_injuries",
+        "lat",
+        "lon",
     ]
     return df[keep].reset_index(drop=True)
 

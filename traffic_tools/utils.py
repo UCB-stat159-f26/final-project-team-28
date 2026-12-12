@@ -36,7 +36,9 @@ def mercator_to_latlon(x, y):
     """
     radius = 6378137.0  # the sphere Web Mercator uses
     lon = np.degrees(np.asarray(x, dtype=float) / radius)
-    lat = np.degrees(2 * np.arctan(np.exp(np.asarray(y, dtype=float) / radius)) - np.pi / 2)
+    lat = np.degrees(
+        2 * np.arctan(np.exp(np.asarray(y, dtype=float) / radius)) - np.pi / 2
+    )
     return lat, lon
 
 
@@ -52,7 +54,11 @@ def load_joint_grid(years=None):
         years = list(range(2021, 2026))
 
     frames = {}
-    for name, col in [("collisions", "collisions"), ("stops", "stops"), ("calls", "calls")]:
+    for name, col in [
+        ("collisions", "collisions"),
+        ("stops", "stops"),
+        ("calls", "calls"),
+    ]:
         df = pd.read_csv(DATA_PROCESSED / f"{name}_by_cell_year.csv")
         df = df[df["year"].isin(years)]
         frames[col] = df.groupby(["cell_lat", "cell_lon"])[col].sum().reset_index()
