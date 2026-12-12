@@ -1,0 +1,4 @@
+pair,spearman_r,p_value
+collisions vs stops,0.847,0.0
+collisions vs calls,0.961,0.0
+stops vs calls,0.859,0.0
