@@ -1,0 +1,4 @@
+mode,fatal,serious,minor,possible,unspecified,none
+bicycle,7,69,276,40,1589,111
+pedestrian,21,47,180,43,1267,53
+vehicle,11,70,579,266,3304,7981

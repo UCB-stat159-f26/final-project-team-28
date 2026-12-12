@@ -1,0 +1,9 @@
+cause,fatal,serious,minor,possible,unspecified,none
+DUI,5,10,50,18,215,668
+other,9,19,69,18,707,643
+passing / overtaking,2,13,56,28,287,427
+pedestrian,12,38,135,28,906,45
+right of way,3,18,154,63,1040,427
+signals / signs,2,21,158,35,638,316
+speed,5,45,219,78,1350,1852
+turning / starting,1,22,194,81,1017,3767
