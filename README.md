@@ -20,26 +20,36 @@ We use three datasets from the [Berkeley Police Transparency Hub](https://bpd-tr
 | Calls for Service | Where and when do traffic-related calls from the public concentrate? How have the volume and mix of traffic-related calls changed over time, by season and by year? | `notebooks/03_calls_for_service.ipynb` |
 | All three | Do stops line up with collisions and calls in space and time? | `notebooks/04_enforcement_vs_danger.ipynb` |
 
-`main.ipynb` is the report, discusses the results using saved figures and tables.
+`main.ipynb` is the report. It discusses the results using the saved figures and tables.
 
 ## Repository layout
 
-TODO: to be updated...
-
 ```
-├── main.ipynb # main report (reads figures/ and data/processed/)
-├── contributions.ipynb # author contributions and reflections
-├── notebooks/ # analysis notebooks, for different members
-├── traffic_tools/ # shared helpers
-├── tests/ # pytest tests for traffic_tools
-├── data/raw/ # files as downloaded from the Berkeley Police Transparency Hub, kept for convenience and reproducibility
-├── data/processed/ # cleaned tables created by the notebooks
-├── figures/ # figures created
-├── environment.yml # conda environment
-├── Makefile # make scripts for build, test, clean, etc.
-├── myst.yml # website configuration
-├── LICENSE # MIT license for code
-└── LICENSE-CC-BY # CC BY 4.0 license for text and figures
+├── main.ipynb                # main report (reads figures/ and data/processed/)
+├── contributions.ipynb       # author contributions and reflections
+├── notebooks/
+│   ├── 01_collisions.ipynb
+│   ├── 02_stops.ipynb
+│   ├── 03_calls_for_service.ipynb
+│   └── 04_enforcement_vs_danger.ipynb
+├── traffic_tools/            # functions used by the notebooks
+│   ├── paths.py              # repo paths (data/raw, data/processed, figures)
+│   ├── utils.py              # shared grid helpers
+│   ├── collisions.py
+│   ├── stops.py
+│   └── calls.py
+├── tests/                    # pytest tests for traffic_tools
+├── data/raw/                 # files as downloaded from the Berkeley Police Transparency Hub
+├── data/processed/           # cleaned tables written by the notebooks
+├── figures/                  # figures written by the notebooks
+├── environment.yml           # conda environment
+├── pyproject.toml            # makes traffic_tools installable (pip install -e .)
+├── postBuild                 # binder runs this to install traffic_tools
+├── Makefile                  # env, all, test, html, clean
+├── myst.yml                  # website configuration
+├── .github/workflows/        # builds and deploys the website to GitHub Pages
+├── LICENSE                   # MIT license for code
+└── LICENSE-CC-BY             # CC BY 4.0 license for text and figures
 ```
 
 ## Running the analysis
